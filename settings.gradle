@@ -1,6 +1,16 @@
 pluginManagement {
 	repositories {
 		gradlePluginPortal()
+		maven {
+			url "https://artifacts.eng.appianci.net/artifactory/public"
+			credentials {
+				username appianArtifactsUsername
+				password appianArtifactsApiKey
+			}
+			authentication {
+				basic(BasicAuthentication)
+			}
+		}
 	}
 }
 
