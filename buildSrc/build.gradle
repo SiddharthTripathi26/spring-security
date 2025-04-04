@@ -2,6 +2,7 @@ plugins {
 	id "java-gradle-plugin"
 	id "java"
 	id "groovy"
+	id 'maven-publish'
 }
 
 java {
@@ -120,4 +121,25 @@ tasks.named('test', Test).configure {
 			'--add-opens', 'java.base/java.lang=ALL-UNNAMED',
 			'--add-opens', 'java.base/java.util=ALL-UNNAMED'
 	)
+}
+
+def cluster = project.findProperty("cluster")
+def versionAppian = "${version}"
+
+publishing {
+	publications{
+		mavenJava(MavenPublication) {
+			from components.java
+		}
+	}
+	repositories {
+		maven {
+			def artifactoryEndpoint = cluster == "prod" ? "maven-shared-prod" : "maven-shared-dev"
+			url "https://artifacts.eng.appianci.net/artifactory/${artifactoryEndpoint}"
+			credentials {
+				username project.appianArtifactsUsername
+				password project.appianArtifactsApiKey
+			}
+		}
+	}
 }

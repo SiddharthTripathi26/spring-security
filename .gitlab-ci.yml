@@ -1,0 +1,75 @@
+include:
+  - project: appian/prod/security-services
+    ref: stable
+    file: security.gitlab-ci.yml
+
+image: registry.gitlab.appian-stratus.com/appian/prod/connected-system-plugins-infrastructure/voltron:1.4.1
+default:
+  id_tokens:
+    STRATUS_JWT:
+      aud: $CI_SERVER_URL
+
+.dev:
+  rules:
+    - if: '$CI_PROJECT_NAMESPACE == "appian/dev"'
+
+.prod:
+  rules:
+    - if: '$CI_PROJECT_NAMESPACE == "appian/prod"'
+
+stages:
+  - build
+  - Security Services
+  - test
+  - deploy
+
+.setup_gradle: &setup_gradle
+  before_script:
+    - source ./scripts/pipelinefunctions.sh
+    - setup_gradle
+
+
+build:
+  stage: build
+  <<: *setup_gradle
+  script:
+    - ./gradlew build
+  artifacts:
+    untracked: true
+
+test:
+  stage: test
+  needs:
+    - job: build
+  <<: *setup_gradle
+  script:
+    - ./gradlew test
+
+.publishJob:
+  <<: *setup_gradle
+  script:
+    - ./gradlew publish | tee "${CI_PROJECT_DIR}/gradle.log"
+
+publish_to_artifactory_dev:
+  stage: deploy
+  variables:
+    REPO_NAME: maven-shared-dev
+  extends:
+    - .publishJob
+    - .dev
+  when: manual
+  artifacts:
+    paths:
+      - spring-security-crypto/build/libs
+
+publish_to_artifactory_prod:
+  stage: deploy
+  variables:
+    REPO_NAME: maven-shared-prod
+  extends:
+    - .publishJob
+    - .prod
+  when: manual
+  artifacts:
+    paths:
+      - spring-security-crypto/build/libs
