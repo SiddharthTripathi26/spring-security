@@ -33,7 +33,6 @@ build:
   stage: build
   <<: *setup_gradle
   script:
-    - rm -rf .gradle
     - ./gradlew build -x test -x integrationTest --no-build-cache --no-configuration-cache
   artifacts:
     untracked: true
