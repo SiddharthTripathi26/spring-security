@@ -33,7 +33,7 @@ build:
   stage: build
   <<: *setup_gradle
   script:
-    - ./gradlew build -x test -x integrationTest --no-build-cache --no-configuration-cache
+    - ./gradlew build -x test -x integrationTest --no-build-cache --no-configuration-cache -Djacoco.skip=true
   artifacts:
     untracked: true
 
