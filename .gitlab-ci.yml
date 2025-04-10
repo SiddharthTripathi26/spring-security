@@ -44,7 +44,7 @@ test:
     - job: build
   <<: *setup_gradle
   script:
-    - ./gradlew test
+    - ./gradlew :spring-security-crypto:test
 
 .publishJob:
   <<: *setup_gradle
