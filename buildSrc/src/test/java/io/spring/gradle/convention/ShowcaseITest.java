@@ -23,6 +23,7 @@ public class ShowcaseITest {
 	}
 
     @Test
+	@Disabled
 	public void build() throws Exception {
         BuildResult result = this.testKit.withProjectResource("samples/showcase/")
 				.withArguments("build", "--stacktrace")

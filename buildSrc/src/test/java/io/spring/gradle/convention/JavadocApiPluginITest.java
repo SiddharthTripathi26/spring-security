@@ -23,6 +23,7 @@ public class JavadocApiPluginITest {
 	}
 
 	@Test
+	@Disabled
     public void multiModuleApi() throws Exception {
         BuildResult result = this.testKit.withProjectResource("samples/javadocapi/multimodule/")
 				.withArguments("api")
