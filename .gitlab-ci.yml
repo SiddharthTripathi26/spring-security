@@ -43,7 +43,7 @@ test:
     - job: build
   <<: *setup_gradle
   script:
-    - ./gradlew :spring-security-crypto:test
+    - ./gradlew :spring-security-crypto:test -Djacoco.skip=true
 
 .publishJob:
   <<: *setup_gradle
