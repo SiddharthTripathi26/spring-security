@@ -34,7 +34,7 @@ build:
   <<: *setup_gradle
   script:
     - rm -rf .gradle
-    - ./gradlew build -x test --no-build-cache --no-configuration-cache
+    - ./gradlew build -x test -x integrationTest --no-build-cache --no-configuration-cache
   artifacts:
     untracked: true
 
