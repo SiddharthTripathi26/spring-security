@@ -60,6 +60,7 @@ publish_to_artifactory_dev:
   when: manual
   artifacts:
     paths:
+      - crypto/build/libs
       - spring-security-crypto/build/libs
 
 publish_to_artifactory_prod:
@@ -72,4 +73,5 @@ publish_to_artifactory_prod:
   when: manual
   artifacts:
     paths:
+      - crypto/build/libs
       - spring-security-crypto/build/libs
