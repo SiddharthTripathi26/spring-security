@@ -14,12 +14,6 @@ public class PublishArtifactsPlugin implements Plugin<Project> {
 			public void execute(Task publishArtifacts) {
 				publishArtifacts.setGroup("Publishing");
 				publishArtifacts.setDescription("Publish the artifacts to either Artifactory or Maven Central based on the version");
-				if (Utils.isRelease(project)) {
-					publishArtifacts.dependsOn("publishToOssrh");
-				}
-				else {
-					publishArtifacts.dependsOn("artifactoryPublish");
-				}
 			}
 		});
 	}
