@@ -123,23 +123,3 @@ tasks.named('test', Test).configure {
 	)
 }
 
-def cluster = project.findProperty("cluster")
-def versionAppian = "${version}"
-
-publishing {
-	publications{
-		mavenJava(MavenPublication) {
-			from components.java
-		}
-	}
-	repositories {
-		maven {
-			def artifactoryEndpoint = cluster == "prod" ? "maven-shared-prod" : "maven-shared-dev"
-			url "https://artifacts.eng.appianci.net/artifactory/${artifactoryEndpoint}"
-			credentials {
-				username project.appianArtifactsUsername
-				password project.appianArtifactsApiKey
-			}
-		}
-	}
-}

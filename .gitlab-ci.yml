@@ -61,7 +61,7 @@ publish_to_artifactory_dev:
   artifacts:
     paths:
       - crypto/build/libs
-      - spring-security-crypto/build/libs
+      - gradle.log
 
 publish_to_artifactory_prod:
   stage: deploy
@@ -74,4 +74,4 @@ publish_to_artifactory_prod:
   artifacts:
     paths:
       - crypto/build/libs
-      - spring-security-crypto/build/libs
+      - gradle.log

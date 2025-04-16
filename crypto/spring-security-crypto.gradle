@@ -1,10 +1,12 @@
 apply plugin: 'io.spring.convention.spring-module'
+apply plugin: 'java'
+apply plugin: 'maven-publish'
 
 dependencies {
 	management platform(project(":spring-security-dependencies"))
 	optional 'org.springframework:spring-jcl'
 	optional 'org.bouncycastle:bcpkix-jdk15on'
-	
+
 	testImplementation "org.assertj:assertj-core"
 	testImplementation "org.junit.jupiter:junit-jupiter-api"
 	testImplementation "org.junit.jupiter:junit-jupiter-params"
@@ -13,3 +15,33 @@ dependencies {
 	testImplementation "org.mockito:mockito-junit-jupiter"
 	testImplementation "org.springframework:spring-test"
 }
+
+def cluster = project.findProperty("cluster")
+def versionAppian = "${version}"
+
+publishing {
+	println ">>> Inside publishing block"
+	publications{
+		mavenJava(MavenPublication) {
+			println ">>> [${project.name}] Before adding: mavenJava artifacts = ${artifacts.files.files}"
+
+			if (artifacts.isEmpty()) {
+				println ">>> [${project.name}] Adding components.java to mavenJava"
+				from components.java
+			} else {
+				println ">>> [${project.name}] mavenJava already has artifacts, skipping components.java"
+			}
+		}
+	}
+	repositories {
+		maven {
+			def artifactoryEndpoint = cluster == "prod" ? "maven-shared-prod" : "maven-shared-dev"
+			url "https://artifacts.eng.appianci.net/artifactory/${artifactoryEndpoint}"
+			credentials {
+				username project.appianArtifactsUsername
+				password project.appianArtifactsApiKey
+			}
+		}
+	}
+}
+
