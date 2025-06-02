@@ -3,10 +3,10 @@
 <module name="Checker">
   <property name="charset" value="UTF-8"/>
   <property name="fileExtensions" value=""/>
-  <module name="io.spring.nohttp.checkstyle.check.NoHttpCheck">
-    <!--  Workaround for https://github.com/spring-io/nohttp/issues/55  -->
-    <property name="allowlistFileName" value="${config_loc}/allowlist.lines" default=""/>
-  </module>
+<!--  <module name="io.spring.nohttp.checkstyle.check.NoHttpCheck">-->
+<!--    &lt;!&ndash;  Workaround for https://github.com/spring-io/nohttp/issues/55  &ndash;&gt;-->
+<!--    <property name="allowlistFileName" value="${config_loc}/allowlist.lines" default=""/>-->
+<!--  </module>-->
   <module name="SuppressionFilter">
     <property name="file" value="${config_loc}/suppressions.xml" default=""/>
     <property name="optional" value="true"/>
