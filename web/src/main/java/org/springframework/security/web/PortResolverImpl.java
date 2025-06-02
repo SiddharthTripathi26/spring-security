@@ -18,7 +18,7 @@ package org.springframework.security.web;
 
 import java.util.Locale;
 
-import javax.servlet.ServletRequest;
+import jakarta.servlet.ServletRequest;
 
 import org.springframework.util.Assert;
 

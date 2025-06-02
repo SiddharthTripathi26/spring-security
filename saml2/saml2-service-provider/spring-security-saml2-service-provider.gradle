@@ -27,27 +27,27 @@ dependencies {
 	testImplementation "org.springframework:spring-test"
 }
 
-project.tasks.matching { t -> t.name == "jar"}.configureEach {
-	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
-	from {
-		compileOpensaml3MainJava
-	}
-	from {
-		compileOpensaml4MainJava
-	}
-}
-
-project.tasks.matching { t -> t.name == "sourcesJar"}.configureEach {
-	from {
-		sourceSets.opensaml3Main.allSource
-	}
-	from {
-		sourceSets.opensaml4Main.allSource
-	}
-}
-
-
-javadoc {
-	classpath += sourceSets.opensaml3Main.runtimeClasspath + sourceSets.opensaml4Main.runtimeClasspath
-	source += sourceSets.opensaml3Main.allJava + sourceSets.opensaml4Main.allJava
-}
+//project.tasks.matching { t -> t.name == "jar"}.configureEach {
+//	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+//	from {
+//		compileOpensaml3MainJava
+//	}
+//	from {
+//		compileOpensaml4MainJava
+//	}
+//}
+//
+//project.tasks.matching { t -> t.name == "sourcesJar"}.configureEach {
+//	from {
+//		sourceSets.opensaml3Main.allSource
+//	}
+//	from {
+//		sourceSets.opensaml4Main.allSource
+//	}
+//}
+//
+//
+//javadoc {
+//	classpath += sourceSets.opensaml3Main.runtimeClasspath + sourceSets.opensaml4Main.runtimeClasspath
+//	source += sourceSets.opensaml3Main.allJava + sourceSets.opensaml4Main.allJava
+//}
