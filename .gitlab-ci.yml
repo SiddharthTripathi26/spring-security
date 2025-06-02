@@ -3,7 +3,7 @@ include:
     ref: stable
     file: security.gitlab-ci.yml
 
-image: registry.gitlab.appian-stratus.com/appian/prod/connected-system-plugins-infrastructure/voltron:1.4.1
+image: $CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX/eclipse-temurin:17
 default:
   id_tokens:
     STRATUS_JWT:
