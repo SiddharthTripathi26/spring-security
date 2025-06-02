@@ -1,5 +1,8 @@
+plugins {
+	id 'java-library'          // whatever you already have
+	id 'maven-publish'         // ← add this
+}
 apply plugin: 'io.spring.convention.spring-module'
-
 dependencies {
 	management platform(project(":spring-security-dependencies"))
 	api project(':spring-security-core')

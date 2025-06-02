@@ -1,4 +1,6 @@
 plugins {
+	id 'java-library'          // whatever you already have
+	id 'maven-publish'         // ← add this
 	id 'java-platform'
 }
 
