@@ -155,20 +155,3 @@ tasks.withType(KotlinCompile).configureEach {
 }
 def cluster = project.findProperty("cluster")
 def versionAppian = "${version}"
-
-subprojects {                     // or allprojects { … }
-	publishing {
-		repositories {
-			maven {
-				def target = (findProperty("cluster") ?: "dev") == "prod" ?
-					"maven-shared-prod" : "maven-shared-dev"
-				url = uri("https://artifacts.eng.appianci.net/artifactory/$target")
-				credentials {
-					username = findProperty("appianArtifactsUsername")
-					password = findProperty("appianArtifactsApiKey")
-				}
-			}
-		}
-	}
-}
-

@@ -153,3 +153,18 @@ tasks.register('cloneRepository', IncludeRepoTask) {
 s101 {
 	configurationDirectory = project.file("etc/s101")
 }
+subprojects {                     // or allprojects { … }
+	publishing {
+		repositories {
+			maven {
+				def target = (findProperty("cluster") ?: "dev") == "prod" ?
+					"maven-shared-prod" : "maven-shared-dev"
+				url = uri("https://artifacts.eng.appianci.net/artifactory/$target")
+				credentials {
+					username = findProperty("appianArtifactsUsername")
+					password = findProperty("appianArtifactsApiKey")
+				}
+			}
+		}
+	}
+}
