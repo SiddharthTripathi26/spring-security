@@ -19,29 +19,29 @@ dependencies {
 def cluster = project.findProperty("cluster")
 def versionAppian = "${version}"
 
-publishing {
-	println ">>> Inside publishing block"
-	publications{
-		mavenJava(MavenPublication) {
-			println ">>> [${project.name}] Before adding: mavenJava artifacts = ${artifacts.files.files}"
-
-			if (artifacts.isEmpty()) {
-				println ">>> [${project.name}] Adding components.java to mavenJava"
-				from components.java
-			} else {
-				println ">>> [${project.name}] mavenJava already has artifacts, skipping components.java"
-			}
-		}
-	}
-	repositories {
-		maven {
-			def artifactoryEndpoint = cluster == "prod" ? "maven-shared-prod" : "maven-shared-dev"
-			url "https://artifacts.eng.appianci.net/artifactory/${artifactoryEndpoint}"
-			credentials {
-				username project.appianArtifactsUsername
-				password project.appianArtifactsApiKey
-			}
-		}
-	}
-}
+//publishing {
+//	println ">>> Inside publishing block"
+//	publications{
+//		mavenJava(MavenPublication) {
+//			println ">>> [${project.name}] Before adding: mavenJava artifacts = ${artifacts.files.files}"
+//
+//			if (artifacts.isEmpty()) {
+//				println ">>> [${project.name}] Adding components.java to mavenJava"
+//				from components.java
+//			} else {
+//				println ">>> [${project.name}] mavenJava already has artifacts, skipping components.java"
+//			}
+//		}
+//	}
+//	repositories {
+//		maven {
+//			def artifactoryEndpoint = cluster == "prod" ? "maven-shared-prod" : "maven-shared-dev"
+//			url "https://artifacts.eng.appianci.net/artifactory/${artifactoryEndpoint}"
+//			credentials {
+//				username project.appianArtifactsUsername
+//				password project.appianArtifactsApiKey
+//			}
+//		}
+//	}
+//}
 
