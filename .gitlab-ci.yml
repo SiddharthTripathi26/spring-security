@@ -43,7 +43,7 @@ test:
     - job: build
   <<: *setup_gradle
   script:
-    - ./gradlew :spring-security-crypto:test -Djacoco.skip=true
+    - ./gradlew :test -Djacoco.skip=true
 
 .publishJob:
   <<: *setup_gradle
@@ -60,7 +60,7 @@ publish_to_artifactory_dev:
   when: manual
   artifacts:
     paths:
-      - crypto/build/libs
+      - build/libs
       - gradle.log
 
 publish_to_artifactory_prod:
@@ -73,5 +73,5 @@ publish_to_artifactory_prod:
   when: manual
   artifacts:
     paths:
-      - crypto/build/libs
+      - build/libs
       - gradle.log
