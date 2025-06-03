@@ -1,6 +1,6 @@
 import io.spring.gradle.convention.SpringModulePlugin
 plugins {
-	id 'java-library'          // whatever you already have
+	id 'java-platform'          // whatever you already have
 	id 'maven-publish'         // ← add this
 }
 

@@ -154,6 +154,10 @@ s101 {
 	configurationDirectory = project.file("etc/s101")
 }
 subprojects {                     // or allprojects { … }
+	if (!name.endsWith('-bom') && name != 'spring-security-dependencies') {
+		apply plugin: 'java-library'
+	}
+	apply plugin: 'maven-publish'
 	publishing {
 		repositories {
 			maven {
