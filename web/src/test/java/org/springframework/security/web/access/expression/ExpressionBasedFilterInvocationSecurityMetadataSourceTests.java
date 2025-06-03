@@ -31,7 +31,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class ExpressionBasedFilterInvocationSecurityMetadataSourceTests {
 

@@ -25,8 +25,7 @@ import org.springframework.util.Assert;
 /**
  * A composite validator
  *
- * @param <T> the type of {@link OAuth2Token} this validator validates
- * @author Josh Cummings
+ * @param <T> the type of {@link OAuth2Token} this validator validates Josh Cummings
  * @since 5.1
  */
 public final class DelegatingOAuth2TokenValidator<T extends OAuth2Token> implements OAuth2TokenValidator<T> {

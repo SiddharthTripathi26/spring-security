@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * resources on either a resource server or the authorization server that originally
  * issued the access token.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc6749#section-1.4">Section
  * 1.4 Access Token</a>

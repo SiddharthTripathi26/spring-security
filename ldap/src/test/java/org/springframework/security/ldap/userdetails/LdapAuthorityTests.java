@@ -29,7 +29,7 @@ import org.springframework.security.ldap.SpringSecurityLdapTemplate;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Filip Hanik
+ * Filip Hanik
  */
 public class LdapAuthorityTests {
 

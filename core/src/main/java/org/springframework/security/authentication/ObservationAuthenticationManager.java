@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * An {@link AuthenticationManager} that observes the authentication
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public final class ObservationAuthenticationManager implements AuthenticationManager {

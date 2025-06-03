@@ -37,8 +37,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * @author Luke Taylor
- * @author Josh Cummings
+ * Luke Taylor Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class FormLoginBeanDefinitionParserTests {

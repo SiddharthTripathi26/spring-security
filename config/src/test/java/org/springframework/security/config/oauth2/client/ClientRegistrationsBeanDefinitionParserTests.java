@@ -41,8 +41,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link ClientRegistrationsBeanDefinitionParser}.
  *
- * @author Ruby Hartono
- * @author Evgeniy Cheban
+ * Ruby Hartono Evgeniy Cheban
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class ClientRegistrationsBeanDefinitionParserTests {

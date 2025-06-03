@@ -102,8 +102,8 @@ import org.springframework.util.CollectionUtils;
  * exception to the original caller.</li>
  * </ol>
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
+ *
  * @deprecated Use
  * {@link org.springframework.security.web.access.intercept.AuthorizationFilter} instead
  * for filter security,

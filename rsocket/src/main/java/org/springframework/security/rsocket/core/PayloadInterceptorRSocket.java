@@ -33,7 +33,8 @@ import org.springframework.util.MimeType;
 /**
  * Combines the {@link PayloadInterceptor} with an {@link RSocketProxy}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 class PayloadInterceptorRSocket extends RSocketProxy {

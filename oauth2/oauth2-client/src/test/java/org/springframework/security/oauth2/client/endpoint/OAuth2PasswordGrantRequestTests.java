@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link OAuth2PasswordGrantRequest}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2PasswordGrantRequestTests {
 

@@ -42,7 +42,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.reset;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 @ExtendWith(SpringExtension.class)

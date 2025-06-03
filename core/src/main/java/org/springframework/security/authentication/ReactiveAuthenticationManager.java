@@ -23,7 +23,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Determines if the provided {@link Authentication} can be authenticated.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 @FunctionalInterface

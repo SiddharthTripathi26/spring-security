@@ -45,8 +45,8 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Rob Winch
- * @author Rafiullah Hamedy
+ * Rob Winch Rafiullah Hamedy
+ *
  * @since 5.0
  */
 @ExtendWith(MockitoExtension.class)

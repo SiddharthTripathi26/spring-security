@@ -23,7 +23,8 @@ import org.springframework.security.core.authority.AuthorityUtils;
 import org.springframework.security.core.userdetails.User;
 
 /**
- * @author Jitenra Singh
+ * Jitenra Singh
+ *
  * @since 4.2
  */
 public abstract class AbstractMixinTests {

@@ -52,10 +52,8 @@ import org.springframework.util.StringUtils;
  * technology, evaluate them as expressions if necessary, and set the String-based
  * attributes of this class.
  *
- * @author Francois Beausoleil
- * @author Luke Taylor
- * @author Rossen Stoyanchev
- * @author Rob Winch
+ * Francois Beausoleil Luke Taylor Rossen Stoyanchev Rob Winch
+ *
  * @since 3.1.0
  */
 public abstract class AbstractAuthorizeTag {

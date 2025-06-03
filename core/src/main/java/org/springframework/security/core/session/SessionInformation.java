@@ -35,7 +35,7 @@ import org.springframework.util.Assert;
  * user were reached). An "expired" session is removed as soon as possible by a
  * <code>Filter</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SessionInformation implements Serializable {
 

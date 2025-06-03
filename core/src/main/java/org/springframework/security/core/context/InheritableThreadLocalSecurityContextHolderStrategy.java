@@ -24,8 +24,8 @@ import org.springframework.util.Assert;
  * An <code>InheritableThreadLocal</code>-based implementation of
  * {@link org.springframework.security.core.context.SecurityContextHolderStrategy}.
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
+ *
  * @see java.lang.ThreadLocal
  */
 final class InheritableThreadLocalSecurityContextHolderStrategy implements SecurityContextHolderStrategy {

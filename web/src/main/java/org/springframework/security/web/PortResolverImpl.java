@@ -34,7 +34,7 @@ import org.springframework.util.Assert;
  * really on 8080). The map of valid ports is obtained from the configured
  * {@link PortMapper}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class PortResolverImpl implements PortResolver {
 

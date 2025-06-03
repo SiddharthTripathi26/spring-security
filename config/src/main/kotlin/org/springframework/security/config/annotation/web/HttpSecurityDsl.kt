@@ -54,8 +54,8 @@ import jakarta.servlet.http.HttpServletRequest
  * }
  * ```
  *
- * @author Eleftheria Stein
- * @author Norbert Nowak
+ *  Eleftheria Stein
+ *  Norbert Nowak
  * @since 5.3
  * @param httpConfiguration the configurations to apply to [HttpSecurity]
  */
@@ -66,7 +66,7 @@ operator fun HttpSecurity.invoke(httpConfiguration: HttpSecurityDsl.() -> Unit) 
  * An [HttpSecurity] Kotlin DSL created by [`http { }`][invoke]
  * in order to configure [HttpSecurity] using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @param http the [HttpSecurity] which all configurations will be applied to
  * @param init the configurations to apply to the provided [HttpSecurity]
@@ -1037,7 +1037,7 @@ class HttpSecurityDsl(private val http: HttpSecurity, private val init: HttpSecu
      *     }
      * }
      * ```
-     * @author Norbert Nowak
+     *  Norbert Nowak
      * @since 5.7
      * @param securityContextConfiguration configuration to be applied to Security Context
      * @see [SecurityContextDsl]

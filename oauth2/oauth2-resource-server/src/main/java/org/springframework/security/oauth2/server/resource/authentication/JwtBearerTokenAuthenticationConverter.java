@@ -40,7 +40,8 @@ import org.springframework.security.oauth2.jwt.Jwt;
  * your custom {@link JwtGrantedAuthoritiesConverter} and instantiates the appropriate
  * {@link BearerTokenAuthentication}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 public final class JwtBearerTokenAuthenticationConverter implements Converter<Jwt, AbstractAuthenticationToken> {

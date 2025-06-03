@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
  * An expression-based {@link AuthorizationManager} that determines the access by
  * evaluating the provided expression.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 public final class WebExpressionAuthorizationManager implements AuthorizationManager<RequestAuthorizationContext> {

@@ -43,7 +43,7 @@ import static org.mockito.BDDMockito.mock;
 /**
  * Tests for {@link Saml2RelyingPartyInitiatedLogoutSuccessHandler}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class Saml2RelyingPartyInitiatedLogoutSuccessHandlerTests {
 

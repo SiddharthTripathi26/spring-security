@@ -36,7 +36,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link AbstractConfiguredSecurityBuilder}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class AbstractConfiguredSecurityBuilderTests {
 

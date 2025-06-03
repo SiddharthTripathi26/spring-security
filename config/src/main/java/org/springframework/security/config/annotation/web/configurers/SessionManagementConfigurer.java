@@ -98,8 +98,8 @@ import org.springframework.util.CollectionUtils;
  * {@link HttpSessionSecurityContextRepository} and {@link SessionManagementFilter}</li>
  * </ul>
  *
- * @author Rob Winch
- * @author Onur Kagan Ozcan
+ * Rob Winch Onur Kagan Ozcan
+ *
  * @since 3.2
  * @see SessionManagementFilter
  * @see ConcurrentSessionFilter
@@ -641,7 +641,7 @@ public final class SessionManagementConfigurer<H extends HttpSecurityBuilder<H>>
 	/**
 	 * Allows configuring SessionFixation protection
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	public final class SessionFixationConfigurer {
 
@@ -696,7 +696,7 @@ public final class SessionManagementConfigurer<H extends HttpSecurityBuilder<H>>
 	/**
 	 * Allows configuring controlling of multiple sessions.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	public final class ConcurrencyControlConfigurer {
 

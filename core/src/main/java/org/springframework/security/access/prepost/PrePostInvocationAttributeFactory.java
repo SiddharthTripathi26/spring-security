@@ -20,7 +20,8 @@ import org.springframework.aop.framework.AopInfrastructureBean;
 import org.springframework.security.authorization.AuthorizationManager;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @see org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor
  * @see org.springframework.security.authorization.method.AuthorizationManagerAfterMethodInterceptor

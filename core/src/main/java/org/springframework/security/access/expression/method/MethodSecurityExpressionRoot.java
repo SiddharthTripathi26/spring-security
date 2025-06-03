@@ -24,8 +24,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Extended expression root object which contains extra method-specific functionality.
  *
- * @author Luke Taylor
- * @author Evgeniy Cheban
+ * Luke Taylor Evgeniy Cheban
+ *
  * @since 3.0
  */
 class MethodSecurityExpressionRoot extends SecurityExpressionRoot implements MethodSecurityExpressionOperations {

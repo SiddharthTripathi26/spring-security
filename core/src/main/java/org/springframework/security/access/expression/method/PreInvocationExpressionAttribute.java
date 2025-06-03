@@ -21,7 +21,8 @@ import org.springframework.expression.ParseException;
 import org.springframework.security.access.prepost.PreInvocationAttribute;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor}

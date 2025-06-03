@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * making the {@link CsrfToken} available as a request attribute and resolving the token
  * value as either a header or parameter value of the request.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public class CsrfTokenRequestAttributeHandler implements CsrfTokenRequestHandler {

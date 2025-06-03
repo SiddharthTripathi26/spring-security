@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * <p>
  * Either filter or authorization expressions may be null, but not both.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use {@link org.springframework.security.authorization.AuthorizationManager}
  * interceptors instead

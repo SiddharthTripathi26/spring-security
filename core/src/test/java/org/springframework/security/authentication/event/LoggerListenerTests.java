@@ -25,7 +25,7 @@ import org.springframework.security.core.Authentication;
 /**
  * Tests {@link LoggerListener}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class LoggerListenerTests {
 

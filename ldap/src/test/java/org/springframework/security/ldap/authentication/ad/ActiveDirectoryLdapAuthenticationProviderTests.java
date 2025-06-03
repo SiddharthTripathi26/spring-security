@@ -57,8 +57,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
  */
 public class ActiveDirectoryLdapAuthenticationProviderTests {
 

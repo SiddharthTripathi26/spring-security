@@ -30,7 +30,8 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 /**
  * Custom deserializer for {@link UnmodifiableMapMixin}.
  *
- * @author Ulrich Grave
+ * Ulrich Grave
+ *
  * @since 5.7
  * @see UnmodifiableMapMixin
  */

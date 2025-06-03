@@ -29,7 +29,8 @@ import static org.mockito.BDDMockito.given;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Tao Qian
+ * Tao Qian
+ *
  * @since 5.0
  */
 @ExtendWith(MockitoExtension.class)

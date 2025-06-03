@@ -32,7 +32,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link WebMvcSecurityRuntimeHints}
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
  */
 class WebMvcSecurityRuntimeHintsTests {
 

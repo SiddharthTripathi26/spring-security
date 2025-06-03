@@ -46,7 +46,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for {@link RequestMatcherDelegatingWebInvocationPrivilegeEvaluator}
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
  */
 class RequestMatcherDelegatingWebInvocationPrivilegeEvaluatorTests {
 

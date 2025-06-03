@@ -39,7 +39,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link ClaimTypeConverter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  */
 public class ClaimTypeConverterTests {

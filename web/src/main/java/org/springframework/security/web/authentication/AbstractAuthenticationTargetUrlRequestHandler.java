@@ -55,7 +55,8 @@ import org.springframework.util.StringUtils;
  * <li>As a fallback option, the {@code defaultTargetUrl} value will be used.</li>
  * </ul>
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public abstract class AbstractAuthenticationTargetUrlRequestHandler {

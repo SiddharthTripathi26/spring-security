@@ -31,8 +31,7 @@ import static org.mockito.BDDMockito.given;
 import static org.springframework.security.web.util.matcher.RegexRequestMatcher.regexMatcher;
 
 /**
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
  */
 @ExtendWith(MockitoExtension.class)
 public class RegexRequestMatcherTests {

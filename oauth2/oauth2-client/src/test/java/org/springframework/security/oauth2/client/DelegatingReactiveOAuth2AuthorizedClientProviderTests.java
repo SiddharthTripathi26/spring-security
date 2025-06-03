@@ -36,7 +36,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link DelegatingReactiveOAuth2AuthorizedClientProvider}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class DelegatingReactiveOAuth2AuthorizedClientProviderTests {
 

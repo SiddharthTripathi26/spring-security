@@ -23,7 +23,7 @@ import org.springframework.security.config.annotation.web.configurers.PasswordMa
  * A Kotlin DSL to configure [HttpSecurity] password management
  * using idiomatic Kotlin code.
  *
- * @author Evgeniy Cheban
+ *  Evgeniy Cheban
  * @property changePasswordPage the change password page.
  * @since 5.6
  */

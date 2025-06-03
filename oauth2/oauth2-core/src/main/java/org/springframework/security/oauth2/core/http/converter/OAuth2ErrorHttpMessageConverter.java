@@ -40,7 +40,8 @@ import org.springframework.util.StringUtils;
 /**
  * A {@link HttpMessageConverter} for an {@link OAuth2Error OAuth 2.0 Error}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see AbstractHttpMessageConverter
  * @see OAuth2Error

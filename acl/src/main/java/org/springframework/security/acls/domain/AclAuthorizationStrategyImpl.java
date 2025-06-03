@@ -44,7 +44,7 @@ import org.springframework.util.Assert;
  * <li>has {@link BasePermission#ADMINISTRATION} permission (as defined by the ACL).</li>
  * </ul>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AclAuthorizationStrategyImpl implements AclAuthorizationStrategy {
 

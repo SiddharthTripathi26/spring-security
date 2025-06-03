@@ -55,7 +55,8 @@ import org.springframework.web.reactive.function.client.ExchangeFunction;
  * as a {@code @Bean} will take care of this automatically, but certainly an application
  * can supply a {@link Context} of its own to override.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 public final class ServletBearerExchangeFilterFunction implements ExchangeFilterFunction {

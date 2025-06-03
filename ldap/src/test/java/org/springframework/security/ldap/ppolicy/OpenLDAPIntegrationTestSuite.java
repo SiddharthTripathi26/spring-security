@@ -22,7 +22,8 @@ package org.springframework.security.ldap.ppolicy;
  * Run the script in the module root to start the server and import the data before
  * running.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class OpenLDAPIntegrationTestSuite {

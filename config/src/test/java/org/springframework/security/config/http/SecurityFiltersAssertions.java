@@ -27,7 +27,7 @@ import static org.assertj.core.api.Assertions.assertThat;
  * Assertions for tests that rely on confirming behavior of the package-private
  * SecurityFilters enum
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public final class SecurityFiltersAssertions {
 

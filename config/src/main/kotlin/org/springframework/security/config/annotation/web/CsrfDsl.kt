@@ -28,7 +28,7 @@ import org.springframework.security.web.util.matcher.RequestMatcher
  * A Kotlin DSL to configure [HttpSecurity] CSRF protection
  * using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property csrfTokenRepository the [CsrfTokenRepository] to use.
  * @property requireCsrfProtectionMatcher specify the [RequestMatcher] to use for

@@ -17,7 +17,7 @@
 package org.springframework.security.config.method;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class Contact {

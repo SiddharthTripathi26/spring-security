@@ -32,8 +32,7 @@ import org.springframework.web.util.UriComponentsBuilder;
  * {@link AbstractOAuth2AuthorizationGrantRequest} instance to a {@link RequestEntity}
  * representation of an OAuth 2.0 Access Token Request for the Authorization Grant.
  *
- * @param <T> the type of {@link AbstractOAuth2AuthorizationGrantRequest}
- * @author Joe Grandja
+ * @param <T> the type of {@link AbstractOAuth2AuthorizationGrantRequest} Joe Grandja
  * @since 5.5
  * @see Converter
  * @see AbstractOAuth2AuthorizationGrantRequest

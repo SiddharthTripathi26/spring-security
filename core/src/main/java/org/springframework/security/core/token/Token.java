@@ -28,7 +28,8 @@ package org.springframework.security.core.token;
  * returned keys are small enough for encoding in a cookie.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0.1
  */
 public interface Token {

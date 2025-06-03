@@ -26,8 +26,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Writes the Strict-Transport-Security if the request is secure.
  *
- * @author Rob Winch
- * @author Ankur Pathak
+ * Rob Winch Ankur Pathak
+ *
  * @since 5.0
  */
 public final class StrictTransportSecurityServerHttpHeadersWriter implements ServerHttpHeadersWriter {

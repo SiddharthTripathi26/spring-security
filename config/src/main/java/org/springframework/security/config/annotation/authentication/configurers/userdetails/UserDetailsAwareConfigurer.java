@@ -27,8 +27,7 @@ import org.springframework.security.core.userdetails.UserDetailsService;
  * value with {@link AuthenticationManagerBuilder}.
  *
  * @param <B> the type of the {@link ProviderManagerBuilder}
- * @param <U> the type of {@link UserDetailsService}
- * @author Rob Winch
+ * @param <U> the type of {@link UserDetailsService} Rob Winch
  */
 public abstract class UserDetailsAwareConfigurer<B extends ProviderManagerBuilder<B>, U extends UserDetailsService>
 		extends SecurityConfigurerAdapter<AuthenticationManager, B> {

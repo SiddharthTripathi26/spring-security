@@ -41,7 +41,8 @@ import jakarta.servlet.http.HttpServletResponse;
  * paths before performing the servlet-mapping, but again this is not guaranteed by the
  * servlet spec.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @see StrictHttpFirewall
  */
 public class DefaultHttpFirewall implements HttpFirewall {

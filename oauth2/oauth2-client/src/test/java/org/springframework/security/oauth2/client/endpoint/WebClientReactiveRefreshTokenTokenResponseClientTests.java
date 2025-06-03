@@ -64,7 +64,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link WebClientReactiveRefreshTokenTokenResponseClient}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class WebClientReactiveRefreshTokenTokenResponseClientTests {
 

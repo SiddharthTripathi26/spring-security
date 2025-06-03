@@ -41,7 +41,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Uses information provided by {@link BearerTokenError} to set HTTP response status code
  * and populate {@code WWW-Authenticate} HTTP header.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see BearerTokenError
  * @see <a href="https://tools.ietf.org/html/rfc6750#section-3" target="_blank">RFC 6750

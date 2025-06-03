@@ -68,8 +68,7 @@ import org.springframework.web.filter.DelegatingFilterProxy;
  * than subclasses of {@link AbstractSecurityWebApplicationInitializer}.
  * </p>
  *
- * @author Rob Winch
- * @author Keesun Baik
+ * Rob Winch Keesun Baik
  */
 public abstract class AbstractSecurityWebApplicationInitializer implements WebApplicationInitializer {
 

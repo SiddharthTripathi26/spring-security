@@ -21,7 +21,7 @@ import org.springframework.security.acls.model.AccessControlEntry;
 /**
  * Used by <code>AclImpl</code> to log audit events.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AuditLogger {
 

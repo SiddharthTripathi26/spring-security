@@ -50,7 +50,8 @@ import org.springframework.test.context.TestContext;
  * }
  * </code> </pre>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1
  */
 @Target({ ElementType.METHOD, ElementType.TYPE })

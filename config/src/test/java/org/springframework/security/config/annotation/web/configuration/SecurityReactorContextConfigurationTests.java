@@ -65,7 +65,8 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link SecurityReactorContextConfiguration}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  */
 @ExtendWith(SpringTestContextExtension.class)

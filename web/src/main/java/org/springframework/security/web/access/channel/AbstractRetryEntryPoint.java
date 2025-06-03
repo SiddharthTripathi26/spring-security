@@ -33,7 +33,7 @@ import org.springframework.security.web.RedirectStrategy;
 import org.springframework.util.Assert;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public abstract class AbstractRetryEntryPoint implements ChannelEntryPoint {
 

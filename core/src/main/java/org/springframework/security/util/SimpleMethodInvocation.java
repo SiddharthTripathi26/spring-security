@@ -24,7 +24,7 @@ import org.aopalliance.intercept.MethodInvocation;
 /**
  * Represents the AOP Alliance <code>MethodInvocation</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SimpleMethodInvocation implements MethodInvocation {
 

@@ -36,7 +36,8 @@ import org.springframework.security.core.userdetails.User;
  * Custom Deserializer for {@link User} class. This is already registered with
  * {@link UserMixin}. You can also use it directly with your mixin class.
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see UserMixin
  */

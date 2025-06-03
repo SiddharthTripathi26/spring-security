@@ -26,7 +26,8 @@ import org.springframework.web.reactive.result.view.RequestDataValueProcessor;
 import org.springframework.web.server.ServerWebExchange;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class CsrfRequestDataValueProcessor implements RequestDataValueProcessor {

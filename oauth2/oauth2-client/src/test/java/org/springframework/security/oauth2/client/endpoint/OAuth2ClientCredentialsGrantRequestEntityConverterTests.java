@@ -45,7 +45,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OAuth2ClientCredentialsGrantRequestEntityConverter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2ClientCredentialsGrantRequestEntityConverterTests {
 

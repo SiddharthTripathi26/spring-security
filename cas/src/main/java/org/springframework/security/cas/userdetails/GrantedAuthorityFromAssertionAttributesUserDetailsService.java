@@ -34,7 +34,7 @@ import org.springframework.util.Assert;
  * attribute is read and each value of the attribute is turned into a GrantedAuthority. If
  * the attribute has no value then its not added.
  *
- * @author Scott Battaglia
+ *  Scott Battaglia
  * @since 3.0
  */
 public final class GrantedAuthorityFromAssertionAttributesUserDetailsService

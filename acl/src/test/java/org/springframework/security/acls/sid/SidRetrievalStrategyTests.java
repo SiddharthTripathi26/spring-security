@@ -38,8 +38,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link SidRetrievalStrategyImpl}
  *
- * @author Andrei Stefan
- * @author Luke Taylor
+ * Andrei Stefan Luke Taylor
  */
 @SuppressWarnings("unchecked")
 public class SidRetrievalStrategyTests {

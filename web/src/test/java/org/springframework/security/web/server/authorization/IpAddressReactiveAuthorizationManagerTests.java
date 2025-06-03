@@ -30,7 +30,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link IpAddressReactiveAuthorizationManager}
  *
- * @author Guirong Hu
+ * Guirong Hu
  */
 public class IpAddressReactiveAuthorizationManagerTests {
 

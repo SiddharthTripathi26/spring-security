@@ -27,7 +27,8 @@ import org.springframework.util.Assert;
  * Extended RoleVoter which uses a {@link RoleHierarchy} definition to determine the roles
  * allocated to the current user before voting.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0.4
  * @deprecated Use
  * {@link org.springframework.security.authorization.AuthorityAuthorizationManager#setRoleHierarchy}

@@ -47,7 +47,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OAuth2AuthorizationCodeAuthenticationProvider}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2AuthorizationCodeAuthenticationProviderTests {
 

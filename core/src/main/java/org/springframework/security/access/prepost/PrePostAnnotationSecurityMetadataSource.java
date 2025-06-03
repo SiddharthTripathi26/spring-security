@@ -45,7 +45,8 @@ import org.springframework.util.ClassUtils;
  * combine annotations defined in multiple locations for a single method - they may be
  * defined on the method itself, or at interface or class level.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @see PreInvocationAuthorizationAdviceVoter
  * @deprecated Use

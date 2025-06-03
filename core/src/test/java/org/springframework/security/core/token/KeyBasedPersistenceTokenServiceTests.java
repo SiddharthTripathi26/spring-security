@@ -27,7 +27,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link KeyBasedPersistenceTokenService}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class KeyBasedPersistenceTokenServiceTests {
 

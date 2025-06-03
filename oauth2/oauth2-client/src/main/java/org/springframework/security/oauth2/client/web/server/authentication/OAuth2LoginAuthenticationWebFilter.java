@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
  * {@link OAuth2LoginAuthenticationToken} to an {@link OAuth2AuthenticationToken} and
  * saves the {@link OAuth2AuthorizedClient}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class OAuth2LoginAuthenticationWebFilter extends AuthenticationWebFilter {

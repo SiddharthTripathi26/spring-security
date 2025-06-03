@@ -24,8 +24,7 @@ import org.springframework.security.config.annotation.SecurityBuilder;
 /**
  * Interface for operating on a SecurityBuilder that creates a {@link ProviderManager}
  *
- * @param <B> the type of the {@link SecurityBuilder}
- * @author Rob Winch
+ * @param <B> the type of the {@link SecurityBuilder} Rob Winch
  */
 public interface ProviderManagerBuilder<B extends ProviderManagerBuilder<B>>
 		extends SecurityBuilder<AuthenticationManager> {

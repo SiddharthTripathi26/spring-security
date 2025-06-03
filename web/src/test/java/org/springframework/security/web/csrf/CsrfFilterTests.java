@@ -53,7 +53,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 import static org.springframework.security.web.csrf.CsrfTokenAssert.assertThatCsrfToken;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @ExtendWith(MockitoExtension.class)

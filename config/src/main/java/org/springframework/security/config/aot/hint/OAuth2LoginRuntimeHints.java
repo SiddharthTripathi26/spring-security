@@ -24,7 +24,8 @@ import org.springframework.aot.hint.RuntimeHintsRegistrar;
  * {@link RuntimeHintsRegistrar} for
  * {@link org.springframework.security.config.web.server.ServerHttpSecurity}
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 6.0.2
  */
 class OAuth2LoginRuntimeHints implements RuntimeHintsRegistrar {

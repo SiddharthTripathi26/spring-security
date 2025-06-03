@@ -33,7 +33,7 @@ import java.util.stream.Collectors;
 /**
  * A {@link Task} for checking the classpath for prohibited dependencies.
  *
- * @author Andy Wilkinson
+ *  Andy Wilkinson
  */
 public class CheckClasspathForProhibitedDependencies extends DefaultTask {
 

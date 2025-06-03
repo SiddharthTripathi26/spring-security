@@ -31,9 +31,7 @@ import org.springframework.util.Assert;
  *
  * @param <O> The Object being built by B
  * @param <B> The Builder that is building O and is configured by
- * {@link SecurityConfigurerAdapter}
- * @author Rob Winch
- * @author Wallace Wadge
+ * {@link SecurityConfigurerAdapter} Rob Winch Wallace Wadge
  */
 public abstract class SecurityConfigurerAdapter<O, B extends SecurityBuilder<O>> implements SecurityConfigurer<O, B> {
 
@@ -102,7 +100,7 @@ public abstract class SecurityConfigurerAdapter<O, B extends SecurityBuilder<O>>
 	 * An {@link ObjectPostProcessor} that delegates work to numerous
 	 * {@link ObjectPostProcessor} implementations.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	private static final class CompositeObjectPostProcessor implements ObjectPostProcessor<Object> {
 

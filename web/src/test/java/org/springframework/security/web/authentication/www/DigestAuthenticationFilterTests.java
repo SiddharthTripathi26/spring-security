@@ -57,8 +57,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests {@link DigestAuthenticationFilter}.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public class DigestAuthenticationFilterTests {
 

@@ -39,7 +39,7 @@ import org.springframework.test.web.servlet.request.MockMvcRequestBuilders
 /**
  * Tests for [SessionFixationDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class SessionFixationDslTests {

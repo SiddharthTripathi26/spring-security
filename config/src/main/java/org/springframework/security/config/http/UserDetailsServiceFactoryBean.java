@@ -35,7 +35,8 @@ import org.springframework.util.StringUtils;
 /**
  * Bean used to lookup a named UserDetailsService or AuthenticationUserDetailsService.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public class UserDetailsServiceFactoryBean implements ApplicationContextAware {

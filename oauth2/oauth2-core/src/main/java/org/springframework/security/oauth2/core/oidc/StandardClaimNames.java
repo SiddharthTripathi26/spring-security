@@ -20,7 +20,8 @@ package org.springframework.security.oauth2.core.oidc;
  * The names of the &quot;Standard Claims&quot; defined by the OpenID Connect Core 1.0
  * specification that can be returned either in the UserInfo Response or the ID Token.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see <a target="_blank" href=
  * "https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims">Standard

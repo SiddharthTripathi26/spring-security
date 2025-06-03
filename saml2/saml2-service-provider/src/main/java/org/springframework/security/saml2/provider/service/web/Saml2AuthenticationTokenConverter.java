@@ -42,7 +42,8 @@ import org.springframework.util.Assert;
  * appropriate for authenticated a SAML 2.0 Assertion against an
  * {@link org.springframework.security.authentication.AuthenticationManager}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.4
  */
 public final class Saml2AuthenticationTokenConverter implements AuthenticationConverter {

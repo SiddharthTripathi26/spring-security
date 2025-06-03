@@ -71,7 +71,8 @@ import org.springframework.security.saml2.Saml2Exception;
  * you are expected to handle the initialization ordering issues yourself instead of
  * trying to call {@link #requireInitialize(Consumer)} multiple times.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.4
  */
 public final class OpenSamlInitializationService {

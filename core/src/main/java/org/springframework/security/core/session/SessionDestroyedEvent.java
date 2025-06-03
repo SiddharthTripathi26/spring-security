@@ -24,7 +24,8 @@ import org.springframework.security.core.context.SecurityContext;
  * Generic "session termination" event which indicates that a session (potentially
  * represented by a security context) has ended.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public abstract class SessionDestroyedEvent extends AbstractSessionEvent {

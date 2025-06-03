@@ -27,7 +27,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Test for the StaticAllowFromStrategy.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 3.2
  */
 public class StaticAllowFromStrategyTests {

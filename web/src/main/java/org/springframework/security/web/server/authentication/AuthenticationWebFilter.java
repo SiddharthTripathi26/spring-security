@@ -63,9 +63,8 @@ import org.springframework.web.server.WebFilterChain;
  * {@link ServerAuthenticationFailureHandler} is invoked</li>
  * </ul>
  *
- * @author Rob Winch
- * @author Rafiullah Hamedy
- * @author Mathieu Ouellet
+ * Rob Winch Rafiullah Hamedy Mathieu Ouellet
+ *
  * @since 5.0
  */
 public class AuthenticationWebFilter implements WebFilter {

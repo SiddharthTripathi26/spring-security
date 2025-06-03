@@ -23,7 +23,7 @@ import org.springframework.security.web.FilterInvocation;
  * Marker interface for <code>SecurityMetadataSource</code> implementations that are
  * designed to perform lookups keyed on {@link FilterInvocation}s.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface FilterInvocationSecurityMetadataSource extends SecurityMetadataSource {
 

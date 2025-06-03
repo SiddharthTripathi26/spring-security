@@ -41,7 +41,7 @@ import static org.springframework.security.test.web.servlet.request.SecurityMock
 import static org.springframework.security.test.web.servlet.response.SecurityMockMvcResultMatchers.authenticated;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class NamespaceJdbcUserServiceTests {
@@ -112,7 +112,7 @@ public class NamespaceJdbcUserServiceTests {
 				.userCache(new CustomUserCache())
 				// jdbc-user-service@users-byusername-query
 				.usersByUsernameQuery("select principal,credentials,true from users where principal = ?")
-				// jdbc-user-service@authorities-by-username-query
+				// jdbc-user-serviceities-by-username-query
 				.authoritiesByUsernameQuery("select principal,role from roles where principal = ?")
 				// jdbc-user-service@group-authorities-by-username-query
 				.groupAuthoritiesByUsername(JdbcDaoImpl.DEF_GROUP_AUTHORITIES_BY_USERNAME_QUERY)

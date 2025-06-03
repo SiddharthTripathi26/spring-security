@@ -35,7 +35,8 @@ import org.springframework.util.Assert;
  * An expression-based {@link AuthorizationManager} that determines the access by
  * evaluating the provided expression against the {@link MethodInvocation}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.8
  */
 public final class MethodExpressionAuthorizationManager implements AuthorizationManager<MethodInvocation> {

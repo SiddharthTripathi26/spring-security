@@ -28,7 +28,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class ServerWebExchangeMatchersTests {

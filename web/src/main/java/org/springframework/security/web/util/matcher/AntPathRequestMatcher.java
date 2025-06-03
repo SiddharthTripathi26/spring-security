@@ -46,11 +46,10 @@ import org.springframework.web.util.UrlPathHelper;
  * used.
  * </p>
  *
- * @author Luke Taylor
- * @author Rob Winch
- * @author Eddú Meléndez
- * @author Evgeniy Cheban
- * @author Manuel Jordan
+ * Luke Taylor Rob Winch
+ *
+ * Evgeniy Cheban Manuel Jordan
+ *
  * @since 3.1
  * @see org.springframework.util.AntPathMatcher
  */

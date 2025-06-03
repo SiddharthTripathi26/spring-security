@@ -26,7 +26,7 @@ import org.springframework.web.server.ServerWebExchange
 /**
  * A Kotlin DSL to configure [ServerHttpSecurity] OAuth 2.0 resource server using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property accessDeniedHandler the [ServerAccessDeniedHandler] to use for requests authenticating with
  * Bearer Tokens.

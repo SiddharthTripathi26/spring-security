@@ -61,7 +61,8 @@ import org.springframework.util.StringUtils;
  * the method metadata was originally obtained from an AspectJ pointcut expression
  * evaluation.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0
  * @deprecated Use {@code use-authorization-manager} flag instead
  */

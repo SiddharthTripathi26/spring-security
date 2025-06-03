@@ -30,7 +30,8 @@ import org.springframework.security.core.userdetails.UserDetails;
  * {@code LdapAuthenticationProvider} to allow customization of the user data loaded
  * during authentication.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public interface UserDetailsContextMapper {

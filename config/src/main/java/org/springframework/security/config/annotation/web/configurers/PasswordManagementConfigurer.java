@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
 /**
  * Adds password management support.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.6
  */
 public final class PasswordManagementConfigurer<B extends HttpSecurityBuilder<B>>

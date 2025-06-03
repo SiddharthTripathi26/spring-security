@@ -25,7 +25,7 @@ import java.io.File;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  */
 class CreateVersionlessXsdTaskTests {
 

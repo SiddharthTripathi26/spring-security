@@ -27,7 +27,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Marten Deinum
+ * Marten Deinum
  */
 public class RegExpAllowFromStrategyTests {
 

@@ -38,7 +38,8 @@ import org.springframework.util.Assert;
  * {@link SecurityContext} will not be available for subsequent requests for
  * {@link RequestAttributeSecurityContextRepository}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.7
  */
 public final class RequestAttributeSecurityContextRepository implements SecurityContextRepository {

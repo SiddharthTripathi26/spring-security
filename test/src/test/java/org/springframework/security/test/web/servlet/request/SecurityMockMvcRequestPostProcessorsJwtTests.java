@@ -55,8 +55,8 @@ import static org.springframework.security.test.web.servlet.request.SecurityMock
 /**
  * Tests for {@link SecurityMockMvcRequestPostProcessors#jwt}
  *
- * @author Jérôme Wacongne &lt;ch4mp&#64;c4-soft.com&gt;
- * @author Josh Cummings
+ * &lt;ch4mp&#64;c4-soft.com&gt; Josh Cummings
+ *
  * @since 5.2
  */
 @ExtendWith(MockitoExtension.class)

@@ -30,7 +30,7 @@ import org.springframework.security.core.AuthenticationException;
  * The purpose of this implementation is to facilitate unit testing. This provider should
  * <b>never be enabled on a production system</b>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class TestingAuthenticationProvider implements AuthenticationProvider {
 

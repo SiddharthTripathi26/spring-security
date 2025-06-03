@@ -31,7 +31,8 @@ import org.springframework.web.server.ServerWebExchange;
  * of the {@link CsrfToken} on each request and resolving the raw token value from the
  * masked value as either a form data value or header of the request.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public final class XorServerCsrfTokenRequestAttributeHandler extends ServerCsrfTokenRequestAttributeHandler {

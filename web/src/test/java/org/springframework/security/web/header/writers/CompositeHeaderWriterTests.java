@@ -32,7 +32,8 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for class {@link CompositeHeaderWriter}/.
  *
- * @author Ankur Pathak
+ * Ankur Pathak
+ *
  * @since 5.2
  */
 public class CompositeHeaderWriterTests {

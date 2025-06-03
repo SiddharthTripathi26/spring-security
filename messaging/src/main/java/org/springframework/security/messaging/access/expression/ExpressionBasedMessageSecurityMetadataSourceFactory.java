@@ -33,7 +33,8 @@ import org.springframework.security.messaging.util.matcher.MessageMatcher;
  * A class used to create a {@link MessageSecurityMetadataSource} that uses
  * {@link MessageMatcher} mapped to Spring Expressions.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  * @deprecated Use
  * {@link org.springframework.security.messaging.access.intercept.MessageMatcherDelegatingAuthorizationManager}

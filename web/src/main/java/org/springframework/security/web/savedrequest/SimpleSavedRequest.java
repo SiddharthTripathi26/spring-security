@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
 /**
  * A Bean implementation of SavedRequest
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class SimpleSavedRequest implements SavedRequest {

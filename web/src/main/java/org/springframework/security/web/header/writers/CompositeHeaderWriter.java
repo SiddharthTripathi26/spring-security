@@ -27,7 +27,8 @@ import org.springframework.util.Assert;
 /**
  * A {@link HeaderWriter} that delegates to several other {@link HeaderWriter}s.
  *
- * @author Ankur Pathak
+ * Ankur Pathak
+ *
  * @since 5.2
  */
 public class CompositeHeaderWriter implements HeaderWriter {

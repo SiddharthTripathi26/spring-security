@@ -42,7 +42,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link JwtAuthenticationProvider}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(MockitoExtension.class)
 public class JwtAuthenticationProviderTests {

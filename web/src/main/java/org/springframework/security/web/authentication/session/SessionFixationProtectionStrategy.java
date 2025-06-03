@@ -54,7 +54,8 @@ import org.springframework.core.log.LogMessage;
  * {@code SessionAuthenticationStrategy} to deal with the issue in an application-specific
  * way.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class SessionFixationProtectionStrategy extends AbstractSessionFixationProtectionStrategy {

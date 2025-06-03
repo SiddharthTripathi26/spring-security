@@ -27,7 +27,8 @@ import org.springframework.web.server.WebFilterChain;
  * Invokes a {@link ServerHttpHeadersWriter} on
  * {@link ServerHttpResponse#beforeCommit(java.util.function.Supplier)}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class HttpHeaderWriterWebFilter implements WebFilter {

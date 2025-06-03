@@ -27,7 +27,8 @@ import org.springframework.security.core.authority.AuthorityUtils;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author TSARDD
+ * TSARDD
+ *
  * @since 18-okt-2007
  */
 public class PreAuthenticatedAuthenticationTokenTests {

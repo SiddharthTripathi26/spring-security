@@ -25,7 +25,7 @@ import org.springframework.context.support.ClassPathXmlApplicationContext;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Eddú Meléndez
+ *
  */
 public class LdapServerBeanDefinitionParserTests {
 

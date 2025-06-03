@@ -37,7 +37,8 @@ import org.springframework.util.Assert;
  * provided context with the first available {@link OAuth2AuthorizedClient} being
  * returned.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see ReactiveOAuth2AuthorizedClientProvider
  */

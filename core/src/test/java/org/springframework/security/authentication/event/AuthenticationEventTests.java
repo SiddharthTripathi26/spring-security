@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link AbstractAuthenticationEvent} and its subclasses.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationEventTests {
 

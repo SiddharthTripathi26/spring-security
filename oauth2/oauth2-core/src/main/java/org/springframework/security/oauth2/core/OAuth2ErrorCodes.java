@@ -19,7 +19,8 @@ package org.springframework.security.oauth2.core;
 /**
  * Standard error codes defined by the OAuth 2.0 Authorization Framework.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  */
 public final class OAuth2ErrorCodes {

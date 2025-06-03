@@ -34,7 +34,7 @@ import java.util.*
 /**
  * Tests for [PortMapperDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class PortMapperDslTests  {

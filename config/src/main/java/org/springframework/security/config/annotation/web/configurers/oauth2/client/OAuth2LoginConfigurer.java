@@ -126,8 +126,8 @@ import org.springframework.util.ReflectionUtils;
  * login page will be made available</li>
  * </ul>
  *
- * @author Joe Grandja
- * @author Kazuki Shimizu
+ * Joe Grandja Kazuki Shimizu
+ *
  * @since 5.0
  * @see HttpSecurity#oauth2Login()
  * @see OAuth2AuthorizationRequestRedirectFilter

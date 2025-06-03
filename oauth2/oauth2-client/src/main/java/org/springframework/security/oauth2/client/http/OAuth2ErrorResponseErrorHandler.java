@@ -36,7 +36,8 @@ import org.springframework.web.client.ResponseErrorHandler;
 /**
  * A {@link ResponseErrorHandler} that handles an {@link OAuth2Error OAuth 2.0 Error}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see ResponseErrorHandler
  * @see OAuth2Error

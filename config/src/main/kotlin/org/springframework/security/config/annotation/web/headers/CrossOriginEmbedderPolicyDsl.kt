@@ -24,7 +24,7 @@ import org.springframework.security.web.header.writers.CrossOriginEmbedderPolicy
  * A Kotlin DSL to configure the [HttpSecurity] Cross-Origin-Embedder-Policy header using
  * idiomatic Kotlin code.
  *
- * @author Marcus Da Coregio
+ *  Marcus Da Coregio
  * @since 5.7
  * @property policy the policy to be used in the response header.
  */

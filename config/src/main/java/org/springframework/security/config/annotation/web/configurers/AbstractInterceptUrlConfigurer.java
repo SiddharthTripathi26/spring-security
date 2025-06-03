@@ -55,8 +55,7 @@ import org.springframework.security.web.access.intercept.FilterSecurityIntercept
  * </ul>
  *
  * @param <C> the AbstractInterceptUrlConfigurer
- * @param <H> the type of {@link HttpSecurityBuilder} that is being configured
- * @author Rob Winch
+ * @param <H> the type of {@link HttpSecurityBuilder} that is being configured Rob Winch
  * @since 3.2
  * @see ExpressionUrlAuthorizationConfigurer
  * @see UrlAuthorizationConfigurer

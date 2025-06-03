@@ -24,7 +24,8 @@ import org.springframework.aot.hint.TypeReference;
 /**
  * {@link RuntimeHintsRegistrar} for LDAP Security resources and classes
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 6.0
  */
 class LdapSecurityRuntimeHints implements RuntimeHintsRegistrar {

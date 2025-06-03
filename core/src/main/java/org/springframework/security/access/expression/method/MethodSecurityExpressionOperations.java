@@ -22,7 +22,8 @@ import org.springframework.security.access.expression.SecurityExpressionOperatio
  * Interface which must be implemented if you want to use filtering in method security
  * expressions.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1.1
  */
 public interface MethodSecurityExpressionOperations extends SecurityExpressionOperations {

@@ -30,7 +30,8 @@ import org.springframework.web.server.ServerWebExchange;
  * capable of making the {@link CsrfToken} available as an exchange attribute and
  * resolving the token value as either a form data value or header of the request.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public class ServerCsrfTokenRequestAttributeHandler implements ServerCsrfTokenRequestHandler {

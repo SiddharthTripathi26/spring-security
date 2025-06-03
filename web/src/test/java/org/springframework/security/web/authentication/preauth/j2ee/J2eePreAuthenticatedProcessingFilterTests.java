@@ -28,7 +28,8 @@ import org.springframework.mock.web.MockHttpServletRequest;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author TSARDD
+ * TSARDD
+ *
  * @since 18-okt-2007
  */
 public class J2eePreAuthenticatedProcessingFilterTests {

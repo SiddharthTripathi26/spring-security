@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * has access to the {@link MethodInvocation} by evaluating an expression from the
  * {@link PreAuthorize} annotation.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 public final class PreAuthorizeReactiveAuthorizationManager implements ReactiveAuthorizationManager<MethodInvocation> {

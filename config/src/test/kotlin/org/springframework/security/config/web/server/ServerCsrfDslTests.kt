@@ -53,7 +53,7 @@ import reactor.core.publisher.Mono
 /**
  * Tests for [ServerCsrfDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerCsrfDslTests {

@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * An {@link org.springframework.security.core.Authentication} token that represents a
  * successful authentication as obtained through a bearer token.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 @Transient

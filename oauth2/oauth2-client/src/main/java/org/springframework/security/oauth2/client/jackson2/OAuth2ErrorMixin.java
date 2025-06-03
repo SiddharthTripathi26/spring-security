@@ -28,7 +28,8 @@ import org.springframework.security.oauth2.core.OAuth2Error;
  * This mixin class is used to serialize/deserialize {@link OAuth2Error} as part of
  * {@link org.springframework.security.oauth2.core.OAuth2AuthenticationException}.
  *
- * @author Dennis Neufeld
+ * Dennis Neufeld
+ *
  * @since 5.3.4
  * @see OAuth2Error
  * @see OAuth2AuthenticationExceptionMixin

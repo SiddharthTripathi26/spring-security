@@ -26,7 +26,7 @@ import org.springframework.security.core.Authentication;
  * <code>Authentication</code> object.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public abstract class AbstractAuthenticationEvent extends ApplicationEvent {
 

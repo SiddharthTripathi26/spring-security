@@ -25,7 +25,8 @@ import org.springframework.security.core.Authentication;
  * The LdapAuthenticationProvider calls this interface to authenticate a user and obtain
  * the information for that user from the directory.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @see org.springframework.security.ldap.userdetails.DefaultLdapAuthoritiesPopulator
  * @see org.springframework.security.ldap.authentication.UserDetailsServiceLdapAuthoritiesPopulator
  */

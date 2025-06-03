@@ -29,7 +29,7 @@ import org.springframework.security.util.MethodInvocationUtils;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class AbstractAclVoterTests {
 

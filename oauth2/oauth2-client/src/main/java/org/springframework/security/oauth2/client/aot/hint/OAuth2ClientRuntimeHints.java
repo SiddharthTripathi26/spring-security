@@ -22,7 +22,8 @@ import org.springframework.aot.hint.RuntimeHintsRegistrar;
 /**
  * {@link RuntimeHintsRegistrar} for OAuth2 Client
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 6.0
  */
 class OAuth2ClientRuntimeHints implements RuntimeHintsRegistrar {

@@ -41,7 +41,8 @@ import static org.springframework.security.test.web.servlet.setup.SecurityMockMv
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1
  */
 @ExtendWith(SpringExtension.class)

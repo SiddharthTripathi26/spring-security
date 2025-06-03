@@ -31,8 +31,7 @@ import org.springframework.util.Assert;
  * <code>Object.toString()</code> method. The simplest such <code>Object</code> to use is
  * <code>String</code>.
  *
- * @author Ben Alex
- * @author Norbert Nowak
+ * Ben Alex Norbert Nowak
  */
 public class UsernamePasswordAuthenticationToken extends AbstractAuthenticationToken {
 

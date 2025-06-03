@@ -30,7 +30,8 @@ import org.springframework.util.StringUtils;
 /**
  * A representation of an OAuth 2.0 Access Token Response.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2AccessToken
  * @see OAuth2RefreshToken

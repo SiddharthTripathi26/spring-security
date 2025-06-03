@@ -94,8 +94,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link OpenSaml4AuthenticationProvider}
  *
- * @author Filip Hanik
- * @author Josh Cummings
+ * Filip Hanik Josh Cummings
  */
 public class OpenSaml4AuthenticationProviderTests {
 

@@ -37,8 +37,8 @@ import org.springframework.util.StringUtils;
  * request and is case-sensitive by default. Case-insensitive matching can be used by
  * using the constructor which takes the {@code caseInsensitive} argument.
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
+ *
  * @since 3.1
  */
 public final class RegexRequestMatcher implements RequestMatcher {

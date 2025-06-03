@@ -33,7 +33,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Test class for {@link ConsoleAuditLogger}.
  *
- * @author Andrei Stefan
+ * Andrei Stefan
  */
 public class AuditLoggerTests {
 

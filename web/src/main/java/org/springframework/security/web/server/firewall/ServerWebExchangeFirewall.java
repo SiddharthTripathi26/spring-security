@@ -24,7 +24,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Interface which can be used to reject potentially dangerous requests and/or wrap them
  * to control their behaviour.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 6.4
  */
 public interface ServerWebExchangeFirewall {

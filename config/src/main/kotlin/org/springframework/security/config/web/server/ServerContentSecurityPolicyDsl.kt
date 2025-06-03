@@ -20,7 +20,7 @@ package org.springframework.security.config.web.server
  * A Kotlin DSL to configure the [ServerHttpSecurity] Content-Security-Policy header using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  */
 @ServerSecurityMarker

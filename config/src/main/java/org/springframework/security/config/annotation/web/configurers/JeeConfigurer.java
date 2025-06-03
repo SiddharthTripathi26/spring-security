@@ -64,7 +64,8 @@ import org.springframework.security.web.authentication.preauth.j2ee.J2eePreAuthe
  * <li>{@link AuthenticationManager}</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class JeeConfigurer<H extends HttpSecurityBuilder<H>> extends AbstractHttpConfigurer<JeeConfigurer<H>, H> {

@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
  * The authentication method used when sending bearer access tokens in resource requests
  * to resource servers.
  *
- * @author MyeongHyeon Lee
+ * MyeongHyeon Lee
+ *
  * @since 5.1
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc6750#section-2">Section 2
  * Authenticated Requests</a>

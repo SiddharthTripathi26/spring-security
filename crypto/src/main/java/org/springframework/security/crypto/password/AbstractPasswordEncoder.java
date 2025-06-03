@@ -26,7 +26,7 @@ import org.springframework.security.crypto.util.EncodingUtils;
 /**
  * Abstract base class for password encoders
  *
- * @author Rob Worsnop
+ * Rob Worsnop
  */
 public abstract class AbstractPasswordEncoder implements PasswordEncoder {
 

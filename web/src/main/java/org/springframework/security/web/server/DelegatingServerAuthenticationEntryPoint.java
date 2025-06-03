@@ -36,8 +36,8 @@ import org.springframework.web.server.ServerWebExchange;
  * A {@link ServerAuthenticationEntryPoint} which delegates to multiple
  * {@link ServerAuthenticationEntryPoint} based on a {@link ServerWebExchangeMatcher}
  *
- * @author Rob Winch
- * @author Mathieu Ouellet
+ * Rob Winch Mathieu Ouellet
+ *
  * @since 5.0
  */
 public class DelegatingServerAuthenticationEntryPoint implements ServerAuthenticationEntryPoint {

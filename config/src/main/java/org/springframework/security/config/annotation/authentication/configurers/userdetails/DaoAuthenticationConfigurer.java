@@ -24,8 +24,7 @@ import org.springframework.security.core.userdetails.UserDetailsService;
  * Allows configuring a {@link DaoAuthenticationProvider}
  *
  * @param <B> The type of {@link ProviderManagerBuilder} this is
- * @param <U> The type of {@link UserDetailsService} that is being used
- * @author Rob Winch
+ * @param <U> The type of {@link UserDetailsService} that is being used Rob Winch
  * @since 3.2
  */
 public class DaoAuthenticationConfigurer<B extends ProviderManagerBuilder<B>, U extends UserDetailsService>

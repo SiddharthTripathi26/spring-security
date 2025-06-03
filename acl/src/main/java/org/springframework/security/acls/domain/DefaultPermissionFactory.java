@@ -34,8 +34,8 @@ import org.springframework.util.Assert;
  * <p>
  * Maintains a registry of permission names and masks to <tt>Permission</tt> instances.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
+ *
  * @since 2.0.3
  */
 public class DefaultPermissionFactory implements PermissionFactory {

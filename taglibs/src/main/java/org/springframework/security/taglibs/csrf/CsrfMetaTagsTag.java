@@ -22,7 +22,8 @@ import org.springframework.security.web.csrf.CsrfToken;
  * A JSP tag that prints out a meta tags holding the CSRF form field name and token value
  * for use in JavaScrip code. See the JSP Tab Library documentation for more information.
  *
- * @author Nick Williams
+ * Nick Williams
+ *
  * @since 3.2.2
  */
 public class CsrfMetaTagsTag extends AbstractCsrfTag {

@@ -24,7 +24,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link BearerTokenAuthenticationToken}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class BearerTokenAuthenticationTokenTests {
 

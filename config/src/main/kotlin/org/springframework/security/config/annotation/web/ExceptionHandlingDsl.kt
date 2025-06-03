@@ -27,7 +27,7 @@ import java.util.*
  * A Kotlin DSL to configure [HttpSecurity] exception handling using idiomatic Kotlin
  * code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property accessDeniedPage the URL to the access denied page
  * @property accessDeniedHandler the [AccessDeniedHandler] to use

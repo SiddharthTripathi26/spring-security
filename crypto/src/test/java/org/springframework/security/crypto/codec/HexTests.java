@@ -24,7 +24,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Test cases for {@link Hex}.
  *
- * @author Kazuki Shimizu
+ * Kazuki Shimizu
  */
 public class HexTests {
 

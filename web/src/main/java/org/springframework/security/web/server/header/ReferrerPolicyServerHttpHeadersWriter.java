@@ -29,7 +29,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Writes the {@code Referrer-Policy} response header.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.1
  */
 public final class ReferrerPolicyServerHttpHeadersWriter implements ServerHttpHeadersWriter {

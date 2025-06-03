@@ -59,7 +59,7 @@ import org.springframework.web.util.UriComponentsBuilder;
  *
  * For internal use only.
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 
 final class OpenSamlVerificationUtils {

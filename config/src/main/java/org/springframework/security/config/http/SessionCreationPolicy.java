@@ -23,7 +23,8 @@ import org.springframework.security.core.context.SecurityContext;
 /**
  * Specifies the various session creation policies for Spring Security.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public enum SessionCreationPolicy {

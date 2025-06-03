@@ -36,7 +36,8 @@ import org.springframework.security.messaging.util.matcher.MessageMatcher;
  * {@code Collection<ConfigAttribute>} is returned.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  * @see ChannelSecurityInterceptor
  * @see ExpressionBasedMessageSecurityMetadataSourceFactory

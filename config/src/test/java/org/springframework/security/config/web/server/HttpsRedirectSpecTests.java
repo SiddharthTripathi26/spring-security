@@ -40,7 +40,7 @@ import static org.springframework.security.config.Customizer.withDefaults;
 /**
  * Tests for {@link HttpsRedirectSpecTests}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class HttpsRedirectSpecTests {

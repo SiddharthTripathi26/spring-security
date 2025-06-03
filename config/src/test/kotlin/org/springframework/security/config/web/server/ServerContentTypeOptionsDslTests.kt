@@ -33,7 +33,7 @@ import org.springframework.web.reactive.config.EnableWebFlux
 /**
  * Tests for [ServerContentTypeOptionsDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerContentTypeOptionsDslTests {

@@ -53,7 +53,8 @@ import org.springframework.util.Assert;
  * {@code OAuth2User} is then associated to the {@link OAuth2LoginAuthenticationToken} to
  * complete the authentication.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see OAuth2LoginAuthenticationToken
  * @see ReactiveOAuth2AccessTokenResponseClient

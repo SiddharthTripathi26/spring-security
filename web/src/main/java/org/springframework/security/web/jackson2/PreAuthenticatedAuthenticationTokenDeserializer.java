@@ -40,7 +40,8 @@ import org.springframework.security.web.authentication.preauth.PreAuthenticatedA
  * {@link PreAuthenticatedAuthenticationTokenMixin} but you can also registered it with
  * your own mixin class.
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see PreAuthenticatedAuthenticationTokenMixin
  */

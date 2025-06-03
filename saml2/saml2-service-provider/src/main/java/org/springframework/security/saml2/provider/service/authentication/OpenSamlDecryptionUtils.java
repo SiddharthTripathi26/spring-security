@@ -47,7 +47,7 @@ import org.springframework.security.saml2.provider.service.registration.RelyingP
  *
  * For internal use only.
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 final class OpenSamlDecryptionUtils {
 

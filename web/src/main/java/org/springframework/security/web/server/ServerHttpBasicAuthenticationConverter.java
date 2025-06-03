@@ -35,7 +35,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Converts from a {@link ServerWebExchange} to an {@link Authentication} that can be
  * authenticated.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  * @deprecated Use
  * {@link org.springframework.security.web.server.authentication.ServerHttpBasicAuthenticationConverter}

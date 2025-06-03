@@ -47,7 +47,8 @@ import org.springframework.util.StringUtils;
 import org.springframework.util.xml.DomUtils;
 
 /**
- * @author Marcus da Coregio
+ * Marcus da Coregio
+ *
  * @since 5.7
  */
 public final class RelyingPartyRegistrationsBeanDefinitionParser implements BeanDefinitionParser {

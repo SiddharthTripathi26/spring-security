@@ -38,7 +38,8 @@ import org.springframework.web.server.ServerWebExchange;
  * {@code ReactiveOAuth2AuthorizedClientRepository} is
  * {@link WebSessionServerOAuth2AuthorizedClientRepository}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see OAuth2AuthorizedClientRepository
  * @see OAuth2AuthorizedClient

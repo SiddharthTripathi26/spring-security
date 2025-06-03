@@ -41,7 +41,8 @@ import org.springframework.security.crypto.password.PasswordEncoder;
  * asymmetry between attacker and defender.
  * </p>
  *
- * @author Simeon Macke
+ * Simeon Macke
+ *
  * @since 5.3
  */
 public class Argon2PasswordEncoder implements PasswordEncoder {

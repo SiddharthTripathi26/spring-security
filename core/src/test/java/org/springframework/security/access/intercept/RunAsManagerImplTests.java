@@ -32,7 +32,7 @@ import static org.assertj.core.api.Assertions.fail;
 /**
  * Tests {@link RunAsManagerImpl}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class RunAsManagerImplTests {
 

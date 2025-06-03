@@ -31,7 +31,8 @@ import org.springframework.security.authorization.method.PostFilterAuthorization
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0.3
  */
 public class PostFilterAspectTests {

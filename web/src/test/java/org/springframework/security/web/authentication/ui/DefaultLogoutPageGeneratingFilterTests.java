@@ -28,7 +28,8 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class DefaultLogoutPageGeneratingFilterTests {

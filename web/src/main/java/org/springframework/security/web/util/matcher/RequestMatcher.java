@@ -24,8 +24,8 @@ import jakarta.servlet.http.HttpServletRequest;
 /**
  * Simple strategy to match an <tt>HttpServletRequest</tt>.
  *
- * @author Luke Taylor
- * @author Eddú Meléndez
+ * Luke Taylor
+ *
  * @since 3.0.2
  */
 public interface RequestMatcher {

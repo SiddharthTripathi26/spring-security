@@ -32,7 +32,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link ServerCsrfTokenRequestAttributeHandler}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public class ServerCsrfTokenRequestAttributeHandlerTests {

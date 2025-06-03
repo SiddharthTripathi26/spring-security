@@ -29,7 +29,7 @@ import org.springframework.security.web.server.context.ServerSecurityContextRepo
  * A Kotlin DSL to configure [ServerHttpSecurity] basic authorization using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property authenticationManager the [ReactiveAuthenticationManager] used to authenticate.
  * @property securityContextRepository the [ServerSecurityContextRepository] used to save

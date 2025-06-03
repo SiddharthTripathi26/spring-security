@@ -19,7 +19,7 @@ package org.springframework.security.access.hierarchicalroles;
 /**
  * Exception that is thrown because of a cycle in the role hierarchy definition
  *
- * @author Michael Mayr
+ * Michael Mayr
  */
 public class CycleInRoleHierarchyException extends RuntimeException {
 

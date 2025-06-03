@@ -17,8 +17,8 @@
 package org.springframework.security.oauth2.core.endpoint;
 
 /**
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 5.1
  */
 public final class TestOAuth2AuthorizationExchanges {

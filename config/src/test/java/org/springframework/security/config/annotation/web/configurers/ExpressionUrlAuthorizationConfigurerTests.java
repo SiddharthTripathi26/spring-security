@@ -80,9 +80,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link ExpressionUrlAuthorizationConfigurer}
  *
- * @author Rob Winch
- * @author Eleftheria Stein
- * @author Yanming Zhou
+ * Rob Winch Eleftheria Stein Yanming Zhou
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class ExpressionUrlAuthorizationConfigurerTests {

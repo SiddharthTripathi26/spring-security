@@ -37,7 +37,7 @@ import org.springframework.web.method.support.ModelAndViewContainer;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @ExtendWith(MockitoExtension.class)

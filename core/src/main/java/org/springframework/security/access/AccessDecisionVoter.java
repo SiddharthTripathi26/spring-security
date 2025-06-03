@@ -28,7 +28,8 @@ import org.springframework.security.core.Authentication;
  * responses, and making the final authorization decision) is performed by an
  * {@link org.springframework.security.access.AccessDecisionManager}.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Use {@link AuthorizationManager} instead
  */
 @Deprecated

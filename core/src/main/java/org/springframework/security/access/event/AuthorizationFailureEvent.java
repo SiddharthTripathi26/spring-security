@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
  * or an {@link org.springframework.security.access.intercept.AfterInvocationManager
  * AfterInvocationManager}.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Use
  * {@link org.springframework.security.authorization.event.AuthorizationDeniedEvent}
  * instead

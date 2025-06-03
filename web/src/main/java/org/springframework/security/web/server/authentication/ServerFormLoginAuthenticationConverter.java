@@ -25,7 +25,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Converts a ServerWebExchange into a UsernamePasswordAuthenticationToken from the form
  * data HTTP parameters.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 @SuppressWarnings("deprecation")

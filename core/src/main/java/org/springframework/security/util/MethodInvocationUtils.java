@@ -31,7 +31,7 @@ import org.springframework.util.Assert;
  * All methods of this class return a
  * {@link org.springframework.security.util.SimpleMethodInvocation}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public final class MethodInvocationUtils {
 

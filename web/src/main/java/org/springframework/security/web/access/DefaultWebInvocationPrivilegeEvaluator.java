@@ -34,8 +34,8 @@ import org.springframework.web.context.ServletContextAware;
 /**
  * Allows users to determine whether they have privileges for a given web URI.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use {@link AuthorizationManagerWebInvocationPrivilegeEvaluator} instead
  */

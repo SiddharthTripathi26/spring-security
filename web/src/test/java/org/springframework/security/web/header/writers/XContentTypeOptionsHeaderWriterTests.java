@@ -25,7 +25,7 @@ import org.springframework.mock.web.MockHttpServletResponse;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class XContentTypeOptionsHeaderWriterTests {

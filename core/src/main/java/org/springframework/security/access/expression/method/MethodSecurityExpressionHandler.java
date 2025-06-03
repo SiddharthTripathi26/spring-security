@@ -26,7 +26,8 @@ import org.springframework.security.access.expression.SecurityExpressionHandler;
  * Extended expression-handler facade which adds methods which are specific to securing
  * method invocations.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public interface MethodSecurityExpressionHandler extends SecurityExpressionHandler<MethodInvocation> {

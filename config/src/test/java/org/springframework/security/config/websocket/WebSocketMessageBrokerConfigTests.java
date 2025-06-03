@@ -82,8 +82,7 @@ import static org.springframework.security.web.csrf.CsrfTokenAssert.assertThatCs
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 
 /**
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  */
 @ExtendWith({ SpringExtension.class, SpringTestContextExtension.class })
 @SecurityTestExecutionListeners

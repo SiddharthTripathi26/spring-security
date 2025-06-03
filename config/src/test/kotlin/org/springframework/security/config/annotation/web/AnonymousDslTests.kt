@@ -40,7 +40,7 @@ import java.util.*
 /**
  * Tests for [AnonymousDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class AnonymousDslTests {

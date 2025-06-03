@@ -42,8 +42,8 @@ import org.springframework.dao.DataRetrievalFailureException;
  * <tt>graceLoginsRemaining</tt>.
  * <p>
  *
- * @author Stefan Zoerner
- * @author Luke Taylor
+ * Stefan Zoerner Luke Taylor
+ *
  * @see org.springframework.security.ldap.ppolicy.PasswordPolicyControl
  * @see <a href=
  * "https://www.ibm.com/developerworks/tivoli/library/t-ldap-controls/">Stefan Zoerner's

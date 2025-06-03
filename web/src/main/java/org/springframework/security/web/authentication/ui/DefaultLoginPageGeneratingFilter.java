@@ -46,7 +46,8 @@ import org.springframework.web.util.HtmlUtils;
  *
  * Will only work if a redirect is used to the login page.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class DefaultLoginPageGeneratingFilter extends GenericFilterBean {

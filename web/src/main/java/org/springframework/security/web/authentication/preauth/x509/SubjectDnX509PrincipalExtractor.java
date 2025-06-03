@@ -42,7 +42,7 @@ import org.springframework.util.Assert;
  * The matches are case insensitive. So "emailAddress=(.*?)," will match
  * "EMAILADDRESS=jimi@hendrix.org, CN=..." giving a user name "jimi@hendrix.org"
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class SubjectDnX509PrincipalExtractor implements X509PrincipalExtractor, MessageSourceAware {
 

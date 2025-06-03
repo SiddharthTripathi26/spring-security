@@ -40,10 +40,8 @@ import static org.assertj.core.api.Assertions.fail;
 /**
  * Useful for debugging the container by itself.
  *
- * @author Luke Taylor
- * @author Rob Winch
- * @author Gunnar Hillert
- * @author Evgeniy Cheban
+ * Luke Taylor Rob Winch Gunnar Hillert Evgeniy Cheban
+ *
  * @since 3.0
  */
 public class ApacheDSContainerTests {

@@ -28,7 +28,8 @@ import org.springframework.core.convert.converter.ConditionalGenericConverter;
 import org.springframework.util.ClassUtils;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  */
 final class ObjectToListStringConverter implements ConditionalGenericConverter {

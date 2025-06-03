@@ -96,8 +96,8 @@ import org.springframework.util.StringUtils;
  * convertSubErrorCodesToExceptions} property to {@code true}, the codes will also be used
  * to control the exception raised.
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
+ *
  * @since 3.1
  */
 public final class ActiveDirectoryLdapAuthenticationProvider extends AbstractLdapAuthenticationProvider {

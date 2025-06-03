@@ -42,7 +42,8 @@ import org.springframework.util.StringUtils;
  * Allows mapping security constraints using {@link MessageMatcher} to the security
  * expressions.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  * @deprecated Use {@link MessageMatcherDelegatingAuthorizationManager} instead
  */

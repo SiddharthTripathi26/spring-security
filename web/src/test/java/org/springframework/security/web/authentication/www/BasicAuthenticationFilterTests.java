@@ -61,7 +61,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link BasicAuthenticationFilter}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class BasicAuthenticationFilterTests {
 

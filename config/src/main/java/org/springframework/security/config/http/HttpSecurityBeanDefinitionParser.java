@@ -66,9 +66,8 @@ import org.springframework.util.xml.DomUtils;
 /**
  * Sets up HTTP security: filter stack and protected URLs.
  *
- * @author Luke Taylor
- * @author Ben Alex
- * @author Rob Winch
+ * Luke Taylor Ben Alex Rob Winch
+ *
  * @since 2.0
  */
 public class HttpSecurityBeanDefinitionParser implements BeanDefinitionParser {
@@ -449,7 +448,7 @@ public class HttpSecurityBeanDefinitionParser implements BeanDefinitionParser {
 	 * parent {@link AuthenticationManager}. This is necessary because the parent
 	 * {@link AuthenticationManager} might not be a {@link ProviderManager}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	static final class ClearCredentialsMethodInvokingFactoryBean extends MethodInvokingFactoryBean {
 

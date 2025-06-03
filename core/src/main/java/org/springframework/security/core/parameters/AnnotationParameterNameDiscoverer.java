@@ -82,7 +82,8 @@ import org.springframework.util.ReflectionUtils;
  * {@link PrioritizedParameterNameDiscoverer} are an all or nothing operation.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see DefaultSecurityParameterNameDiscoverer
  */
@@ -170,8 +171,8 @@ public class AnnotationParameterNameDiscoverer implements ParameterNameDiscovere
 	/**
 	 * Strategy interface for looking up the parameter names.
 	 *
-	 * @param <T> the type to inspect (i.e. {@link Method} or {@link Constructor})
-	 * @author Rob Winch
+	 * @param <T> the type to inspect (i.e. {@link Method} or {@link Constructor}) Rob
+	 * Winch
 	 * @since 3.2
 	 */
 	@FunctionalInterface

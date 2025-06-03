@@ -26,7 +26,8 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 /**
  * Utility class for {@code JsonNode}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  */
 abstract class JsonNodeUtils {

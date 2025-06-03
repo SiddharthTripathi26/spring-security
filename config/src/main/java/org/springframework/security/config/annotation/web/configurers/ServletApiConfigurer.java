@@ -55,7 +55,8 @@ import org.springframework.security.web.servletapi.SecurityContextHolderAwareReq
  * {@link SecurityContextHolderAwareRequestFilter}</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class ServletApiConfigurer<H extends HttpSecurityBuilder<H>>

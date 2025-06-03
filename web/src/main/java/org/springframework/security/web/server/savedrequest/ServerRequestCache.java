@@ -27,7 +27,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Saves a {@link ServerHttpRequest} so it can be "replayed" later. This is useful for
  * when a page was requested and authentication is necessary.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public interface ServerRequestCache {

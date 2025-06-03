@@ -36,7 +36,8 @@ import org.springframework.security.ldap.DefaultSpringSecurityContextSource;
  * first as the userDn, then reconnect as the user in order to retrieve any
  * password-policy control sent with the response, even if an exception occurs.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class PasswordPolicyAwareContextSource extends DefaultSpringSecurityContextSource {

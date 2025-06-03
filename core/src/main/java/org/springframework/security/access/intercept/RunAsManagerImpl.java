@@ -50,8 +50,8 @@ import org.springframework.util.Assert;
  * reading them in, such as provided for example in
  * {@link org.springframework.security.core.userdetails.jdbc.JdbcDaoImpl}.
  *
- * @author Ben Alex
- * @author colin sampaleanu
+ * Ben Alex colin sampaleanu
+ *
  * @deprecated Authentication is now separated from authorization in Spring Security. This
  * class is only used by now-deprecated components. There is not yet an equivalent
  * replacement in Spring Security.

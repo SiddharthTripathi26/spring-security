@@ -52,7 +52,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0.3
  */
 public class AnnotationSecurityAspectTests {

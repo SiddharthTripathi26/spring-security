@@ -21,7 +21,8 @@ import java.util.Collection;
 import org.springframework.security.core.GrantedAuthority;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public final class NullRoleHierarchy implements RoleHierarchy {

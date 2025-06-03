@@ -59,7 +59,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for {@link OAuth2AuthorizationRequestRedirectFilter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2AuthorizationRequestRedirectFilterTests {
 

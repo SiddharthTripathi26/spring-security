@@ -41,8 +41,8 @@ import org.springframework.util.Assert;
  * invoke the {@link MethodInvocation} by evaluating if the {@link Authentication}
  * contains a specified authority from the JSR-250 security annotations.
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.6
  */
 public final class Jsr250AuthorizationManager implements AuthorizationManager<MethodInvocation> {

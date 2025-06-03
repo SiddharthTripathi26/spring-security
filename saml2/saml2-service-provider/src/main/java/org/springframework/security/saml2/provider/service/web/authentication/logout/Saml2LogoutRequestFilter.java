@@ -56,7 +56,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * A filter for handling logout requests in the form of a &lt;saml2:LogoutRequest&gt; sent
  * from the asserting party.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see Saml2LogoutRequestValidator
  */

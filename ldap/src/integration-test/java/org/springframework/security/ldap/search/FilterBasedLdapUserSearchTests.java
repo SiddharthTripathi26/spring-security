@@ -36,8 +36,8 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for FilterBasedLdapUserSearch.
  *
- * @author Luke Taylor
- * @author Eddú Meléndez
+ * Luke Taylor
+ *
  */
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration(classes = ApacheDsContainerConfig.class)

@@ -30,7 +30,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 import static org.assertj.core.api.Assertions.assertThatNoException;
 
 /**
- * @author TSARDD
+ * TSARDD
+ *
  * @since 18-okt-2007
  */
 public class SimpleRoles2GrantedAuthoritiesMapperTests {

@@ -24,7 +24,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Used to request authentication
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 @FunctionalInterface

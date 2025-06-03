@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  * Forward Authentication Success Handler
  * </p>
  *
- * @author Shazin Sadakath
+ * Shazin Sadakath
+ *
  * @since 4.1
  *
  */

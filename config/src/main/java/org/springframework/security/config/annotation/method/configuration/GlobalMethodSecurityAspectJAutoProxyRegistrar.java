@@ -34,7 +34,8 @@ import org.springframework.core.type.AnnotationMetadata;
  * EnableAspectJAutoProxy.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @deprecated Use {@link EnableMethodSecurity} instead
  */

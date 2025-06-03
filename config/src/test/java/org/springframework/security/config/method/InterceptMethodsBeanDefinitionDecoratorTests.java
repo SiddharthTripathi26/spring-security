@@ -49,7 +49,7 @@ import static org.mockito.BDDMockito.given;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration(locations = "classpath:org/springframework/security/config/method-security.xml")

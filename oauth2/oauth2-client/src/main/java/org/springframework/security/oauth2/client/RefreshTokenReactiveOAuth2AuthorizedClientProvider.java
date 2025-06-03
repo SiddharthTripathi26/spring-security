@@ -39,7 +39,8 @@ import org.springframework.util.Assert;
  * An implementation of a {@link ReactiveOAuth2AuthorizedClientProvider} for the
  * {@link AuthorizationGrantType#REFRESH_TOKEN refresh_token} grant.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see ReactiveOAuth2AuthorizedClientProvider
  * @see WebClientReactiveRefreshTokenTokenResponseClient

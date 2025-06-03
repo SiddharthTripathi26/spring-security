@@ -24,7 +24,7 @@ import org.springframework.security.web.util.matcher.RequestMatcher
  * A Kotlin DSL to configure the [HttpSecurity] HTTP Strict Transport Security header using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property maxAgeInSeconds the value (in seconds) for the max-age directive of the
  * Strict-Transport-Security header.

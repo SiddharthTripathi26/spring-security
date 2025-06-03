@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * Utility methods for {@link RoleHierarchy}.
  *
- * @author Thomas Darimont
+ * Thomas Darimont
+ *
  * @since 4.2.0
  */
 public final class RoleHierarchyUtils {

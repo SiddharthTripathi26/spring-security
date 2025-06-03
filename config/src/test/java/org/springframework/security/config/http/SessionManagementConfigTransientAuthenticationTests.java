@@ -34,7 +34,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 
 /**
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class SessionManagementConfigTransientAuthenticationTests {

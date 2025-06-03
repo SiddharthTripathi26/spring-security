@@ -25,8 +25,8 @@ import org.springframework.security.core.Authentication;
 /**
  * An {@link ApplicationEvent} which indicates successful authorization.
  *
- * @author Parikshit Dutta
- * @author Josh Cummings
+ * Parikshit Dutta Josh Cummings
+ *
  * @since 5.7
  */
 public class AuthorizationGrantedEvent<T> extends AuthorizationEvent {

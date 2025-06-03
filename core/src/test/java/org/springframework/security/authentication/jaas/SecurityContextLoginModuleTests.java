@@ -40,7 +40,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests SecurityContextLoginModule
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class SecurityContextLoginModuleTests {
 

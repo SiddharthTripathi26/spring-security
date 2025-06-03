@@ -24,7 +24,8 @@ import org.springframework.security.core.context.SecurityContext;
  * Tests Explicitly specifying the {@link SecurityContext} on
  * {@link DelegatingSecurityContextScheduledExecutorService}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  *
  */

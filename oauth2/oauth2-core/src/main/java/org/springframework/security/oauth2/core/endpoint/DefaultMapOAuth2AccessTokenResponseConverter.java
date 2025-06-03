@@ -31,7 +31,8 @@ import org.springframework.util.StringUtils;
  * A {@link Converter} that converts the provided OAuth 2.0 Access Token Response
  * parameters to an {@link OAuth2AccessTokenResponse}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.6
  */
 public final class DefaultMapOAuth2AccessTokenResponseConverter

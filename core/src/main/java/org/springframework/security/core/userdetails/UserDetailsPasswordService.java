@@ -19,7 +19,8 @@ package org.springframework.security.core.userdetails;
 /**
  * An API for changing a {@link UserDetails} password.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public interface UserDetailsPasswordService {

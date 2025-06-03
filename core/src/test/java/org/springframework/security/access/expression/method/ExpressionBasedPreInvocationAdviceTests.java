@@ -35,7 +35,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link ExpressionBasedPreInvocationAdvice}
  *
- * @author Maksim Vinogradov
+ * Maksim Vinogradov
+ *
  * @since 5.2
  */
 @ExtendWith(MockitoExtension.class)

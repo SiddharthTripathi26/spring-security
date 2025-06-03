@@ -25,7 +25,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Simeon Macke
+ * Simeon Macke
  */
 public class Argon2EncodingUtilsTests {
 

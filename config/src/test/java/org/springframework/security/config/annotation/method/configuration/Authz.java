@@ -22,8 +22,8 @@ import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Component;
 
 /**
- * @author Rob Winch
- * @author Evgeniy Cheban
+ * Rob Winch Evgeniy Cheban
+ *
  * @since 5.0
  */
 @Component

@@ -37,7 +37,7 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author David Herberth
+ * David Herberth
  */
 @ExtendWith(MockitoExtension.class)
 public class ServerWebExchangeDelegatingServerHttpHeadersWriterTests {

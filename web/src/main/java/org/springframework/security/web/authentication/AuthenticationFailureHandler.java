@@ -34,7 +34,8 @@ import org.springframework.security.core.AuthenticationException;
  * {@link CredentialsExpiredException} might cause a redirect to a web controller which
  * allowed the user to change their password.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public interface AuthenticationFailureHandler {

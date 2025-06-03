@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests {@link UnanimousBased}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class UnanimousBasedTests {
 

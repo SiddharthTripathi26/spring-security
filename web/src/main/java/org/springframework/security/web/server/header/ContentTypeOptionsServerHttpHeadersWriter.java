@@ -23,7 +23,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Adds X-Content-Type-Options: nosniff
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class ContentTypeOptionsServerHttpHeadersWriter implements ServerHttpHeadersWriter {

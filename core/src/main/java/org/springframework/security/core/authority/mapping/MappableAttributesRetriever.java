@@ -23,7 +23,8 @@ import java.util.Set;
  * attribute strings (for example the list of all available J2EE roles in a web or EJB
  * application).
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public interface MappableAttributesRetriever {

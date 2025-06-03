@@ -21,7 +21,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Application event which indicates successful logout
  *
- * @author Onur Kagan Ozcan
+ * Onur Kagan Ozcan
+ *
  * @since 5.2.0
  */
 public class LogoutSuccessEvent extends AbstractAuthenticationEvent {

@@ -36,7 +36,8 @@ import org.springframework.security.crypto.keygen.KeyGenerators;
  * Also supports plain text passwords, so can safely be used in cases when both encoded
  * and non-encoded passwords are in use or when a null implementation is required.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @deprecated Digest based password encoding is not considered secure. Instead use an
  * adaptive one way function like BCryptPasswordEncoder, Pbkdf2PasswordEncoder, or
  * SCryptPasswordEncoder. Even better use {@link DelegatingPasswordEncoder} which supports

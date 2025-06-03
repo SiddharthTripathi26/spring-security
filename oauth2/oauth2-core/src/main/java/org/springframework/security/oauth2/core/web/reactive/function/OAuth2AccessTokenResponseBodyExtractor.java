@@ -45,7 +45,8 @@ import org.springframework.web.reactive.function.BodyExtractors;
  * Provides a way to create an {@link OAuth2AccessTokenResponse} from a
  * {@link ReactiveHttpInputMessage}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 class OAuth2AccessTokenResponseBodyExtractor

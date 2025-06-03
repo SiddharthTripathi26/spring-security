@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link ContentSecurityPolicyServerHttpHeadersWriter}.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
  */
 public class ContentSecurityPolicyServerHttpHeadersWriterTests {
 

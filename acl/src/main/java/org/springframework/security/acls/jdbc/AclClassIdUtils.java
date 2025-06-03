@@ -37,7 +37,7 @@ import org.springframework.util.Assert;
  * {@link ObjectIdentity#getIdentifier()} into the correct Java type as specified by
  * <code>acl_class.class_id_type</code>.
  *
- * @author paulwheeler
+ * paulwheeler
  */
 class AclClassIdUtils {
 

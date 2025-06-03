@@ -35,7 +35,8 @@ import org.springframework.web.reactive.function.BodyInserters;
  * <p>
  * <b>NOTE:</b> This implementation uses the Nimbus OAuth 2.0 SDK internally.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see ReactiveOAuth2AccessTokenResponseClient
  * @see OAuth2AuthorizationCodeGrantRequest

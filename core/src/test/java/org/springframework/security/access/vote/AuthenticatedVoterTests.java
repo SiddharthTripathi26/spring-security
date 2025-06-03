@@ -35,7 +35,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link AuthenticatedVoter}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticatedVoterTests {
 

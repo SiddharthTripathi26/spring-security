@@ -35,7 +35,7 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @ExtendWith(MockitoExtension.class)

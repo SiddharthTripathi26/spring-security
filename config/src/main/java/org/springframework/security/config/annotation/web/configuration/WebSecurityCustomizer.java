@@ -33,7 +33,8 @@ import org.springframework.security.config.annotation.web.builders.WebSecurity;
  * }
  * </pre>
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
+ *
  * @since 5.4
  */
 @FunctionalInterface

@@ -73,7 +73,8 @@ import org.springframework.security.web.context.RequestAttributeSecurityContextR
  * {@link AuthenticationUserDetailsService} is specified</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class X509Configurer<H extends HttpSecurityBuilder<H>>

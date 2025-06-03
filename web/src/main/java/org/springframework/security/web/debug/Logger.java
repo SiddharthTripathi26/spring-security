@@ -25,7 +25,8 @@ import org.apache.commons.logging.LogFactory;
 /**
  * Controls output for the Spring Security debug feature.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 final class Logger {

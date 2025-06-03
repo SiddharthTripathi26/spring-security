@@ -25,7 +25,7 @@ import org.springframework.security.access.intercept.AbstractSecurityInterceptor
  * Implemented by classes that store and can identify the {@link ConfigAttribute}s that
  * applies to a given secure object invocation.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface SecurityMetadataSource extends AopInfrastructureBean {
 

@@ -38,7 +38,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Dayan Kodippily
+ * Dayan Kodippily
  */
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration(

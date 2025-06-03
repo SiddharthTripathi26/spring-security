@@ -40,7 +40,7 @@ import java.util.Map;
  * The release train generated will contain M1, M2, M3, RC1 and GA versions
  * mapped to their respective dates in the train.
  *
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public final class SpringReleaseTrain {
 	private final SpringReleaseTrainSpec releaseTrainSpec;

@@ -25,8 +25,8 @@ import org.gradle.plugins.ide.idea.IdeaPlugin
  * Plugin to allow optional and provided dependency configurations to work with the
  * standard gradle 'idea' plugin
  *
- * @author Phillip Webb
- * @author Brian Clozel
+ *  Phillip Webb
+ *  Brian Clozel
  * @link https://youtrack.jetbrains.com/issue/IDEA-107046
  * @link https://youtrack.jetbrains.com/issue/IDEA-117668
  */

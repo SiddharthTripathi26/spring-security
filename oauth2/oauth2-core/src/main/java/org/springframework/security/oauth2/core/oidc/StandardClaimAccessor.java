@@ -26,7 +26,8 @@ import org.springframework.util.CollectionUtils;
  * A {@link ClaimAccessor} for the &quot;Standard Claims&quot; that can be returned either
  * in the UserInfo Response or the ID Token.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see ClaimAccessor
  * @see StandardClaimNames

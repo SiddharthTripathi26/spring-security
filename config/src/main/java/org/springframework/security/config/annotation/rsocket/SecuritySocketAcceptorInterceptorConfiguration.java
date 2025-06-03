@@ -26,7 +26,8 @@ import org.springframework.security.rsocket.core.SecuritySocketAcceptorIntercept
 import org.springframework.security.rsocket.util.matcher.PayloadExchangeMatcher.MatchResult;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 @Configuration(proxyBeanMethods = false)

@@ -29,8 +29,7 @@ import org.springframework.security.access.intercept.method.MockMethodInvocation
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Luke Taylor
- * @author Ben Alex
+ * Luke Taylor Ben Alex
  */
 public class Jsr250MethodSecurityMetadataSourceTests {
 

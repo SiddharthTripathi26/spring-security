@@ -32,8 +32,8 @@ import org.springframework.web.server.WebSession;
  * An implementation of an {@link ServerAuthorizationRequestRepository} that stores
  * {@link OAuth2AuthorizationRequest} in the {@code WebSession}.
  *
- * @author Rob Winch
- * @author Steve Riesenberg
+ * Rob Winch Steve Riesenberg
+ *
  * @since 5.1
  * @see AuthorizationRequestRepository
  * @see OAuth2AuthorizationRequest

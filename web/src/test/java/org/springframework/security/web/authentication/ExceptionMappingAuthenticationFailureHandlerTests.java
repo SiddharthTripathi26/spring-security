@@ -27,7 +27,7 @@ import org.springframework.security.authentication.BadCredentialsException;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class ExceptionMappingAuthenticationFailureHandlerTests {
 

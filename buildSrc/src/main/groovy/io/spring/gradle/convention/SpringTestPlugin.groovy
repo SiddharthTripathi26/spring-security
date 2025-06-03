@@ -19,7 +19,7 @@ package io.spring.gradle.convention;
 import org.gradle.api.Project;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  */
 public class SpringTestPlugin extends AbstractSpringJavaPlugin {
 

@@ -20,7 +20,8 @@ package org.springframework.security.oauth2.jwt;
  * This exception is thrown when an error occurs while attempting to encode a JSON Web
  * Token (JWT).
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.6
  */
 public class JwtEncodingException extends JwtException {

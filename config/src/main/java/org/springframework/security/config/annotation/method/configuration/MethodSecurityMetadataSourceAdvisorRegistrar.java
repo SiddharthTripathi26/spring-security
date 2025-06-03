@@ -29,7 +29,8 @@ import org.springframework.util.MultiValueMap;
  * based method security (i.e. do not do it when using ASPECTJ). The conditional logic is
  * controlled through {@link GlobalMethodSecuritySelector}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0.2
  * @see GlobalMethodSecuritySelector
  * @deprecated Use {@link MethodSecuritySelector} instead

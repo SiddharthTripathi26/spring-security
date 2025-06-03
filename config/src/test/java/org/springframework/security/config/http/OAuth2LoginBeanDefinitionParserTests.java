@@ -92,7 +92,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link OAuth2LoginBeanDefinitionParser}.
  *
- * @author Ruby Hartono
+ * Ruby Hartono
  */
 @ExtendWith({ SpringExtension.class, SpringTestContextExtension.class })
 @SecurityTestExecutionListeners

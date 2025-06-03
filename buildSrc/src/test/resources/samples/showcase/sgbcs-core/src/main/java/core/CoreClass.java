@@ -2,7 +2,7 @@ package core;
 
 /**
  *
- * @author Rob Winch
+ *  Rob Winch
  *
  */
 public class CoreClass {

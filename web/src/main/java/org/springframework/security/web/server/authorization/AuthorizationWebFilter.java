@@ -30,8 +30,8 @@ import org.springframework.web.server.WebFilter;
 import org.springframework.web.server.WebFilterChain;
 
 /**
- * @author Rob Winch
- * @author Mathieu Ouellet
+ * Rob Winch Mathieu Ouellet
+ *
  * @since 5.0
  */
 public class AuthorizationWebFilter implements WebFilter {

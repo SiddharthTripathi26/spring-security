@@ -27,8 +27,7 @@ import org.springframework.security.core.userdetails.UserDetailsService;
  * @param <B> the type of the {@link ProviderManagerBuilder}
  * @param <C> the {@link UserDetailsServiceConfigurer} (or this)
  * @param <U> the type of UserDetailsService being used to allow for returning the
- * concrete UserDetailsService.
- * @author Rob Winch
+ * concrete UserDetailsService. Rob Winch
  * @since 3.2
  */
 public class UserDetailsServiceConfigurer<B extends ProviderManagerBuilder<B>, C extends UserDetailsServiceConfigurer<B, C, U>, U extends UserDetailsService>

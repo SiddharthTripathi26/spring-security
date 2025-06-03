@@ -35,8 +35,8 @@ import org.springframework.test.web.servlet.get
 /**
  * Tests for [XssProtectionConfigDsl]
  *
- * @author Eleftheria Stein
- * @author Daniel Garnier-Moiroux
+ *  Eleftheria Stein
+ *  Daniel Garnier-Moiroux
  */
 @ExtendWith(SpringTestContextExtension::class)
 class XssProtectionConfigDslTests {

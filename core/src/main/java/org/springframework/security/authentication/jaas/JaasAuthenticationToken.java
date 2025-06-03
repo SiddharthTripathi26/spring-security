@@ -28,7 +28,7 @@ import org.springframework.security.core.SpringSecurityCoreVersion;
  * UsernamePasswordAuthenticationToken extension to carry the Jaas LoginContext that the
  * user was logged into
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class JaasAuthenticationToken extends UsernamePasswordAuthenticationToken {
 

@@ -26,8 +26,7 @@ import org.springframework.security.config.test.SpringTestContext;
 import org.springframework.security.config.test.SpringTestContextExtension;
 
 /**
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class Sec2377Tests {

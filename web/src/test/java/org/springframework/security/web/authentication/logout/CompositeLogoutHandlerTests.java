@@ -36,8 +36,9 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Eddú Meléndez
- * @author Rob Winch
+ *
+ * Rob Winch
+ *
  * @since 4.2.0
  */
 public class CompositeLogoutHandlerTests {

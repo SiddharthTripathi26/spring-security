@@ -50,8 +50,8 @@ import org.springframework.util.Assert;
  * A single instance should usually be shared amongst the beans that require expression
  * support.
  *
- * @author Luke Taylor
- * @author Evgeniy Cheban
+ * Luke Taylor Evgeniy Cheban
+ *
  * @since 3.0
  */
 public class DefaultMethodSecurityExpressionHandler extends AbstractSecurityExpressionHandler<MethodInvocation>

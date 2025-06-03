@@ -27,7 +27,8 @@ import org.springframework.test.web.servlet.htmlunit.HostRequestMatcher;
 import org.springframework.test.web.servlet.htmlunit.webdriver.WebConnectionHtmlUnitDriver;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public final class WebTestClientHtmlUnitDriverBuilder {

@@ -19,7 +19,8 @@ package org.springframework.security.oauth2.core;
 import java.time.Instant;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public final class TestOAuth2RefreshTokens {

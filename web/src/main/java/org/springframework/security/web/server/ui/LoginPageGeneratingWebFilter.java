@@ -41,7 +41,8 @@ import org.springframework.web.util.HtmlUtils;
 /**
  * Generates a default log in page used for authenticating users.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class LoginPageGeneratingWebFilter implements WebFilter {

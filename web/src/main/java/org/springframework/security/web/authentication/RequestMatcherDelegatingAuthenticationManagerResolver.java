@@ -37,7 +37,8 @@ import org.springframework.util.Assert;
  * instances based upon the type of {@link HttpServletRequest} passed into
  * {@link #resolve(HttpServletRequest)}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.7
  */
 public final class RequestMatcherDelegatingAuthenticationManagerResolver

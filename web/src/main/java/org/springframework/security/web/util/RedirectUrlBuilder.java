@@ -23,7 +23,8 @@ import org.springframework.util.Assert;
  *
  * Could probably make more use of the classes in java.net for this.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class RedirectUrlBuilder {

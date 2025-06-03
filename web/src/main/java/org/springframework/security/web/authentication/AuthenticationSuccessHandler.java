@@ -35,7 +35,8 @@ import org.springframework.security.core.Authentication;
  * {@link AbstractAuthenticationProcessingFilter} and subclasses). Other logic may also be
  * included if required.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public interface AuthenticationSuccessHandler {

@@ -38,8 +38,8 @@ import org.springframework.core.log.LogMessage;
  * <p>
  * See Spring Security Jira SEC-477.
  *
- * @author Ruud Senden
- * @author Stephane Manciot
+ * Ruud Senden Stephane Manciot
+ *
  * @since 2.0
  */
 final class DefaultWASUsernameAndGroupsExtractor implements WASUsernameAndGroupsExtractor {

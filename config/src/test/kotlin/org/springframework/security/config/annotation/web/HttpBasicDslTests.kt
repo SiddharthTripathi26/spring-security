@@ -46,7 +46,7 @@ import org.springframework.web.bind.annotation.RestController
 /**
  * Tests for [HttpBasicDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class HttpBasicDslTests {

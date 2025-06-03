@@ -21,7 +21,7 @@ import jakarta.annotation.security.RolesAllowed;
 import org.springframework.security.access.prepost.PreAuthorize;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class HelloWorldMessageService implements MessageService {
 

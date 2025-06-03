@@ -25,7 +25,8 @@ import org.springframework.security.oauth2.core.OAuth2AuthorizationException;
  * Handles when an OAuth 2.0 Client fails to authorize (or re-authorize) via the
  * Authorization Server or Resource Server.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see OAuth2AuthorizedClient
  * @see OAuth2AuthorizedClientManager

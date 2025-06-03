@@ -24,7 +24,7 @@ import org.gradle.plugins.ide.eclipse.EclipsePlugin
  * Plugin to tweak .classpath settings so that eclipse/sts/vscode can
  * be imported cleanly.
  *
- * @author Janne Valkealahti
+ *  Janne Valkealahti
  */
 class EclipsePlugin implements Plugin<Project> {
 

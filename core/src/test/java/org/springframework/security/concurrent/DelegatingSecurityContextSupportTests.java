@@ -23,7 +23,8 @@ import org.springframework.security.core.context.SecurityContext;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  *
  */

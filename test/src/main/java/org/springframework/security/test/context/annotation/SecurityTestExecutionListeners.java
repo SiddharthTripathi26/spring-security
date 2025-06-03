@@ -34,7 +34,8 @@ import org.springframework.test.context.TestExecutionListeners;
  * need to setup an {@link ApplicationContext}). This annotation is a meta annotation that
  * only enables Spring Security's {@link TestExecutionListeners}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0.2
  * @see WithSecurityContextTestExecutionListener
  * @see ReactorContextTestExecutionListener

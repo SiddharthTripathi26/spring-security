@@ -24,7 +24,8 @@ import org.springframework.util.Assert;
  * An OAuth 2.0 Client Credentials Grant request that holds the client's credentials in
  * {@link #getClientRegistration()}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see AbstractOAuth2AuthorizationGrantRequest
  * @see ClientRegistration

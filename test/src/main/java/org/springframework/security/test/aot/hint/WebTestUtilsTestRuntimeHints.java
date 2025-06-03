@@ -29,7 +29,8 @@ import org.springframework.util.ClassUtils;
  * {@link TestRuntimeHintsRegistrar} implementation that register runtime hints for
  * {@link org.springframework.security.test.web.support.WebTestUtils}.
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
+ *
  * @since 6.0
  */
 class WebTestUtilsTestRuntimeHints implements TestRuntimeHintsRegistrar {

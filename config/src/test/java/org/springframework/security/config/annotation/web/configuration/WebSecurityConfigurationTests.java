@@ -76,10 +76,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link WebSecurityConfiguration}.
  *
- * @author Rob Winch
- * @author Joe Grandja
- * @author Evgeniy Cheban
- * @author Marcus Da Coregio
+ * Rob Winch Joe Grandja Evgeniy Cheban Marcus Da Coregio
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class WebSecurityConfigurationTests {

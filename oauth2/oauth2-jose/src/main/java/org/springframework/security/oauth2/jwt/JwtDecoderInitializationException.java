@@ -20,7 +20,8 @@ package org.springframework.security.oauth2.jwt;
  * An exception thrown when a {@link JwtDecoder} or {@link ReactiveJwtDecoder}'s lazy
  * initialization fails.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public class JwtDecoderInitializationException extends RuntimeException {

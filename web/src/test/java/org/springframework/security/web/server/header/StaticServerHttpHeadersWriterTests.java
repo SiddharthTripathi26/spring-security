@@ -29,7 +29,8 @@ import org.springframework.web.server.ServerWebExchange;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class StaticServerHttpHeadersWriterTests {

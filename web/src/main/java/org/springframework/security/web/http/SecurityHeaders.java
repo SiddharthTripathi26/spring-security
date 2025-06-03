@@ -24,7 +24,8 @@ import org.springframework.util.Assert;
 /**
  * Utilities for interacting with {@link HttpHeaders}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public final class SecurityHeaders {

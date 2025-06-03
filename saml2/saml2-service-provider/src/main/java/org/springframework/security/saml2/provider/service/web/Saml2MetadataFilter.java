@@ -37,8 +37,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
 /**
  * A {@link jakarta.servlet.Filter} that returns the metadata for a Relying Party
  *
- * @author Jakub Kubrynski
- * @author Josh Cummings
+ * Jakub Kubrynski Josh Cummings
+ *
  * @since 5.4
  */
 public final class Saml2MetadataFilter extends OncePerRequestFilter {

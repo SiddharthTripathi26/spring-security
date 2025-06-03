@@ -41,7 +41,7 @@ import org.springframework.core.annotation.RepeatableContainers;
  * `@PreAuthorize` declaration. If both custom annotations are used on the same method,
  * then it's unclear which `@PreAuthorize` expression Spring Security should use.
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 final class AuthorizationAnnotationUtils {
 

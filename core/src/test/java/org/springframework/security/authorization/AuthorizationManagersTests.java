@@ -23,7 +23,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link AuthorizationManagers}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 class AuthorizationManagersTests {
 

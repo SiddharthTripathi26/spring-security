@@ -48,8 +48,7 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  */
 public class AbstractSecurityWebApplicationInitializerTests {
 

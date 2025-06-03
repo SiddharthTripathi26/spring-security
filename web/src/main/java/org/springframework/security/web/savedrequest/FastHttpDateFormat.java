@@ -29,8 +29,7 @@ import java.util.TimeZone;
  * <p>
  * This class is based on code in Apache Tomcat.
  *
- * @author Remy Maucherat
- * @author Andrey Grebnev
+ * Remy Maucherat Andrey Grebnev
  */
 public final class FastHttpDateFormat {
 

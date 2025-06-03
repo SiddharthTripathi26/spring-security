@@ -28,7 +28,7 @@ import org.springframework.util.Assert;
  * alternative <code>Sid</code> implementation that uses some other identifier.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class PrincipalSid implements Sid {
 

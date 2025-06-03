@@ -52,7 +52,7 @@ import java.util.*
 /**
  * Tests for [ServerHttpBasicDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerHttpBasicDslTests {

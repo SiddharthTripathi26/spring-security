@@ -17,7 +17,7 @@
 package org.springframework.security.rsocket.util.matcher;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class PayloadExchangeMatcherEntry<T> {
 

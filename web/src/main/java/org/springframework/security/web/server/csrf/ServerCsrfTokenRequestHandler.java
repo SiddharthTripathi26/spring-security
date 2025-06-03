@@ -27,7 +27,8 @@ import org.springframework.web.server.ServerWebExchange;
  * of this interface may choose to perform additional tasks or customize how the token is
  * made available to the application through exchange attributes.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  * @see ServerCsrfTokenRequestAttributeHandler
  */

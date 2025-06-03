@@ -47,7 +47,7 @@ import org.springframework.security.web.authentication.WebAuthenticationDetailsS
 /**
  * Tests for [OAuth2LoginDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class OAuth2LoginDslTests {

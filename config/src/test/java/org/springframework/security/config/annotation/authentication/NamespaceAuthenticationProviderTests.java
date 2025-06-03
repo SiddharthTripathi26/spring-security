@@ -36,7 +36,7 @@ import static org.springframework.security.test.web.servlet.request.SecurityMock
 import static org.springframework.security.test.web.servlet.response.SecurityMockMvcResultMatchers.authenticated;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class NamespaceAuthenticationProviderTests {

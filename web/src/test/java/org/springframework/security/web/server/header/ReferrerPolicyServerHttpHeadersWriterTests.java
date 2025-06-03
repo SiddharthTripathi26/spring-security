@@ -30,7 +30,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link ReferrerPolicyServerHttpHeadersWriter}.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
  */
 public class ReferrerPolicyServerHttpHeadersWriterTests {
 

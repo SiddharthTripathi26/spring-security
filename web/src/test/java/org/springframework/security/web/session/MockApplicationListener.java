@@ -22,7 +22,7 @@ import org.springframework.context.ApplicationListener;
 /**
  * Listener for tests
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class MockApplicationListener implements ApplicationListener<ApplicationEvent> {
 

@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * An OAuth 2.0 Refresh Token Grant request that holds the {@link OAuth2RefreshToken
  * refresh token} credential granted to the {@link #getClientRegistration() client}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see AbstractOAuth2AuthorizationGrantRequest
  * @see OAuth2RefreshToken

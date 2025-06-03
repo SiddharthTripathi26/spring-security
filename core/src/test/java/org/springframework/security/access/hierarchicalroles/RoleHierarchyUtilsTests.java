@@ -31,7 +31,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link RoleHierarchyUtils}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class RoleHierarchyUtilsTests {
 

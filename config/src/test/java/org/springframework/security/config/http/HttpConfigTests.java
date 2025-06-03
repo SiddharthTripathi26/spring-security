@@ -52,8 +52,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class HttpConfigTests {

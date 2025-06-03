@@ -37,8 +37,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
+ *
  * @since 3.0
  */
 @ExtendWith(MockitoExtension.class)

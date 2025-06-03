@@ -49,8 +49,8 @@ import org.springframework.util.Assert;
  * {@link PostAuthorize} for methods that return {@link Mono} or {@link Flux} and Kotlin
  * coroutine functions.
  *
- * @author Rob Winch
- * @author Eleftheria Stein
+ * Rob Winch Eleftheria Stein
+ *
  * @since 5.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerBeforeReactiveMethodInterceptor}

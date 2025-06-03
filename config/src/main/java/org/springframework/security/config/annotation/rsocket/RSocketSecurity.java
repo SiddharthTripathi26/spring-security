@@ -103,11 +103,10 @@ import org.springframework.security.rsocket.util.matcher.RoutePayloadExchangeMat
  * }
  * </pre>
  *
- * @author Rob Winch
- * @author Jesús Ascama Arias
- * @author Luis Felipe Vega
- * @author Manuel Tejeda
- * @author Ebert Toribio
+ * Rob Winch
+ *
+ * Luis Felipe Vega Manuel Tejeda Ebert Toribio
+ *
  * @since 5.2
  */
 public class RSocketSecurity {

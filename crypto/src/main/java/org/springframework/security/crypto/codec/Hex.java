@@ -22,7 +22,8 @@ package org.springframework.security.crypto.codec;
  * <p>
  * For internal use only.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public final class Hex {

@@ -44,7 +44,7 @@ import java.lang.annotation.Target;
  * public void delete(Contact contact);
  * </pre>
  *
- * @author Mark St.Godard
+ * Mark St.Godard
  */
 @Target({ ElementType.METHOD, ElementType.TYPE })
 @Retention(RetentionPolicy.RUNTIME)

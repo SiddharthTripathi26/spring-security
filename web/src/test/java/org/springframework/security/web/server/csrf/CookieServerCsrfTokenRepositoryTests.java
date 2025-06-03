@@ -32,9 +32,8 @@ import org.springframework.util.StringUtils;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Eric Deandrea
- * @author Thomas Vitale
- * @author Alonso Araya
+ * Eric Deandrea Thomas Vitale Alonso Araya
+ *
  * @since 5.1
  */
 public class CookieServerCsrfTokenRepositoryTests {

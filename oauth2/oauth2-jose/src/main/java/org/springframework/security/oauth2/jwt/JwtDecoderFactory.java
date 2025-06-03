@@ -21,8 +21,7 @@ package org.springframework.security.oauth2.jwt;
  * provides contextual information used to create a specific {@code JwtDecoder}.
  *
  * @param <C> The type that provides contextual information used to create a specific
- * {@code JwtDecoder}.
- * @author Joe Grandja
+ * {@code JwtDecoder}. Joe Grandja
  * @since 5.2
  * @see JwtDecoder
  */

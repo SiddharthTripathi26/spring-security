@@ -83,8 +83,8 @@ import org.springframework.util.CollectionUtils;
  * {@code AuthenticationManager} if one has been set. So in this situation, the parent
  * should not generally be configured to publish events or there will be duplicates.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
+ *
  * @see DefaultAuthenticationEventPublisher
  */
 public class ProviderManager implements AuthenticationManager, MessageSourceAware, InitializingBean {

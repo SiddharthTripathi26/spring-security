@@ -34,7 +34,8 @@ import org.springframework.util.StringUtils;
 import org.springframework.util.xml.DomUtils;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  * @deprecated Use {@code <intercept-methods>}, {@code <method-security>}, or
  * {@code @EnableMethodSecurity}

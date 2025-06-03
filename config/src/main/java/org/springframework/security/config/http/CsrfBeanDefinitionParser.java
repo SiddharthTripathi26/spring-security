@@ -58,8 +58,8 @@ import org.springframework.util.StringUtils;
 /**
  * Parser for the {@code CsrfFilter}.
  *
- * @author Rob Winch
- * @author Ankur Pathak
+ * Rob Winch Ankur Pathak
+ *
  * @since 3.2
  */
 public class CsrfBeanDefinitionParser implements BeanDefinitionParser {

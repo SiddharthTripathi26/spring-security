@@ -25,7 +25,7 @@ import org.springframework.security.web.csrf.DefaultCsrfToken;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Nick Williams
+ * Nick Williams
  */
 public class CsrfMetaTagsTagTests {
 

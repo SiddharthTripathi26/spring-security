@@ -17,7 +17,8 @@
 package org.springframework.security.authorization;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class AuthorizationDecision {

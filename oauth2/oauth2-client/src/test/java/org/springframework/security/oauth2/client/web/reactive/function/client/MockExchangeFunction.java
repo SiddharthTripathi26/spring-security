@@ -28,7 +28,8 @@ import org.springframework.web.reactive.function.client.ExchangeFunction;
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class MockExchangeFunction implements ExchangeFunction {

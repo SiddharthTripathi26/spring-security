@@ -48,8 +48,8 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Rob Winch
- * @author Parikshit Dutta
+ * Rob Winch Parikshit Dutta
+ *
  * @since 5.0
  */
 @ExtendWith(MockitoExtension.class)

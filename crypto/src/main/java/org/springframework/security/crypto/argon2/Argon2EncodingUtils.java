@@ -26,7 +26,8 @@ import org.bouncycastle.util.Arrays;
  *
  * Used by {@link Argon2PasswordEncoder}.
  *
- * @author Simeon Macke
+ * Simeon Macke
+ *
  * @since 5.3
  */
 final class Argon2EncodingUtils {

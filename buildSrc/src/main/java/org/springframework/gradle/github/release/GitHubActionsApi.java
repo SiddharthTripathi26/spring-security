@@ -32,7 +32,7 @@ import org.springframework.gradle.github.RepositoryRef;
 /**
  * Manage GitHub Actions.
  *
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class GitHubActionsApi {
 	private String baseUrl = "https://api.github.com";

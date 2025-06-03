@@ -25,8 +25,7 @@ import org.springframework.util.FileCopyUtils;
 /**
  * Helper class to initialize the database for BasicLookupStrategyTests.
  *
- * @author Andrei Stefan
- * @author Paul Wheeler
+ * Andrei Stefan Paul Wheeler
  */
 public class BasicLookupStrategyTestsDbHelper {
 

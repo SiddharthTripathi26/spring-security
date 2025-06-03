@@ -26,7 +26,8 @@ import org.springframework.security.oauth2.core.AuthorizationGrantType;
  * will typically implement a specific {@link AuthorizationGrantType authorization grant}
  * type.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClient
  * @see OAuth2AuthorizationContext

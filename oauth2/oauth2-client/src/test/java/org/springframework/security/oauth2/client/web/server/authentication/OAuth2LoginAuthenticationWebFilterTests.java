@@ -48,7 +48,8 @@ import static org.mockito.BDDMockito.given;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 @ExtendWith(MockitoExtension.class)

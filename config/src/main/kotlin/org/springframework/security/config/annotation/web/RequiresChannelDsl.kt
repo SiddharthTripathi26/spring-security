@@ -30,7 +30,7 @@ import org.springframework.web.servlet.handler.HandlerMappingIntrospector
  * A Kotlin DSL to configure [HttpSecurity] channel security using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property channelProcessors the [ChannelProcessor] instances to use in
  * [ChannelDecisionManagerImpl]

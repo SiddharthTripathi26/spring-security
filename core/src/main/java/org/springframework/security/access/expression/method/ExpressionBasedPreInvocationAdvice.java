@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
 /**
  * Method pre-invocation handling based on expressions.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerAfterMethodInterceptor}

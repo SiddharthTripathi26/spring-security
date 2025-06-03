@@ -24,7 +24,8 @@ import org.springframework.util.Assert;
 /**
  * An {@link Observation.Context} used during authentications
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public class AuthenticationObservationContext extends Observation.Context {

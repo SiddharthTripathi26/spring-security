@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests bug reported in SEC-760.
  *
- * @author Ben Alex
+ * Ben Alex
  *
  */
 public class Sec760Tests {

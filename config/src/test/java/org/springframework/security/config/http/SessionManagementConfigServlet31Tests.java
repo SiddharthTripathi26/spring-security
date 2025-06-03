@@ -34,7 +34,7 @@ import org.springframework.security.web.context.HttpSessionSecurityContextReposi
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class SessionManagementConfigServlet31Tests {

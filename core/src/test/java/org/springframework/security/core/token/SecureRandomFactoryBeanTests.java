@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests {@link SecureRandomFactoryBean}.
  *
- * @author Ben Alex
+ * Ben Alex
  *
  */
 public class SecureRandomFactoryBeanTests {

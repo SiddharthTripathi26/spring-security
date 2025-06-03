@@ -29,7 +29,8 @@ import org.springframework.test.web.reactive.server.WebTestClient;
 import org.springframework.util.Assert;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class WebTestClientWebConnection implements WebConnection {

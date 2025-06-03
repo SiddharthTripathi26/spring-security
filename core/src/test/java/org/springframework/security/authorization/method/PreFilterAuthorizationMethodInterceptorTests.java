@@ -50,7 +50,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link PreFilterAuthorizationMethodInterceptor}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 public class PreFilterAuthorizationMethodInterceptorTests {
 

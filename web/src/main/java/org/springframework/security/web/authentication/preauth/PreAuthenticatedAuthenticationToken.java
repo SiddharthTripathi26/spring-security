@@ -26,7 +26,8 @@ import org.springframework.security.core.SpringSecurityCoreVersion;
  * {@link org.springframework.security.core.Authentication} implementation for
  * pre-authenticated authentication.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public class PreAuthenticatedAuthenticationToken extends AbstractAuthenticationToken {

@@ -24,7 +24,7 @@ import okhttp3.Request;
 import okhttp3.Response;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class GitHubUserApi {
 	private String baseUrl = "https://api.github.com";

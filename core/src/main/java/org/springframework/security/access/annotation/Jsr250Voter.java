@@ -26,7 +26,8 @@ import org.springframework.security.core.GrantedAuthority;
 /**
  * Voter on JSR-250 configuration attributes.
  *
- * @author Ryan Heaton
+ * Ryan Heaton
+ *
  * @since 2.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.Jsr250AuthorizationManager}

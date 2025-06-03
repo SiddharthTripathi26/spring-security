@@ -21,7 +21,7 @@ import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.security.config.annotation.issue50.domain.User;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public interface UserRepository extends CrudRepository<User, String> {

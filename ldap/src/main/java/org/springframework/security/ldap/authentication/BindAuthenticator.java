@@ -40,7 +40,8 @@ import org.springframework.util.StringUtils;
 /**
  * An authenticator which binds as a user.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @see AbstractLdapAuthenticator
  */
 public class BindAuthenticator extends AbstractLdapAuthenticator {

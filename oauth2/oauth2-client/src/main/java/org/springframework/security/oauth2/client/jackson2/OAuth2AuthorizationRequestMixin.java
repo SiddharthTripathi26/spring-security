@@ -27,7 +27,8 @@ import org.springframework.security.oauth2.core.endpoint.OAuth2AuthorizationRequ
  * This mixin class is used to serialize/deserialize {@link OAuth2AuthorizationRequest}.
  * It also registers a custom deserializer {@link OAuth2AuthorizationRequestDeserializer}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see OAuth2AuthorizationRequest
  * @see OAuth2AuthorizationRequestDeserializer

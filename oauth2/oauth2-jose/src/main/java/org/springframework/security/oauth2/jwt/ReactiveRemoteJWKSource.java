@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
 import org.springframework.web.reactive.function.client.WebClient;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 class ReactiveRemoteJWKSource implements ReactiveJWKSource {

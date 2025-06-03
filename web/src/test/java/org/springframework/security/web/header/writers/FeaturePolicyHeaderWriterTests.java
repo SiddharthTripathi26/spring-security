@@ -28,8 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link FeaturePolicyHeaderWriter}.
  *
- * @author Vedran Pavic
- * @author Ankur Pathak
+ * Vedran Pavic Ankur Pathak
  */
 public class FeaturePolicyHeaderWriterTests {
 

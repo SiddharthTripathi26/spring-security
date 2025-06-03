@@ -23,9 +23,9 @@ import org.springframework.core.io.Resource;
 import org.springframework.security.util.InMemoryResource;
 
 /**
- * @author Luke Taylor
- * @author Eddú Meléndez
- * @author Emil Sierżęga
+ * Luke Taylor
+ *
+ * Emil Sierżęga
  */
 public class InMemoryXmlApplicationContext extends AbstractXmlApplicationContext {
 

@@ -82,7 +82,7 @@ import org.springframework.web.filter.GenericFilterBean;
  * which would force the login form and any access to the {@code /secure} path to be made
  * over HTTPS.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class ChannelProcessingFilter extends GenericFilterBean {
 

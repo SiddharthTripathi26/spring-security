@@ -47,9 +47,7 @@ import org.apache.commons.logging.LogFactory;
  * Added into a request by
  * {@link org.springframework.security.web.savedrequest.RequestCacheAwareFilter}.
  *
- * @author Andrey Grebnev
- * @author Ben Alex
- * @author Luke Taylor
+ * Andrey Grebnev Ben Alex Luke Taylor
  */
 class SavedRequestAwareWrapper extends HttpServletRequestWrapper {
 

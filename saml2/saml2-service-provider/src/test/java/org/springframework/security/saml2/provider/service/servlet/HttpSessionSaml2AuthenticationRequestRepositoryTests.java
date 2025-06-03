@@ -32,7 +32,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
  */
 public class HttpSessionSaml2AuthenticationRequestRepositoryTests {
 

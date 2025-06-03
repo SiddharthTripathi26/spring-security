@@ -95,7 +95,8 @@ import org.springframework.web.server.adapter.WebHttpHandlerBuilder;
  * Test utilities for working with Spring Security and
  * {@link org.springframework.test.web.reactive.server.WebTestClient.Builder#apply(WebTestClientConfigurer)}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public final class SecurityMockServerConfigurers {
@@ -444,8 +445,8 @@ public final class SecurityMockServerConfigurers {
 	 * Updates the WebServerExchange using {@code {@link
 	 * SecurityMockServerConfigurers#mockAuthentication(Authentication)}}.
 	 *
-	 * @author Jérôme Wacongne &lt;ch4mp&#64;c4-soft.com&gt;
-	 * @author Josh Cummings
+	 * &lt;ch4mp&#64;c4-soft.com&gt; Josh Cummings
+	 *
 	 * @since 5.2
 	 */
 	public static final class JwtMutator implements WebTestClientConfigurer, MockServerConfigurer {
@@ -555,7 +556,8 @@ public final class SecurityMockServerConfigurers {
 	}
 
 	/**
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class OpaqueTokenMutator implements WebTestClientConfigurer, MockServerConfigurer {
@@ -702,7 +704,8 @@ public final class SecurityMockServerConfigurers {
 	}
 
 	/**
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class OAuth2LoginMutator implements WebTestClientConfigurer, MockServerConfigurer {
@@ -854,7 +857,8 @@ public final class SecurityMockServerConfigurers {
 	}
 
 	/**
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class OidcLoginMutator implements WebTestClientConfigurer, MockServerConfigurer {
@@ -1029,7 +1033,8 @@ public final class SecurityMockServerConfigurers {
 	}
 
 	/**
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class OAuth2ClientMutator implements WebTestClientConfigurer, MockServerConfigurer {

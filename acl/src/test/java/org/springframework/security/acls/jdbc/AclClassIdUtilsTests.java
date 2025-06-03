@@ -37,7 +37,7 @@ import static org.mockito.BDDMockito.given;
 /**
  * Tests for {@link AclClassIdUtils}.
  *
- * @author paulwheeler
+ * paulwheeler
  */
 @ExtendWith(MockitoExtension.class)
 public class AclClassIdUtilsTests {

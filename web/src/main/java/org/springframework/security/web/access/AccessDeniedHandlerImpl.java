@@ -41,7 +41,7 @@ import org.springframework.util.Assert;
  * <code>SecurityContextHolder</code>. The request scope will also be populated with the
  * exception itself, available from the key {@link WebAttributes#ACCESS_DENIED_403}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AccessDeniedHandlerImpl implements AccessDeniedHandler {
 

@@ -37,7 +37,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OAuth2ErrorHttpMessageConverter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2ErrorHttpMessageConverterTests {
 

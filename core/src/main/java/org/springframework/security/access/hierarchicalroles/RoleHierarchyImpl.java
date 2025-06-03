@@ -73,7 +73,7 @@ import org.springframework.security.core.authority.SimpleGrantedAuthority;
  * In addition to shorter rules this will also make your access rules more readable and
  * your intentions clearer.
  *
- * @author Michael Mayr
+ * Michael Mayr
  */
 public class RoleHierarchyImpl implements RoleHierarchy {
 

@@ -24,7 +24,8 @@ import org.springframework.util.Assert;
  * This exception is thrown on the client side when an attempt to authenticate or
  * authorize an OAuth 2.0 client fails.
  *
- * @author Phil Clay
+ * Phil Clay
+ *
  * @since 5.3
  * @see OAuth2AuthorizedClient
  */

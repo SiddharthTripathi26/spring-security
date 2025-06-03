@@ -27,7 +27,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests {@link RunAsUserToken}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class RunAsUserTokenTests {
 

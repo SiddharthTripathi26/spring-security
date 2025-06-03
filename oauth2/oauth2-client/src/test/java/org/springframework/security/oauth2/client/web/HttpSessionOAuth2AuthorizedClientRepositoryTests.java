@@ -36,7 +36,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link HttpSessionOAuth2AuthorizedClientRepository}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class HttpSessionOAuth2AuthorizedClientRepositoryTests {
 

@@ -21,7 +21,8 @@ import org.springframework.expression.Expression;
 /**
  * An {@link Expression} attribute.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.5
  */
 class ExpressionAttribute {

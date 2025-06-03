@@ -34,8 +34,7 @@ import org.springframework.util.Assert;
  * <p>
  * Implementations which use this class should be immutable.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public abstract class AbstractAuthenticationToken implements Authentication, CredentialsContainer {
 

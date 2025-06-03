@@ -46,7 +46,8 @@ import org.springframework.util.Assert;
  * authentication, adding {@link UserDetailsService}, and adding
  * {@link AuthenticationProvider}'s.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public class AuthenticationManagerBuilder

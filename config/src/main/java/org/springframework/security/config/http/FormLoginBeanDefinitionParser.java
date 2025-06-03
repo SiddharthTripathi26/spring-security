@@ -34,11 +34,7 @@ import org.springframework.security.web.authentication.ui.DefaultLoginPageGenera
 import org.springframework.util.StringUtils;
 
 /**
- * @author Luke Taylor
- * @author Ben Alex
- * @author Rob Winch
- * @author Kazuki Shimizu
- * @author Shazin Sadakath
+ * Luke Taylor Ben Alex Rob Winch Kazuki Shimizu Shazin Sadakath
  */
 public class FormLoginBeanDefinitionParser {
 

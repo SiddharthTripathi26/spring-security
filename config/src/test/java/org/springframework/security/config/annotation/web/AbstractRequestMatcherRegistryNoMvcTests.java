@@ -31,7 +31,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link AbstractRequestMatcherRegistry} with no Spring MVC in the classpath
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
  */
 @ClassPathExclusions("spring-webmvc-*.jar")
 public class AbstractRequestMatcherRegistryNoMvcTests {

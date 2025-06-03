@@ -25,7 +25,7 @@ import org.springframework.security.web.server.util.matcher.ServerWebExchangeMat
  * A Kotlin DSL to configure [ServerHttpSecurity] CSRF protection using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property accessDeniedHandler the [ServerAccessDeniedHandler] used when a CSRF token is invalid.
  * @property csrfTokenRepository the [ServerCsrfTokenRepository] used to persist the CSRF token.

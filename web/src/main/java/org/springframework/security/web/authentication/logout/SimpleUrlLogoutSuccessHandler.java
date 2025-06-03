@@ -29,7 +29,8 @@ import org.springframework.security.web.authentication.AbstractAuthenticationTar
  * Handles the navigation on logout by delegating to the
  * {@link AbstractAuthenticationTargetUrlRequestHandler} base class logic.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class SimpleUrlLogoutSuccessHandler extends AbstractAuthenticationTargetUrlRequestHandler

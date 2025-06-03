@@ -24,7 +24,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for verifying {@link Saml2ResponseValidatorResult}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class Saml2ResponseValidatorResultTests {
 

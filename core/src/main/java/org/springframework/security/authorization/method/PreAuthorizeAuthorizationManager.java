@@ -34,7 +34,8 @@ import org.springframework.security.core.Authentication;
  * invoke the {@link MethodInvocation} by evaluating an expression from the
  * {@link PreAuthorize} annotation.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.6
  */
 public final class PreAuthorizeAuthorizationManager implements AuthorizationManager<MethodInvocation> {

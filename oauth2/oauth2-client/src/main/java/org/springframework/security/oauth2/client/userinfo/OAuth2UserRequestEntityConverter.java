@@ -35,7 +35,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * A {@link Converter} that converts the provided {@link OAuth2UserRequest} to a
  * {@link RequestEntity} representation of a request for the UserInfo Endpoint.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see Converter
  * @see OAuth2UserRequest

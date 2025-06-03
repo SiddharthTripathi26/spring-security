@@ -25,7 +25,7 @@ import org.springframework.beans.factory.xml.ParserContext;
 import org.springframework.security.config.debug.SecurityDebugBeanFactoryPostProcessor;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class DebugBeanDefinitionParser implements BeanDefinitionParser {
 

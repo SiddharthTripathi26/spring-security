@@ -29,9 +29,8 @@ import org.springframework.util.Assert;
  * A {@link ClientRegistrationRepository} that stores {@link ClientRegistration}(s)
  * in-memory.
  *
- * @author Joe Grandja
- * @author Rob Winch
- * @author Vedran Pavic
+ * Joe Grandja Rob Winch Vedran Pavic
+ *
  * @since 5.0
  * @see ClientRegistrationRepository
  * @see ClientRegistration

@@ -54,7 +54,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link R2dbcReactiveOAuth2AuthorizedClientService}
  *
- * @author Ovidiu Popa
+ * Ovidiu Popa
  *
  */
 public class R2dbcReactiveOAuth2AuthorizedClientServiceTests {

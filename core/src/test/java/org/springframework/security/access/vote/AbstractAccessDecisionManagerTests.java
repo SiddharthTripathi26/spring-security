@@ -34,7 +34,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link AbstractAccessDecisionManager}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 @SuppressWarnings("unchecked")
 public class AbstractAccessDecisionManagerTests {

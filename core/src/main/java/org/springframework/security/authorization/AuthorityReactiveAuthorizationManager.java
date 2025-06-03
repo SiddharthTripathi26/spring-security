@@ -29,9 +29,7 @@ import org.springframework.util.Assert;
  * A {@link ReactiveAuthorizationManager} that determines if the current user is
  * authorized by evaluating if the {@link Authentication} contains a specified authority.
  *
- * @param <T> the type of object being authorized
- * @author Rob Winch
- * @author Robbie Martinus
+ * @param <T> the type of object being authorized Rob Winch Robbie Martinus
  * @since 5.0
  */
 public class AuthorityReactiveAuthorizationManager<T> implements ReactiveAuthorizationManager<T> {

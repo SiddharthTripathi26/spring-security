@@ -33,7 +33,8 @@ import org.springframework.util.xml.DomUtils;
 /**
  * Ldap authentication provider namespace configuration.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class LdapProviderBeanDefinitionParser implements BeanDefinitionParser {

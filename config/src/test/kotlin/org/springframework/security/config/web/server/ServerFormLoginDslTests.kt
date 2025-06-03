@@ -51,7 +51,7 @@ import reactor.core.publisher.Mono
 /**
  * Tests for [ServerFormLoginDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerFormLoginDslTests {

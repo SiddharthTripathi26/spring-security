@@ -23,7 +23,7 @@ import org.springframework.util.Assert;
 /**
  * A basic implementation of {@link AuditLogger}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class ConsoleAuditLogger implements AuditLogger {
 

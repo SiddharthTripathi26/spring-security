@@ -22,8 +22,8 @@ import org.springframework.security.web.access.WebInvocationPrivilegeEvaluator;
  * Well-known keys which are used to store Spring Security information in request or
  * session scope.
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
+ *
  * @since 3.0.3
  */
 public final class WebAttributes {

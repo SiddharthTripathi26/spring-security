@@ -27,7 +27,7 @@ import org.springframework.security.core.Authentication;
  * If {@link #anonymousClass} or {@link #rememberMeClass} is <code>null</code>, the
  * corresponding method will always return <code>false</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationTrustResolverImpl implements AuthenticationTrustResolver {
 

@@ -32,8 +32,8 @@ import org.springframework.util.StringUtils;
  * A logout handler which clears either - A defined list of cookie names, using the
  * context path as the cookie path OR - A given list of Cookies
  *
- * @author Luke Taylor
- * @author Onur Kagan Ozcan
+ * Luke Taylor Onur Kagan Ozcan
+ *
  * @since 3.1
  */
 public final class CookieClearingLogoutHandler implements LogoutHandler {

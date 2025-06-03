@@ -59,7 +59,8 @@ import org.springframework.util.Assert;
  * and provides its constructor. The <tt>additionalExceptionMappings</tt> will be merged
  * with the default ones.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class DefaultAuthenticationEventPublisher

@@ -31,7 +31,8 @@ import org.springframework.util.MimeTypeUtils;
 /**
  * A {@link SocketAcceptorInterceptor} that applies the {@link PayloadInterceptor}s
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class PayloadSocketAcceptorInterceptor implements SocketAcceptorInterceptor {

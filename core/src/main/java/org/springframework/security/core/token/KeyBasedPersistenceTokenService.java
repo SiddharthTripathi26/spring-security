@@ -69,7 +69,7 @@ import org.springframework.util.StringUtils;
  * This implementation uses UTF-8 encoding internally for string manipulation.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  *
  */
 public class KeyBasedPersistenceTokenService implements TokenService, InitializingBean {

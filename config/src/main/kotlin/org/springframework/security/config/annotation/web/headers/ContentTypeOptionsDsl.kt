@@ -23,7 +23,7 @@ import org.springframework.security.config.annotation.web.configurers.HeadersCon
  * A Kotlin DSL to configure [HttpSecurity] X-Content-Type-Options header using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  */
 @HeadersSecurityMarker

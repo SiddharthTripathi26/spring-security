@@ -26,7 +26,7 @@ import jakarta.servlet.http.HttpServletResponse;
  * Determines the behaviour of the {@code SessionManagementFilter} when an invalid session
  * Id is submitted and detected in the {@code SessionManagementFilter}.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface InvalidSessionStrategy {
 

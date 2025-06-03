@@ -19,7 +19,8 @@ package org.springframework.security.oauth2.jwt;
 /**
  * Base exception for all JSON Web Token (JWT) related errors.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  */
 public class JwtException extends RuntimeException {

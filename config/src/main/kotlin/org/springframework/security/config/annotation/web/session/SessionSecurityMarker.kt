@@ -19,7 +19,7 @@ package org.springframework.security.config.annotation.web.session
 /**
  * Marker annotation indicating that the annotated class is part of the session security DSL.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  */
 @DslMarker

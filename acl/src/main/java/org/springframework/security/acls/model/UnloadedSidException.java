@@ -21,7 +21,7 @@ package org.springframework.security.acls.model;
  * <code>Sid</code>s and the caller has requested details for an unloaded <code>Sid</code>
  * .
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class UnloadedSidException extends AclDataAccessException {
 

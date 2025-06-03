@@ -52,8 +52,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * <a href="https://tools.ietf.org/html/rfc8414#section-3.1">Authorization Server Metadata
  * Request</a> based on provided issuer and method invoked.
  *
- * @author Thomas Vitale
- * @author Rafiullah Hamedy
+ * Thomas Vitale Rafiullah Hamedy
+ *
  * @since 5.2
  */
 final class JwtDecoderProviderConfigurationUtils {

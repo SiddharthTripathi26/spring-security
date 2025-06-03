@@ -20,7 +20,7 @@ import org.springframework.security.core.context.DeferredSecurityContext;
 import org.springframework.security.core.context.SecurityContext;
 
 /**
- * @author Steve Riesenberg
+ * Steve Riesenberg
  */
 public class TestDeferredSecurityContext implements DeferredSecurityContext {
 

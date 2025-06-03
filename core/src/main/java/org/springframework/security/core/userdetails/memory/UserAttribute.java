@@ -27,7 +27,7 @@ import org.springframework.security.core.authority.SimpleGrantedAuthority;
  * Used by {@link org.springframework.security.provisioning.InMemoryUserDetailsManager} to
  * temporarily store the attributes associated with a user.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class UserAttribute {
 

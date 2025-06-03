@@ -40,8 +40,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 import static org.assertj.core.api.Assertions.assertThatIllegalStateException;
 
 /**
- * @author Rob Winch
- * @author Rafiullah Hamedy
+ * Rob Winch Rafiullah Hamedy
+ *
  * @since 5.1
  */
 public class ClientRegistrationsTests {

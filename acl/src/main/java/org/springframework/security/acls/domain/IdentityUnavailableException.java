@@ -19,7 +19,7 @@ package org.springframework.security.acls.domain;
 /**
  * Thrown if an ACL identity could not be extracted from an object.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class IdentityUnavailableException extends RuntimeException {
 

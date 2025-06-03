@@ -30,7 +30,8 @@ import org.springframework.test.util.ReflectionTestUtils;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 @ExtendWith(MockitoExtension.class)

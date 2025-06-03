@@ -30,7 +30,8 @@ import org.springframework.security.core.AuthenticationException;
  * {@link AuthenticationException} within the {@link #convert(HttpServletRequest)} if
  * there was invalid Authentication scheme value.
  *
- * @author Sergey Bespalov
+ * Sergey Bespalov
+ *
  * @since 5.2.0
  */
 public interface AuthenticationConverter {

@@ -46,8 +46,8 @@ import org.springframework.test.web.servlet.MockMvc;
  * {@link SecurityMockMvcRequestPostProcessors#testSecurityContext()} needs to be used
  * too.
  *
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 4.0
  * @see ReactorContextTestExecutionListener
  * @see org.springframework.security.test.context.annotation.SecurityTestExecutionListeners

@@ -30,8 +30,8 @@ import org.springframework.util.Assert;
  * A base class for registering {@link RequestMatcher}'s. For example, it might allow for
  * specifying which {@link RequestMatcher} require a certain level of authorization.
  *
- * @param <C> The object that is returned or Chained after creating the RequestMatcher
- * @author Rob Winch
+ * @param <C> The object that is returned or Chained after creating the RequestMatcher Rob
+ * Winch
  * @since 3.2
  * @see ChannelSecurityConfigurer
  * @see UrlAuthorizationConfigurer

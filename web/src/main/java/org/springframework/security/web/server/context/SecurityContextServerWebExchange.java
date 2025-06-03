@@ -28,7 +28,8 @@ import org.springframework.web.server.ServerWebExchangeDecorator;
  * Overrides the {@link ServerWebExchange#getPrincipal()} with the provided
  * SecurityContext
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  * @see SecurityContextServerWebExchangeWebFilter
  */

@@ -63,8 +63,7 @@ import org.springframework.web.filter.GenericFilterBean;
  * succeeds or fails. If some control over the destination for authenticated users is
  * required, an {@link AuthenticationSuccessHandler} can be injected
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public class RememberMeAuthenticationFilter extends GenericFilterBean implements ApplicationEventPublisherAware {
 

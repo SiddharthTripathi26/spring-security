@@ -24,7 +24,8 @@ import org.springframework.security.web.access.expression.WebSecurityExpressionR
 /**
  * {@link RuntimeHintsRegistrar} for WebMVC classes
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 6.0
  */
 class WebMvcSecurityRuntimeHints implements RuntimeHintsRegistrar {

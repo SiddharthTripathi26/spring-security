@@ -22,7 +22,8 @@ import java.util.Map;
 import org.springframework.security.rsocket.api.PayloadExchange;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class PayloadExchangeAuthorizationContext {

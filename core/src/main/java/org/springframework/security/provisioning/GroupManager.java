@@ -30,7 +30,7 @@ import org.springframework.security.core.GrantedAuthority;
  * With this scenario, users are allocated to groups and take on the list of authorities
  * which are assigned to the group, providing more flexible administration options.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface GroupManager {
 

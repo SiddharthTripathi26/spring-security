@@ -50,8 +50,7 @@ import org.springframework.util.Assert;
  * Setting ignoreMissingAuthentication=true will tell the SecurityContextLoginModule to
  * simply return false and be ignored if the authentication is null.
  *
- * @author Brian Moseley
- * @author Ray Krueger
+ * Brian Moseley Ray Krueger
  */
 public class SecurityContextLoginModule implements LoginModule {
 

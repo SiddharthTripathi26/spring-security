@@ -36,7 +36,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for {@link AbstractRequestMatcherRegistry}.
  *
- * @author Ankur Pathak
+ * Ankur Pathak
  */
 public class AbstractRequestMatcherRegistryAnyMatcherTests {
 

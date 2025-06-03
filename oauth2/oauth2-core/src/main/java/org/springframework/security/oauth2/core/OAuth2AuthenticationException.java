@@ -36,7 +36,8 @@ import org.springframework.util.Assert;
  * is invalid, expired, or revoked</li>
  * </ul>
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  */
 public class OAuth2AuthenticationException extends AuthenticationException {

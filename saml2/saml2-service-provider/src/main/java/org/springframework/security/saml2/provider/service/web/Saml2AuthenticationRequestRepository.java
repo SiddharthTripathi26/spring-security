@@ -24,8 +24,7 @@ import org.springframework.security.saml2.provider.service.authentication.Abstra
 /**
  * A repository for {@link AbstractSaml2AuthenticationRequest}
  *
- * @param <T> the type of SAML 2.0 Authentication Request
- * @author Marcus Da Coregio
+ * @param <T> the type of SAML 2.0 Authentication Request Marcus Da Coregio
  * @since 5.6
  */
 public interface Saml2AuthenticationRequestRepository<T extends AbstractSaml2AuthenticationRequest> {

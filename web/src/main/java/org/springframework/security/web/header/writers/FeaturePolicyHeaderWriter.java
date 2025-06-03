@@ -32,8 +32,8 @@ import org.springframework.util.Assert;
  * A declaration of a feature policy contains a set of security policy directives, each
  * responsible for declaring the restrictions for a particular feature type.
  *
- * @author Vedran Pavic
- * @author Ankur Pathak
+ * Vedran Pavic Ankur Pathak
+ *
  * @since 5.1
  */
 public final class FeaturePolicyHeaderWriter implements HeaderWriter {

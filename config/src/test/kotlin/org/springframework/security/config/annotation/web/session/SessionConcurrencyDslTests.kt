@@ -48,7 +48,7 @@ import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
 /**
  * Tests for [SessionConcurrencyDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class SessionConcurrencyDslTests {

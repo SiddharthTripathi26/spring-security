@@ -35,7 +35,8 @@ import org.springframework.util.Assert;
  * {@link #getAccessToken() Access Token} granted/authorized by the
  * {@link #getPrincipalName() Resource Owner}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see ClientRegistration
  * @see OAuth2AccessToken

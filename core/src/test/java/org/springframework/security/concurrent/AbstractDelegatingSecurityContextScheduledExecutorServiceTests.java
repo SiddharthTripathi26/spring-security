@@ -32,7 +32,8 @@ import static org.mockito.Mockito.verify;
  * which allows customization of how
  * {@link DelegatingSecurityContextScheduledExecutorService} and its mocks are created.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see CurrentDelegatingSecurityContextScheduledExecutorServiceTests
  * @see ExplicitDelegatingSecurityContextScheduledExecutorServiceTests

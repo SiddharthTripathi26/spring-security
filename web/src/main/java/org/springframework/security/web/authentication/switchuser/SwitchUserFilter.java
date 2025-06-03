@@ -109,7 +109,8 @@ import org.springframework.web.util.UrlPathHelper;
  * &lt;/bean&gt;
  * </pre>
  *
- * @author Mark St.Godard
+ * Mark St.Godard
+ *
  * @see SwitchUserGrantedAuthority
  */
 public class SwitchUserFilter extends GenericFilterBean implements ApplicationEventPublisherAware, MessageSourceAware {

@@ -35,7 +35,8 @@ import static org.mockito.BDDMockito.given;
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class AclPermissionEvaluatorTests {

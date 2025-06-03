@@ -28,7 +28,7 @@ import org.springframework.security.core.Authentication;
  * The security context is stored in a {@link SecurityContextHolder}.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface SecurityContext extends Serializable {
 

@@ -28,8 +28,8 @@ import org.springframework.util.Assert;
  * An {@link OAuth2AuthorizedClientService} that stores {@link OAuth2AuthorizedClient
  * Authorized Client(s)} in-memory.
  *
- * @author Joe Grandja
- * @author Vedran Pavic
+ * Joe Grandja Vedran Pavic
+ *
  * @since 5.0
  * @see OAuth2AuthorizedClientService
  * @see OAuth2AuthorizedClient

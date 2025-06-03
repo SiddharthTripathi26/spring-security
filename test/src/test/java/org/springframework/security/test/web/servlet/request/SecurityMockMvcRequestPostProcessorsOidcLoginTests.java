@@ -65,7 +65,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link SecurityMockMvcRequestPostProcessors#oidcLogin()}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.3
  */
 @ExtendWith(SpringExtension.class)

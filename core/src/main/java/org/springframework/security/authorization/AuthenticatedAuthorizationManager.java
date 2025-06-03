@@ -27,7 +27,7 @@ import org.springframework.util.Assert;
  * An {@link AuthorizationManager} that determines if the current user is authenticated.
  *
  * @param <T> the type of object authorization is being performed against. This does not.
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  * @since 5.5
  */
 public final class AuthenticatedAuthorizationManager<T> implements AuthorizationManager<T> {

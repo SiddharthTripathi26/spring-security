@@ -22,8 +22,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
  * A base {@link SecurityBuilder} that ensures the object being built is only built one
  * time.
  *
- * @param <O> the type of Object that is being built
- * @author Rob Winch
+ * @param <O> the type of Object that is being built Rob Winch
  *
  */
 public abstract class AbstractSecurityBuilder<O> implements SecurityBuilder<O> {

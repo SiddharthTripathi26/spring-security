@@ -44,8 +44,8 @@ import org.springframework.util.Assert;
  * A {@link MethodInterceptor} which can determine if an {@link Authentication} has access
  * to the result of an {@link MethodInvocation} using an {@link AuthorizationManager}
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.6
  */
 public final class AuthorizationManagerAfterMethodInterceptor

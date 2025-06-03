@@ -42,7 +42,8 @@ import org.springframework.util.Assert;
  * the "after" invocation handling.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Use {@link org.springframework.security.authorization.AuthorizationManager}
  * instead
  */

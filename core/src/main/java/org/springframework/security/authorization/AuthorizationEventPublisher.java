@@ -25,8 +25,8 @@ import org.springframework.security.core.Authentication;
 /**
  * A contract for publishing authorization events
  *
- * @author Parikshit Dutta
- * @author Josh Cummings
+ * Parikshit Dutta Josh Cummings
+ *
  * @since 5.7
  * @see AuthorizationManager
  */

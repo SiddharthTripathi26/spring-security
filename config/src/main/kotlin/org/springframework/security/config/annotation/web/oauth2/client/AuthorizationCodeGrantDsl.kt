@@ -28,7 +28,7 @@ import org.springframework.security.web.RedirectStrategy
 /**
  * A Kotlin DSL to configure OAuth 2.0 Authorization Code Grant.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property authorizationRequestResolver the resolver used for resolving [OAuth2AuthorizationRequest]'s.
  * @property authorizationRequestRepository the repository used for storing [OAuth2AuthorizationRequest]'s.

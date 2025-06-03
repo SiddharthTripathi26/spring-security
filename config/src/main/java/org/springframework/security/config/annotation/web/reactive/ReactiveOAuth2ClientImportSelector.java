@@ -41,8 +41,8 @@ import org.springframework.web.reactive.result.method.annotation.ArgumentResolve
  * <p>
  * This {@code Configuration} is imported by {@link EnableWebFluxSecurity}
  *
- * @author Rob Winch
- * @author Alavudin Kuttikkattil
+ * Rob Winch Alavudin Kuttikkattil
+ *
  * @since 5.1
  */
 final class ReactiveOAuth2ClientImportSelector implements ImportSelector {

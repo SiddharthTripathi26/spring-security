@@ -79,7 +79,8 @@ import org.springframework.security.config.web.server.ServerHttpSecurity;
  * }
  * </pre>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 @Retention(RetentionPolicy.RUNTIME)

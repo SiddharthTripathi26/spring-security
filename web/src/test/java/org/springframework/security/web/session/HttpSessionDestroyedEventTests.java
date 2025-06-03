@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class HttpSessionDestroyedEventTests {

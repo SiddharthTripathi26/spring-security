@@ -40,7 +40,8 @@ import org.springframework.util.Assert;
  * throw an exception. You can override this behaviour by setting the
  * {@code exceptionIfHeaderMissing} property.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class RequestHeaderAuthenticationFilter extends AbstractPreAuthenticatedProcessingFilter {

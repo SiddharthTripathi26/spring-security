@@ -24,7 +24,8 @@ import org.springframework.security.rsocket.api.PayloadExchange;
 /**
  * Converts from a {@link PayloadExchange} to an {@link Authentication}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public interface PayloadExchangeAuthenticationConverter {

@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * UserDetails implementation whose properties are based on the LDAP schema for
  * <tt>Person</tt>.
  *
- * @author Luke
+ * Luke
+ *
  * @since 2.0
  */
 public class Person extends LdapUserDetailsImpl {

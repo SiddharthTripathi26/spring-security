@@ -24,7 +24,7 @@ package org.springframework.security.web.access.channel;
  * issue.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class RetryWithHttpsEntryPoint extends AbstractRetryEntryPoint {
 

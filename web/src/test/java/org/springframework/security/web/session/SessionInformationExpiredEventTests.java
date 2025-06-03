@@ -27,7 +27,8 @@ import org.springframework.security.core.session.SessionInformation;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.2
  */
 public class SessionInformationExpiredEventTests {

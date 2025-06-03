@@ -33,7 +33,8 @@ import org.springframework.security.web.WebAttributes;
  * The logic used is that of the {@link AbstractAuthenticationTargetUrlRequestHandler
  * parent class}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class SimpleUrlAuthenticationSuccessHandler extends AbstractAuthenticationTargetUrlRequestHandler

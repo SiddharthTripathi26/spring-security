@@ -38,8 +38,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link InMemoryOAuth2AuthorizedClientService}.
  *
- * @author Joe Grandja
- * @author Vedran Pavic
+ * Joe Grandja Vedran Pavic
  */
 public class InMemoryOAuth2AuthorizedClientServiceTests {
 

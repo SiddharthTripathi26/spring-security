@@ -2,7 +2,7 @@ package sample;
 
 /**
  * Testing this
- * @author Rob Winch
+ *  Rob Winch
  *
  */
 public class Api {

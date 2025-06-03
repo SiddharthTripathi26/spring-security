@@ -24,7 +24,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Strategy used for persisting a {@link SecurityContext} between requests.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  * @see ReactorContextWebFilter
  */

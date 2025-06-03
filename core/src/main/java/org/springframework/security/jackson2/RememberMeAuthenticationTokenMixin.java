@@ -46,7 +46,8 @@ import org.springframework.security.core.GrantedAuthority;
  * <i>Note: This class will save TypeInfo (full class name) into a property
  * called @class</i>
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see CoreJackson2Module
  * @see SecurityJackson2Modules

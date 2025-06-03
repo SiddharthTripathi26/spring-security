@@ -48,8 +48,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * configured <tt>LogoutSuccessHandler</tt> or the <tt>logoutSuccessUrl</tt>, depending on
  * which constructor was used.
  *
- * @author Ben Alex
- * @author Eddú Meléndez
+ * Ben Alex
+ *
  */
 public class LogoutFilter extends GenericFilterBean {
 

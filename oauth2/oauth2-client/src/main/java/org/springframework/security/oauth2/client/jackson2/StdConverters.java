@@ -27,7 +27,8 @@ import org.springframework.security.oauth2.core.OAuth2AccessToken;
 /**
  * {@code StdConverter} implementations.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  */
 abstract class StdConverters {

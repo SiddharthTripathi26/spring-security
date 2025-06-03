@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
  * the {@link OAuth2AuthorizationContext#getClientRegistration() client} in the provided
  * context with the first {@code non-null} {@link OAuth2AuthorizedClient} being returned.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClientProvider
  */

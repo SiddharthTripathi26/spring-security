@@ -50,7 +50,7 @@ import org.springframework.web.bind.annotation.RestController
 /**
  * Tests for [JwtDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class JwtDslTests {

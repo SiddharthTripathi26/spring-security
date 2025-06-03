@@ -29,7 +29,8 @@ import org.springframework.security.oauth2.core.oidc.user.OidcUserAuthority;
 /**
  * This mixin class is used to serialize/deserialize {@link OidcUserAuthority}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see OidcUserAuthority
  * @see OAuth2ClientJackson2Module

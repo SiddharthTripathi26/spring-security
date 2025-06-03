@@ -86,8 +86,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * section 4 for a full discussion on the advantages of Digest authentication over Basic
  * authentication, including commentary on the limitations that it still imposes.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
+ *
  * @since 1.0.0
  */
 public class DigestAuthenticationFilter extends GenericFilterBean implements MessageSourceAware {

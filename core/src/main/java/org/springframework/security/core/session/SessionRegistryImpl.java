@@ -44,8 +44,7 @@ import org.springframework.util.Assert;
  * {@docRoot}/org/springframework/security/web/session/HttpSessionEventPublisher.html">HttpSessionEventPublisher</a> in
  * the <tt>web.xml</tt> file so that this class is notified of sessions that expire.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public class SessionRegistryImpl implements SessionRegistry, ApplicationListener<AbstractSessionEvent> {
 

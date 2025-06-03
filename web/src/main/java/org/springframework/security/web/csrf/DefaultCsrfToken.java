@@ -21,7 +21,8 @@ import org.springframework.util.Assert;
 /**
  * A CSRF token that is used to protect against CSRF attacks.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 @SuppressWarnings("serial")

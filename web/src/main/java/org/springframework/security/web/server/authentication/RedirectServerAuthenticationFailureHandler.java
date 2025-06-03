@@ -29,7 +29,8 @@ import org.springframework.util.Assert;
 /**
  * Performs a redirect to a specified location.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class RedirectServerAuthenticationFailureHandler implements ServerAuthenticationFailureHandler {

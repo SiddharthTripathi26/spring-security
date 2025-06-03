@@ -37,7 +37,8 @@ import org.springframework.security.web.authentication.preauth.PreAuthenticatedA
  * If no {@link UserDetailsChecker} is provided, a default
  * {@link AccountStatusUserDetailsChecker} will be created.
  *
- * @author Alexey Nesterov
+ * Alexey Nesterov
+ *
  * @since 5.2
  */
 public class ReactivePreAuthenticatedAuthenticationManager implements ReactiveAuthenticationManager {

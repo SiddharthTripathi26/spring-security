@@ -33,7 +33,8 @@ import org.springframework.security.oauth2.core.ClientAuthenticationMethod;
 /**
  * A {@code JsonDeserializer} for {@link ClientRegistration}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see ClientRegistration
  * @see ClientRegistrationMixin

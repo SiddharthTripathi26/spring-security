@@ -37,7 +37,8 @@ import org.springframework.security.web.authentication.AnonymousAuthenticationFi
  * All properties have reasonable defaults, so no additional configuration is required
  * other than applying this {@link SecurityConfigurer}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class AnonymousConfigurer<H extends HttpSecurityBuilder<H>>

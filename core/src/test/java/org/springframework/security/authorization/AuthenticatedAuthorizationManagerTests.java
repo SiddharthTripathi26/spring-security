@@ -32,7 +32,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link AuthenticatedAuthorizationManager}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 public class AuthenticatedAuthorizationManagerTests {
 

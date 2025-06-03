@@ -29,7 +29,8 @@ import org.springframework.util.Assert;
  * {@link RequestMatcher} that will return true if all of the passed in
  * {@link RequestMatcher} instances match.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class AndRequestMatcher implements RequestMatcher {

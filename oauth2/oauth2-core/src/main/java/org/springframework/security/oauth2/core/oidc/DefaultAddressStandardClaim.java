@@ -21,7 +21,8 @@ import java.util.Map;
 /**
  * The default implementation of an {@link AddressStandardClaim Address Claim}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AddressStandardClaim
  */

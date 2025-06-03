@@ -33,9 +33,8 @@ import org.springframework.web.server.ServerWebExchange;
  * "XSRF-TOKEN" and reads from the header "X-XSRF-TOKEN" following the conventions of
  * AngularJS. When using with AngularJS be sure to use {@link #withHttpOnlyFalse()} .
  *
- * @author Eric Deandrea
- * @author Thomas Vitale
- * @author Alonso Araya
+ * Eric Deandrea Thomas Vitale Alonso Araya
+ *
  * @since 5.1
  */
 public final class CookieServerCsrfTokenRepository implements ServerCsrfTokenRepository {

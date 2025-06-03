@@ -38,7 +38,8 @@ import org.springframework.web.server.ServerWebExchange;
  * {@link ReactiveAuthenticationManager} instances based upon the type of
  * {@link ServerWebExchange} passed into {@link #resolve(ServerWebExchange)}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.7
  *
  */

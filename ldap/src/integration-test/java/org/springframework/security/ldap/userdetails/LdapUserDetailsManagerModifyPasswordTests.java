@@ -41,7 +41,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
  * Tests for {@link LdapUserDetailsManager#changePassword}, specifically relating to the
  * use of the Modify Password Extended Operation.
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration(classes = LdapUserDetailsManagerModifyPasswordTests.UnboundIdContainerConfiguration.class)

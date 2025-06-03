@@ -38,7 +38,8 @@ import org.springframework.util.Assert;
 /**
  * Authorizes {@link Message} resources using the provided {@link AuthorizationManager}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.8
  */
 public final class AuthorizationChannelInterceptor implements ChannelInterceptor {

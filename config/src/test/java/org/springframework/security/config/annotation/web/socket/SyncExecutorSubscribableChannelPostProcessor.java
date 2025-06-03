@@ -21,7 +21,7 @@ import org.springframework.beans.factory.config.BeanPostProcessor;
 import org.springframework.messaging.support.ExecutorSubscribableChannel;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class SyncExecutorSubscribableChannelPostProcessor implements BeanPostProcessor {
 

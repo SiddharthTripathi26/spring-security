@@ -29,7 +29,8 @@ import org.springframework.security.messaging.access.intercept.MessageAuthorizat
 /**
  * An expression handler for {@link MessageAuthorizationContext}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.8
  */
 public final class MessageAuthorizationContextSecurityExpressionHandler

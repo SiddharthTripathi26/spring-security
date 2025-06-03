@@ -46,7 +46,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 @SuppressWarnings("unchecked")
 public class AbstractRememberMeServicesTests {

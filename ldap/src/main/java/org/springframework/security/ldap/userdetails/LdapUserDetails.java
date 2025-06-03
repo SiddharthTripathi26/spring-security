@@ -22,7 +22,7 @@ import org.springframework.security.core.userdetails.UserDetails;
 /**
  * Captures the information for a user's LDAP entry.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface LdapUserDetails extends UserDetails, CredentialsContainer {
 

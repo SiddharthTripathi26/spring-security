@@ -60,7 +60,7 @@ import jakarta.servlet.Filter
 /**
  * Tests for [HttpSecurityDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class HttpSecurityDslTests {

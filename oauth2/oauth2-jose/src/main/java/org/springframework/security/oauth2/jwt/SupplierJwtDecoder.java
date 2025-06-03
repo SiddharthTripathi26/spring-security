@@ -23,7 +23,8 @@ import org.springframework.util.function.SingletonSupplier;
 /**
  * A {@link JwtDecoder} that lazily initializes another {@link JwtDecoder}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public final class SupplierJwtDecoder implements JwtDecoder {

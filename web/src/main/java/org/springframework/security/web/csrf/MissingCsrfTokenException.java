@@ -19,7 +19,8 @@ package org.springframework.security.web.csrf;
 /**
  * Thrown when no expected {@link CsrfToken} is found but is required.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 @SuppressWarnings("serial")

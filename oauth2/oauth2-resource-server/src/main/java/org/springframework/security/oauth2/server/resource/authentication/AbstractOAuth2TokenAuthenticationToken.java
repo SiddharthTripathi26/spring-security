@@ -38,7 +38,8 @@ import org.springframework.util.Assert;
  * could expose the attributes of the Introspection Response via
  * {@link #getTokenAttributes()}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AccessToken
  * @see Jwt

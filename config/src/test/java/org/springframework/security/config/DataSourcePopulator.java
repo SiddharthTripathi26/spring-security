@@ -25,7 +25,7 @@ import org.springframework.util.Assert;
 /**
  * Populates a database with test data for JDBC testing.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class DataSourcePopulator implements InitializingBean {
 

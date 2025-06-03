@@ -44,7 +44,7 @@ import org.springframework.security.saml2.provider.service.registration.RelyingP
  *
  * this is mainly a adapted copy of OpenSamlDecryptionUtils
  *
- * @author Robert Stoiber
+ * Robert Stoiber
  */
 final class LogoutRequestEncryptedIdUtils {
 

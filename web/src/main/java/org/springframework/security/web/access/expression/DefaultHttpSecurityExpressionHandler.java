@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
  * A {@link SecurityExpressionHandler} that uses a {@link RequestAuthorizationContext} to
  * create a {@link WebSecurityExpressionRoot}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 public class DefaultHttpSecurityExpressionHandler extends AbstractSecurityExpressionHandler<RequestAuthorizationContext>

@@ -31,8 +31,8 @@ import org.springframework.util.Assert;
  * "https://www.oasis-open.org/committees/download.php/8958/sstc-saml-implementation-guidelines-draft-01.pdf">
  * usages </a> (Line 584, Section 4.3 Credentials).
  *
- * @author Filip Hanik
- * @author Josh Cummings
+ * Filip Hanik Josh Cummings
+ *
  * @since 5.4
  */
 public final class Saml2X509Credential {

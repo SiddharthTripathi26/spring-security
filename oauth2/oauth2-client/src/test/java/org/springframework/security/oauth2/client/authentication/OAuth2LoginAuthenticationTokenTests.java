@@ -39,7 +39,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OAuth2LoginAuthenticationToken}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2LoginAuthenticationTokenTests {
 

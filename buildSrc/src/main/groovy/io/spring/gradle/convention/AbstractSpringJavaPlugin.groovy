@@ -29,7 +29,7 @@ import org.springframework.gradle.propdeps.PropDepsIdeaPlugin
 import org.springframework.gradle.propdeps.PropDepsPlugin;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  */
 public abstract class AbstractSpringJavaPlugin implements Plugin<Project> {
 

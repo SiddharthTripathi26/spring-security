@@ -29,7 +29,8 @@ import org.springframework.util.Assert;
 /**
  * A {@link Map} based implementation of {@link ReactiveUserDetailsService}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class MapReactiveUserDetailsService implements ReactiveUserDetailsService, ReactiveUserDetailsPasswordService {

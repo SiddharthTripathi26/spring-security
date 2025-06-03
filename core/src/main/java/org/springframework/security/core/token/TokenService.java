@@ -37,7 +37,8 @@ package org.springframework.security.core.token;
  * be expanded to provide such capabilities directly.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0.1
  *
  */

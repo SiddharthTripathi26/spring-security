@@ -29,7 +29,8 @@ import org.springframework.util.StringUtils;
 /**
  * The bean definition parser for a Well-Known URL for Changing Passwords.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.6
  */
 public final class WellKnownChangePasswordBeanDefinitionParser implements BeanDefinitionParser {

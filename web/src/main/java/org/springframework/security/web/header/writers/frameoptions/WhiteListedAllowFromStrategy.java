@@ -23,7 +23,8 @@ import org.springframework.util.Assert;
 /**
  * Implementation which checks the supplied origin against a list of allowed origins.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 3.2
  * @deprecated ALLOW-FROM is an obsolete directive that no longer works in modern
  * browsers. Instead use Content-Security-Policy with the <a href=

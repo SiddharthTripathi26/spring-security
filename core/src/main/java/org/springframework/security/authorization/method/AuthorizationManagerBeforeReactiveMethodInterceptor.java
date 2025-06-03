@@ -41,8 +41,8 @@ import org.springframework.util.Assert;
  * to the {@link MethodInvocation} using the configured
  * {@link ReactiveAuthorizationManager}.
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.8
  */
 public final class AuthorizationManagerBeforeReactiveMethodInterceptor

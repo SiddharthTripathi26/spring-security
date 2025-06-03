@@ -27,7 +27,7 @@ import org.springframework.security.core.Authentication;
  * <p>
  * Called by {@link LogoutFilter}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface LogoutHandler {
 

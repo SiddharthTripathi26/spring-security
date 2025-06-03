@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link PasswordManagementSpec}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 public class PasswordManagementSpecTests {
 

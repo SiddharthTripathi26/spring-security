@@ -43,7 +43,8 @@ import org.springframework.util.Assert;
  * If the {@code useForward} property is set, a {@code RequestDispatcher.forward} call
  * will be made to the destination instead of a redirect.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class SimpleUrlAuthenticationFailureHandler implements AuthenticationFailureHandler {

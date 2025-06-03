@@ -27,7 +27,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Matches if the {@link ServerAuthenticationConverter} can convert a
  * {@link ServerWebExchange} to an {@link Authentication}.
  *
- * @author David Kovac
+ * David Kovac
+ *
  * @since 5.4
  * @see ServerAuthenticationConverter
  */

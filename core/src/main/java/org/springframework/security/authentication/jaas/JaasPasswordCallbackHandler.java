@@ -27,7 +27,8 @@ import org.springframework.security.core.Authentication;
  * JaasPasswordCallbackHandler specifically tailored to handling the PasswordCallback.
  * <br>
  *
- * @author Ray Krueger
+ * Ray Krueger
+ *
  * @see <a href=
  * "https://java.sun.com/j2se/1.4.2/docs/api/javax/security/auth/callback/Callback.html">Callback</a>
  * @see <a href=

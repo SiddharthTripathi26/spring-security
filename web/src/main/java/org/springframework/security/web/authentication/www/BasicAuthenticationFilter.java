@@ -88,7 +88,7 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * present a BASIC authentication header as they will be authenticated using the
  * remember-me mechanism.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class BasicAuthenticationFilter extends OncePerRequestFilter {
 

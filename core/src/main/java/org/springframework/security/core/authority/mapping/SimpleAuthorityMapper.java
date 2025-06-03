@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  * the authority name and the addition of a string prefix (which defaults to {@code ROLE_}
  * ).
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public final class SimpleAuthorityMapper implements GrantedAuthoritiesMapper, InitializingBean {

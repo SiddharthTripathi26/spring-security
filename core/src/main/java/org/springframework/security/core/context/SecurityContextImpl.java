@@ -25,7 +25,7 @@ import org.springframework.util.ObjectUtils;
  * <p>
  * Used by default by {@link SecurityContextHolder} strategies.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SecurityContextImpl implements SecurityContext {
 

@@ -25,7 +25,7 @@ import org.gradle.plugins.ide.eclipse.EclipsePlugin
  * Plugin to allow optional and provided dependency configurations to work with the
  * standard gradle 'eclipse' plugin
  *
- * @author Phillip Webb
+ *  Phillip Webb
  */
 class PropDepsEclipsePlugin implements Plugin<Project> {
 

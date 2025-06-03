@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class UserServiceBeanDefinitionParserTests {
 

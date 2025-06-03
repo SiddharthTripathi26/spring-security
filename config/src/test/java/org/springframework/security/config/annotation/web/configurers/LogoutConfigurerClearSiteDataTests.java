@@ -46,7 +46,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * Tests for {@link HeaderWriterLogoutHandler} that passing
  * {@link ClearSiteDataHeaderWriter} implementation.
  *
- * @author Rafiullah Hamedy
+ * Rafiullah Hamedy
  *
  */
 @ExtendWith({ SpringExtension.class, SpringTestContextExtension.class })

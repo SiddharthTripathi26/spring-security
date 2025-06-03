@@ -23,7 +23,7 @@ import org.springframework.security.core.GrantedAuthority;
 /**
  * The simple interface of a role hierarchy.
  *
- * @author Michael Mayr
+ * Michael Mayr
  */
 public interface RoleHierarchy {
 

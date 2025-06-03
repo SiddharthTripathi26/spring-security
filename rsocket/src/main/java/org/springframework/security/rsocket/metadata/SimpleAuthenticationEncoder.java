@@ -37,7 +37,8 @@ import org.springframework.util.MimeTypeUtils;
  * "https://github.com/rsocket/rsocket/blob/5920ed374d008abb712cb1fd7c9d91778b2f4a68/Extensions/Security/Simple.md">Simple</a>
  * Authentication.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.3
  */
 public class SimpleAuthenticationEncoder extends AbstractEncoder<UsernamePasswordMetadata> {

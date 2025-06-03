@@ -63,7 +63,8 @@ import org.springframework.security.web.csrf.CsrfToken;
  * {@link DefaultLoginPageConfigurer} should be added and how to configure it.</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see EnableWebSecurity
  */

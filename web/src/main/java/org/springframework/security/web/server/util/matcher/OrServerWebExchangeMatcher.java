@@ -31,8 +31,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Matches if any of the provided {@link ServerWebExchangeMatcher} match
  *
- * @author Rob Winch
- * @author Mathieu Ouellet
+ * Rob Winch Mathieu Ouellet
+ *
  * @since 5.0
  * @see AndServerWebExchangeMatcher
  */

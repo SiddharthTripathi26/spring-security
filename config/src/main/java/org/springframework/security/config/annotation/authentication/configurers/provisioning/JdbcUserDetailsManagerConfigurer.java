@@ -40,8 +40,8 @@ import org.springframework.security.provisioning.JdbcUserDetailsManager;
  * The only required method is the {@link #dataSource(javax.sql.DataSource)} all other
  * methods have reasonable defaults.
  *
- * @param <B> the type of the {@link ProviderManagerBuilder} that is being configured
- * @author Rob Winch
+ * @param <B> the type of the {@link ProviderManagerBuilder} that is being configured Rob
+ * Winch
  * @since 3.2
  */
 public class JdbcUserDetailsManagerConfigurer<B extends ProviderManagerBuilder<B>>

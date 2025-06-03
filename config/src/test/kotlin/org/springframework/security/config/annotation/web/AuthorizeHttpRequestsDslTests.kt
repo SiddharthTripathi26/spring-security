@@ -60,7 +60,7 @@ import jakarta.servlet.DispatcherType
 /**
  * Tests for [AuthorizeHttpRequestsDsl]
  *
- * @author Yuriy Savchenko
+ *  Yuriy Savchenko
  */
 @ExtendWith(SpringTestContextExtension::class)
 class AuthorizeHttpRequestsDslTests {

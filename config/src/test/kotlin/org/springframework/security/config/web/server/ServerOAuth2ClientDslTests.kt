@@ -50,7 +50,7 @@ import reactor.core.publisher.Mono
 /**
  * Tests for [ServerOAuth2ClientDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerOAuth2ClientDslTests {

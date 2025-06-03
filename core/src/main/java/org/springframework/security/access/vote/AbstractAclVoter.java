@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
  * Provides helper methods for writing domain object ACL voters. Not bound to any
  * particular ACL system.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Now used by only-deprecated classes. Generally speaking, in-memory ACL is
  * no longer advised, so no replacement is planned at this point.
  */

@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for {@link UnboundIdContainer}, specifically relating to LDIF file detection.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
  */
 public class UnboundIdContainerLdifTests {
 

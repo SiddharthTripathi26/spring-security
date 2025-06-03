@@ -41,8 +41,8 @@ import org.springframework.security.authorization.AuthorizationManager;
  * metadata to declared methods or interfaces the proxy implements, or provide your own
  * replacement <tt>MethodSecurityMetadataSource</tt>.
  *
- * @author Ben Alex
- * @author Luke taylor
+ * Ben Alex Luke taylor
+ *
  * @since 2.0
  * @deprecated Use the {@code use-authorization-manager} attribute for
  * {@code <method-security>} and {@code <intercept-methods>} instead or use

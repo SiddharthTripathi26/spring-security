@@ -29,7 +29,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Test for the {@code WhiteListedAllowFromStrategy}.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 3.2
  */
 public class WhiteListedAllowFromStrategyTests {

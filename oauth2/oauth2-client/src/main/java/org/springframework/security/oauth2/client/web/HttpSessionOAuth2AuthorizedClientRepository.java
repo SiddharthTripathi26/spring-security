@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  * An implementation of an {@link OAuth2AuthorizedClientRepository} that stores
  * {@link OAuth2AuthorizedClient}'s in the {@code HttpSession}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AuthorizedClientRepository
  * @see OAuth2AuthorizedClient

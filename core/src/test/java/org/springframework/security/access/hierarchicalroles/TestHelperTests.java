@@ -31,7 +31,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link HierarchicalRolesTestHelper}.
  *
- * @author Michael Mayr
+ * Michael Mayr
  */
 public class TestHelperTests {
 

@@ -40,7 +40,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link AuthorizationManagerAfterReactiveMethodInterceptor}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 public class AuthorizationManagerAfterReactiveMethodInterceptorTests {
 

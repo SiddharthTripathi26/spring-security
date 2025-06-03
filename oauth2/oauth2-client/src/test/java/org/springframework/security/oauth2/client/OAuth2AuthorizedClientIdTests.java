@@ -24,7 +24,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link OAuth2AuthorizedClientId}.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
  */
 public class OAuth2AuthorizedClientIdTests {
 

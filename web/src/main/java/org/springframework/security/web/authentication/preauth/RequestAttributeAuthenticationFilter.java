@@ -39,7 +39,8 @@ import org.springframework.util.Assert;
  * {@code getPreAuthenticatedPrincipal} will throw an exception. You can override this
  * behaviour by setting the {@code exceptionIfVariableMissing} property.
  *
- * @author Milan Sevcik
+ * Milan Sevcik
+ *
  * @since 4.2
  */
 public class RequestAttributeAuthenticationFilter extends AbstractPreAuthenticatedProcessingFilter {

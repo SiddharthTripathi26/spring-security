@@ -25,7 +25,8 @@ import org.springframework.util.ClassUtils;
  * {@link WebMvcSecurityConfiguration} when the DispatcherServlet is present on the
  * classpath.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 class SpringWebMvcImportSelector implements ImportSelector {

@@ -35,7 +35,8 @@ import org.springframework.security.rsocket.api.PayloadInterceptorChain;
  * {@code Context} is captured so it can be transferred to subscribers outside of this
  * {@code Context} in {@code PayloadSocketAcceptor}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  * @see PayloadSocketAcceptor
  */

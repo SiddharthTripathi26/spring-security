@@ -28,7 +28,7 @@ import org.mockito.junit.jupiter.MockitoExtension;
 import static org.mockito.Mockito.verifyNoInteractions;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @ExtendWith(MockitoExtension.class)
 class DisableEncodeUrlFilterTests {

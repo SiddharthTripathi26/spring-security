@@ -21,7 +21,8 @@ import reactor.core.publisher.Mono;
 /**
  * Contract to allow a {@link PayloadInterceptor} to delegate to the next in the chain. *
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public interface PayloadInterceptorChain {

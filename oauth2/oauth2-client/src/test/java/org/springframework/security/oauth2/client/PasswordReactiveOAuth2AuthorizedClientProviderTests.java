@@ -43,7 +43,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link PasswordReactiveOAuth2AuthorizedClientProvider}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class PasswordReactiveOAuth2AuthorizedClientProviderTests {
 

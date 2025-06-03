@@ -25,7 +25,7 @@ import org.springframework.web.context.support.WebApplicationContextUtils;
 /**
  * Spring Security extension to Spring's {@link WebApplicationContextUtils}.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 public abstract class SecurityWebApplicationContextUtils extends WebApplicationContextUtils {
 

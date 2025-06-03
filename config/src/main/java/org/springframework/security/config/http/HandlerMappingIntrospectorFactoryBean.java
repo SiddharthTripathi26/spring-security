@@ -28,7 +28,8 @@ import org.springframework.web.servlet.handler.HandlerMappingIntrospector;
  * Used for creating an instance of {@link HandlerMappingIntrospector} and autowiring the
  * {@link ApplicationContext}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1.1
  */
 class HandlerMappingIntrospectorFactoryBean

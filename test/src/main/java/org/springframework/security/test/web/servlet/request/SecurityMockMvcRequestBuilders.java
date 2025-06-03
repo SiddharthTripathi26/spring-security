@@ -34,7 +34,8 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 /**
  * Contains Spring Security related {@link MockMvc} {@link RequestBuilder}s.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class SecurityMockMvcRequestBuilders {
@@ -82,7 +83,8 @@ public final class SecurityMockMvcRequestBuilders {
 	/**
 	 * Creates a logout request (including any necessary {@link CsrfToken})
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	public static final class LogoutRequestBuilder implements RequestBuilder, Mergeable {
@@ -151,7 +153,8 @@ public final class SecurityMockMvcRequestBuilders {
 	/**
 	 * Creates a form based login request including any necessary {@link CsrfToken}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	public static final class FormLoginRequestBuilder implements RequestBuilder, Mergeable {

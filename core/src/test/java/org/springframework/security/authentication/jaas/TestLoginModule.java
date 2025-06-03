@@ -28,7 +28,7 @@ import javax.security.auth.login.LoginException;
 import javax.security.auth.spi.LoginModule;
 
 /**
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class TestLoginModule implements LoginModule {
 

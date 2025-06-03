@@ -47,7 +47,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OAuth2AccessTokenResponseHttpMessageConverter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2AccessTokenResponseHttpMessageConverterTests {
 

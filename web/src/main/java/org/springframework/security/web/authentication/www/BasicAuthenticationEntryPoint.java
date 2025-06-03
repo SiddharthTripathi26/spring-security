@@ -38,7 +38,7 @@ import org.springframework.util.Assert;
  * method below. This will indicate to the browser its credentials are no longer
  * authorized, causing it to prompt the user to login again.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class BasicAuthenticationEntryPoint implements AuthenticationEntryPoint, InitializingBean {
 

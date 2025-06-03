@@ -27,7 +27,8 @@ import org.springframework.util.Assert;
  * A parent class for {@link AuthorizationGrantedEvent} and
  * {@link AuthorizationDeniedEvent}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.8
  */
 public class AuthorizationEvent extends ApplicationEvent {

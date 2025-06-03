@@ -22,7 +22,8 @@ import org.springframework.util.Assert;
 /**
  * A holder of parameters containing the JWS headers and JWT Claims Set.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.6
  * @see JwsHeader
  * @see JwtClaimsSet

@@ -32,7 +32,7 @@ import reactor.core.publisher.Mono
  * A Kotlin DSL to configure [ServerHttpSecurity] exchange authorization using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  */
 @ServerSecurityMarker

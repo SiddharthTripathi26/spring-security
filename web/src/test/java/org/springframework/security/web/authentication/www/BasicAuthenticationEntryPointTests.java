@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link BasicAuthenticationEntryPoint}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class BasicAuthenticationEntryPointTests {
 

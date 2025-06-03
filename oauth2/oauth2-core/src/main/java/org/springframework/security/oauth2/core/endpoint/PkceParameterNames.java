@@ -20,8 +20,8 @@ package org.springframework.security.oauth2.core.endpoint;
  * Standard parameter names defined in the OAuth Parameters Registry and used by the
  * authorization endpoint and token endpoint.
  *
- * @author Stephen Doxsee
- * @author Kevin Bolduc
+ * Stephen Doxsee Kevin Bolduc
+ *
  * @since 5.2
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7636#section-6.1">6.1
  * OAuth Parameters Registry</a>

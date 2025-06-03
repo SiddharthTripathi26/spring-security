@@ -36,7 +36,7 @@ import java.util.*
 /**
  * Tests for [ServerHttpsRedirectDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerHttpsRedirectDslTests {

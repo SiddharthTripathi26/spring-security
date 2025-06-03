@@ -57,8 +57,7 @@ import org.springframework.util.StringUtils;
 /**
  * Custom {@link URLClassLoader} that modifies the class path.
  *
- * @author Andy Wilkinson
- * @author Christoph Dreis
+ * Andy Wilkinson Christoph Dreis
  */
 final class ModifiedClassPathClassLoader extends URLClassLoader {
 

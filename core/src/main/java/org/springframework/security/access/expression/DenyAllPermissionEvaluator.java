@@ -29,7 +29,8 @@ import org.springframework.security.core.Authentication;
  * A null PermissionEvaluator which denies all access. Used by default for situations when
  * permission evaluation should not be required.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class DenyAllPermissionEvaluator implements PermissionEvaluator {

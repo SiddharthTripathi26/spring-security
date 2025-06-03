@@ -25,7 +25,7 @@ import org.springframework.security.core.GrantedAuthority;
  * authorities loaded from storage into those which will be used in the
  * {@code Authentication} object.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface GrantedAuthoritiesMapper {
 

@@ -42,8 +42,8 @@ import org.springframework.security.web.util.UrlUtils;
  * are being handled by Spring Security and provide them with other relevant information
  * (such as when sessions are being created).
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
+ *
  * @since 3.1
  */
 public final class DebugFilter implements Filter {

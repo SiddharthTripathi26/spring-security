@@ -20,7 +20,7 @@ package org.springframework.security.web;
  * <code>PortMapper</code> implementations provide callers with information about which
  * HTTP ports are associated with which HTTPS ports on the system, and vice versa.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface PortMapper {
 

@@ -27,7 +27,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link AuthenticationCredentialsNotFoundEvent}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationCredentialsNotFoundEventTests {
 

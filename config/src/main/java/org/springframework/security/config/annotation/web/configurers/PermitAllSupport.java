@@ -27,7 +27,8 @@ import org.springframework.util.Assert;
 /**
  * Configures non-null URL's to grant access to every URL
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 final class PermitAllSupport {

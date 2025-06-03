@@ -81,8 +81,8 @@ import org.springframework.web.filter.DelegatingFilterProxy;
  * {@link WebSecurityConfigurer} or exposing a {@link WebSecurityCustomizer} bean.
  * </p>
  *
- * @author Rob Winch
- * @author Evgeniy Cheban
+ * Rob Winch Evgeniy Cheban
+ *
  * @since 3.2
  * @see EnableWebSecurity
  * @see WebSecurityConfiguration
@@ -404,7 +404,8 @@ public final class WebSecurity extends AbstractConfiguredSecurityBuilder<Filter,
 	 * Allows registering {@link RequestMatcher} instances that should be ignored by
 	 * Spring Security.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	public class IgnoredRequestConfigurer extends AbstractRequestMatcherRegistry<IgnoredRequestConfigurer> {

@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * The {@code OidcUserInfo} contains a set of &quot;Standard Claims&quot; about the
  * authentication of an End-User.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see StandardClaimAccessor
  * @see <a target="_blank" href=
@@ -95,7 +96,8 @@ public class OidcUserInfo implements StandardClaimAccessor, Serializable {
 	/**
 	 * A builder for {@link OidcUserInfo}s
 	 *
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class Builder {

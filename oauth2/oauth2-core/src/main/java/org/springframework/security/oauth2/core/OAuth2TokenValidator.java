@@ -20,8 +20,8 @@ package org.springframework.security.oauth2.core;
  * Implementations of this interface are responsible for &quot;verifying&quot; the
  * validity and/or constraints of the attributes contained in an OAuth 2.0 Token.
  *
- * @author Joe Grandja
- * @author Josh Cummings
+ * Joe Grandja Josh Cummings
+ *
  * @since 5.1
  */
 @FunctionalInterface

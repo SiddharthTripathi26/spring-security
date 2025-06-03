@@ -30,7 +30,8 @@ import org.springframework.security.config.authentication.AbstractUserDetailsSer
 import org.springframework.util.StringUtils;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class LdapUserServiceBeanDefinitionParser extends AbstractUserDetailsServiceBeanDefinitionParser {

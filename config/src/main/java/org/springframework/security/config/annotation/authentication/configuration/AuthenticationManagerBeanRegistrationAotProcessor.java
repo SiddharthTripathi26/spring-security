@@ -32,7 +32,8 @@ import org.springframework.util.ClassUtils;
  * AOT {@code BeanRegistrationAotProcessor} that detects beans that implement
  * {@link AuthenticationManager} creates the required proxy hints.
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
+ *
  * @since 6.0.1
  * @see AuthenticationConfiguration#getAuthenticationManager()
  */

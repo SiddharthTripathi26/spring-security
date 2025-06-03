@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link DefaultOAuth2AccessTokenResponseMapConverter}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
  */
 public class DefaultOAuth2AccessTokenResponseMapConverterTests {
 

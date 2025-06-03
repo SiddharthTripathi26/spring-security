@@ -30,7 +30,7 @@ import org.springframework.security.crypto.util.EncodingUtils;
  * that uses Bouncy Castle instead of JCE. The algorithm is equivalent to
  * "AES/GCM/NoPadding".
  *
- * @author William Tran
+ * William Tran
  *
  */
 public class BouncyCastleAesGcmBytesEncryptor extends BouncyCastleAesBytesEncryptor {

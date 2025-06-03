@@ -37,8 +37,8 @@ import org.springframework.test.web.reactive.server.WebTestClient;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Jérôme Wacongne &lt;ch4mp&#64;c4-soft.com&gt;
- * @author Josh Cummings
+ * &lt;ch4mp&#64;c4-soft.com&gt; Josh Cummings
+ *
  * @since 5.2
  */
 public class SecurityMockServerConfigurersJwtTests extends AbstractMockServerConfigurersTests {

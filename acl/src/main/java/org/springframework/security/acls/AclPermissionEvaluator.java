@@ -46,7 +46,8 @@ import org.springframework.security.core.Authentication;
  * permissions for a particular object using the ACL module. Similar in behaviour to
  * {@link org.springframework.security.acls.AclEntryVoter AclEntryVoter}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class AclPermissionEvaluator implements PermissionEvaluator {

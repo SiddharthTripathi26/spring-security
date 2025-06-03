@@ -36,7 +36,8 @@ import org.springframework.util.function.SingletonSupplier;
  * The persistence mechanism used will depend on the implementation, but most commonly the
  * <tt>HttpSession</tt> will be used to store the context.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @see SecurityContextPersistenceFilter
  * @see HttpSessionSecurityContextRepository

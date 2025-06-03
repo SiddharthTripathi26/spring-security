@@ -36,7 +36,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link LdapUserDetailsService}
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class LdapUserDetailsServiceTests {
 

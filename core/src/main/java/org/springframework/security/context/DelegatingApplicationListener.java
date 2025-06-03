@@ -29,7 +29,7 @@ import org.springframework.util.Assert;
  * when needing to register an SmartApplicationListener with the ApplicationContext
  * programmatically.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 public final class DelegatingApplicationListener implements ApplicationListener<ApplicationEvent> {
 

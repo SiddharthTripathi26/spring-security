@@ -42,7 +42,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link ClientCredentialsOAuth2AuthorizedClientProvider}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class ClientCredentialsOAuth2AuthorizedClientProviderTests {
 

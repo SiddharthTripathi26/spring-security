@@ -4,7 +4,7 @@ import org.gradle.api.Plugin;
 import org.gradle.api.Project;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  */
 public class GlobalLockPlugin implements Plugin<Project> {
 	@Override

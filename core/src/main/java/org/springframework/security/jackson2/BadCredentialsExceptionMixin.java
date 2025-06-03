@@ -35,7 +35,8 @@ import com.fasterxml.jackson.annotation.JsonTypeInfo;
  * <i>Note: This class will save TypeInfo (full class name) into a property
  * called @class</i> <i>The cause and stackTrace are ignored in the serialization.</i>
  *
- * @author Yannick Lombardi
+ * Yannick Lombardi
+ *
  * @since 5.0
  * @see CoreJackson2Module
  */

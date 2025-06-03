@@ -29,9 +29,7 @@ import org.springframework.security.core.session.SessionDestroyedEvent;
  * Published by the {@link HttpSessionEventPublisher} when a HttpSession is removed from
  * the container
  *
- * @author Ray Krueger
- * @author Luke Taylor
- * @author Rob Winch
+ * Ray Krueger Luke Taylor Rob Winch
  */
 public class HttpSessionDestroyedEvent extends SessionDestroyedEvent {
 

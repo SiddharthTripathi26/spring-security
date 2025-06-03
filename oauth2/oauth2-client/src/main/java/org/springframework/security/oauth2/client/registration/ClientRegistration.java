@@ -43,8 +43,8 @@ import org.springframework.util.StringUtils;
  * A representation of a client registration with an OAuth 2.0 or OpenID Connect 1.0
  * Provider.
  *
- * @author Joe Grandja
- * @author Michael Sosa
+ * Joe Grandja Michael Sosa
+ *
  * @since 5.0
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc6749#section-2">Section 2
  * Client Registration</a>

@@ -27,7 +27,8 @@ import org.springframework.security.core.Authentication;
 /**
  * An {@link AuthorizationManager} that observes the authorization
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public final class ObservationAuthorizationManager<T> implements AuthorizationManager<T> {

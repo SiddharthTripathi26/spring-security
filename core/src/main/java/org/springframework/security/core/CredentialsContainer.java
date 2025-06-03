@@ -26,7 +26,8 @@ package org.springframework.security.core;
  * {@code Authentication} object there, minus any sensitive data, rather than using this
  * interface.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0.3
  */
 public interface CredentialsContainer {

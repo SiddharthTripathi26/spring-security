@@ -28,8 +28,8 @@ import org.springframework.security.providers.UsernamePasswordAuthenticationToke
 /**
  * Multi-threaded tests for SecurityContextHolder
  *
- * @author Ben Alex
- * @Author Luke Taylor
+ *  Ben Alex
+ *  Luke Taylor
  */
 public class SecurityContextHolderMTTests extends TestCase{
 	private int errors = 0;

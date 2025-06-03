@@ -32,7 +32,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link AnonymousAuthenticationProvider}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AnonymousAuthenticationProviderTests {
 

@@ -52,7 +52,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * that, this implementation should not use any {@link LogoutSuccessHandler} that relies
  * on the user being logged in.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see Saml2LogoutRequestRepository
  * @see Saml2LogoutResponseValidator

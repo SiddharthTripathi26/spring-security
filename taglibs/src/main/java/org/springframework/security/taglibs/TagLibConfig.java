@@ -25,7 +25,7 @@ import org.apache.commons.logging.LogFactory;
  *
  * Not for public use.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public final class TagLibConfig {
 

@@ -66,7 +66,8 @@ import org.springframework.web.accept.HeaderContentNegotiationStrategy;
  * object is used to replay the request after authentication is successful</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see RequestCache
  */

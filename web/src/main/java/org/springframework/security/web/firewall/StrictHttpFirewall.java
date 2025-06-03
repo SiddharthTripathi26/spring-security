@@ -73,8 +73,8 @@ import org.springframework.util.Assert;
  * {@link #setAllowedParameterValues(Predicate)}</li>
  * </ul>
  *
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 4.2.4
  * @see DefaultHttpFirewall
  */

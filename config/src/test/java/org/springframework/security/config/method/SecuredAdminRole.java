@@ -22,7 +22,7 @@ import java.lang.annotation.RetentionPolicy;
 import org.springframework.security.access.annotation.Secured;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @Retention(RetentionPolicy.RUNTIME)

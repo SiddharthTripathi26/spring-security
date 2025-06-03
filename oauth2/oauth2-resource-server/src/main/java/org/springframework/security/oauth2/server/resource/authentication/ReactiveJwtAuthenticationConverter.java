@@ -29,7 +29,8 @@ import org.springframework.util.Assert;
  * Reactive version of {@link JwtAuthenticationConverter} for converting a {@link Jwt} to
  * a {@link AbstractAuthenticationToken Mono&lt;AbstractAuthenticationToken&gt;}.
  *
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.2
  */
 public final class ReactiveJwtAuthenticationConverter implements Converter<Jwt, Mono<AbstractAuthenticationToken>> {

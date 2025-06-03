@@ -25,7 +25,8 @@ import org.springframework.security.core.context.SecurityContextHolderStrategy;
 import org.springframework.util.Assert;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public final class NullSecurityContextRepository implements SecurityContextRepository {

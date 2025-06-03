@@ -19,7 +19,8 @@ package org.springframework.security.rsocket.api;
 /**
  * The {@link PayloadExchange} type
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public enum PayloadExchangeType {

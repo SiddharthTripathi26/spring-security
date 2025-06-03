@@ -80,9 +80,9 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link RememberMeConfigurer}
  *
- * @author Rob Winch
- * @author Eddú Meléndez
- * @author Eleftheria Stein
+ * Rob Winch
+ *
+ * Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class RememberMeConfigurerTests {

@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests classes associated with Permission.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class PermissionTests {
 

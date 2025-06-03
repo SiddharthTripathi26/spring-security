@@ -26,7 +26,8 @@ import org.springframework.security.web.authentication.preauth.AbstractPreAuthen
  * authentication. It will use the WebSphere RunAs user principal name as the
  * pre-authenticated principal.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public class WebSpherePreAuthenticatedProcessingFilter extends AbstractPreAuthenticatedProcessingFilter {

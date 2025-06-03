@@ -41,7 +41,8 @@ import org.springframework.security.jackson2.SimpleGrantedAuthorityMixin;
  *     mapper.registerModule(new CoreJackson2Module());
  * </pre>
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see Webackson2Module
  * @see SecurityJackson2Modules

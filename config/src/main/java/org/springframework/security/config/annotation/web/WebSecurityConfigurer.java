@@ -31,7 +31,8 @@ import org.springframework.security.web.SecurityFilterChain;
  * {@link SecurityFilterChain} bean. This will automatically be applied to the
  * {@link WebSecurity} by the {@link EnableWebSecurity} annotation.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see SecurityFilterChain
  */

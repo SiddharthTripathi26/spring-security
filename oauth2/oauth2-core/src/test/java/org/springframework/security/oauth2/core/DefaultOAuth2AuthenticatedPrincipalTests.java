@@ -31,7 +31,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link DefaultOAuth2AuthenticatedPrincipal}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class DefaultOAuth2AuthenticatedPrincipalTests {
 

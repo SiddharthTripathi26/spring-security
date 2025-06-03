@@ -31,7 +31,7 @@ import org.springframework.security.core.Authentication;
  * <p>
  * All comparisons are case sensitive.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class DenyAgainVoter implements AccessDecisionVoter<Object> {
 

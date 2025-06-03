@@ -25,7 +25,8 @@ import org.springframework.web.server.ServerWebExchange;
  * {@link CsrfToken} from the provided {@code ServerWebExchange}. Used by the
  * {@link CsrfWebFilter}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  * @see ServerCsrfTokenRequestAttributeHandler
  */

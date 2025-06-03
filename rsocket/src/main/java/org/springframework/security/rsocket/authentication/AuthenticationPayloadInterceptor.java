@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * authentication is successful, then the result is added to
  * {@link ReactiveSecurityContextHolder}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class AuthenticationPayloadInterceptor implements PayloadInterceptor, Ordered {

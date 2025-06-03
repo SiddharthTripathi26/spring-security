@@ -29,7 +29,8 @@ import org.springframework.security.oauth2.core.OAuth2RefreshToken;
 /**
  * This mixin class is used to serialize/deserialize {@link OAuth2RefreshToken}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see OAuth2RefreshToken
  * @see OAuth2ClientJackson2Module

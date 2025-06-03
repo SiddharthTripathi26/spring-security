@@ -49,7 +49,8 @@ import org.springframework.util.Assert;
  * doesn't match the <tt>userDn</tt> property. This prevents pooling for calls to
  * {@link #getContext(String, String)} to authenticate as specific users.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class DefaultSpringSecurityContextSource extends LdapContextSource {

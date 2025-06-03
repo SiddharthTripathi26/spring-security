@@ -55,8 +55,8 @@ import org.springframework.web.client.RestTemplate;
  * <a href="https://tools.ietf.org/html/rfc7662" target="_blank">OAuth 2.0 Introspection
  * Endpoint</a>.
  *
- * @author Josh Cummings
- * @author MD Sayem Ahmed
+ * Josh Cummings MD Sayem Ahmed
+ *
  * @since 5.2
  */
 public class NimbusOpaqueTokenIntrospector implements OpaqueTokenIntrospector {

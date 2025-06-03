@@ -26,7 +26,7 @@ import javax.xml.parsers.ParserConfigurationException;
 import org.xml.sax.SAXException;
 
 /**
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class XmlParser implements AutoCloseable {
 

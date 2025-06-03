@@ -23,7 +23,8 @@ import reactor.core.publisher.Mono;
  * implement cross-cutting, application-agnostic requirements such as security, timeouts,
  * and others.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public interface PayloadInterceptor {

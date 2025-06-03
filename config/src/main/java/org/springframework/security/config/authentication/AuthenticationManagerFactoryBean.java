@@ -39,7 +39,8 @@ import org.springframework.security.crypto.password.PasswordEncoder;
  * error message to be reported in the <tt>NoSuchBeanDefinitionException</tt>, if the user
  * has forgotten to declare the &lt;authentication-manager&gt; element.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class AuthenticationManagerFactoryBean implements FactoryBean<AuthenticationManager>, BeanFactoryAware {

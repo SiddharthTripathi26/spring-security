@@ -115,7 +115,8 @@ import org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandl
  * Contains {@link MockMvc} {@link RequestPostProcessor} implementations for Spring
  * Security.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class SecurityMockMvcRequestPostProcessors {
@@ -497,7 +498,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	/**
 	 * Populates a valid {@link CsrfToken} into the request.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	public static final class CsrfRequestPostProcessor implements RequestPostProcessor {
@@ -810,7 +812,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	 * {@link TestSecurityContextHolder#getContext()} with the
 	 * {@link MockHttpServletRequest}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	private static final class TestSecurityContextHolderPostProcessor extends SecurityContextRequestPostProcessorSupport
@@ -838,7 +841,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	 * Associates the specified {@link SecurityContext} with the
 	 * {@link MockHttpServletRequest}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	private static final class SecurityContextRequestPostProcessor extends SecurityContextRequestPostProcessorSupport
@@ -862,7 +866,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	 * Sets the specified {@link Authentication} on an empty {@link SecurityContext} and
 	 * associates it to the {@link MockHttpServletRequest}
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 *
 	 */
@@ -890,7 +895,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	 * {@link UserDetails} as the principal and associates it to the
 	 * {@link MockHttpServletRequest}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	private static final class UserDetailsRequestPostProcessor implements RequestPostProcessor {
@@ -914,7 +920,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	 * Creates a {@link UsernamePasswordAuthenticationToken} and sets the principal to be
 	 * a {@link User} and associates it to the {@link MockHttpServletRequest}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	public static final class UserRequestPostProcessor extends SecurityContextRequestPostProcessorSupport
@@ -1046,8 +1053,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	}
 
 	/**
-	 * @author Jérôme Wacongne &lt;ch4mp&#64;c4-soft.com&gt;
-	 * @author Josh Cummings
+	 * &lt;ch4mp&#64;c4-soft.com&gt; Josh Cummings
+	 *
 	 * @since 5.2
 	 */
 	public static final class JwtRequestPostProcessor implements RequestPostProcessor {
@@ -1140,7 +1147,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	}
 
 	/**
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class OpaqueTokenRequestPostProcessor implements RequestPostProcessor {
@@ -1269,7 +1277,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	}
 
 	/**
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class OAuth2LoginRequestPostProcessor implements RequestPostProcessor {
@@ -1396,7 +1405,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	}
 
 	/**
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class OidcLoginRequestPostProcessor implements RequestPostProcessor {
@@ -1539,7 +1549,8 @@ public final class SecurityMockMvcRequestPostProcessors {
 	}
 
 	/**
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class OAuth2ClientRequestPostProcessor implements RequestPostProcessor {

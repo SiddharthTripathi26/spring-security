@@ -17,7 +17,7 @@
 package org.springframework.security.config.core;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public interface MessageService {
 

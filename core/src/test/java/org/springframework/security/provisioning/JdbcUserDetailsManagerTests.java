@@ -55,7 +55,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link JdbcUserDetailsManager}
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class JdbcUserDetailsManagerTests {
 

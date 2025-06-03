@@ -28,8 +28,8 @@ import org.springframework.util.Assert;
 /**
  * A domain object that wraps the attributes of an OAuth 2.0 token.
  *
- * @author Clement Ng
- * @author Josh Cummings
+ * Clement Ng Josh Cummings
+ *
  * @since 5.2
  */
 public final class DefaultOAuth2AuthenticatedPrincipal implements OAuth2AuthenticatedPrincipal, Serializable {

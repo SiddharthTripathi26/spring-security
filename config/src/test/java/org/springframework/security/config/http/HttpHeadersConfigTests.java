@@ -44,11 +44,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * @author Rob Winch
- * @author Tim Ysewyn
- * @author Josh Cummings
- * @author Rafiullah Hamedy
- * @author Marcus Da Coregio
+ * Rob Winch Tim Ysewyn Josh Cummings Rafiullah Hamedy Marcus Da Coregio
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class HttpHeadersConfigTests {

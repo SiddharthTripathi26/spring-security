@@ -25,8 +25,8 @@ import org.springframework.security.core.Authentication;
 /**
  * An {@link ApplicationEvent} which indicates failed authorization.
  *
- * @author Parikshit Dutta
- * @author Josh Cummings
+ * Parikshit Dutta Josh Cummings
+ *
  * @since 5.7
  */
 public class AuthorizationDeniedEvent<T> extends AuthorizationEvent {

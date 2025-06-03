@@ -23,7 +23,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 @SuppressWarnings("deprecation")
 public class Base64Tests {

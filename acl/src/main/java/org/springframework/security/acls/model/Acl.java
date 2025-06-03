@@ -36,7 +36,7 @@ import java.util.List;
  * instance may NOT necessarily contain ALL <tt>Sid</tt>s for a given domain object.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface Acl extends Serializable {
 

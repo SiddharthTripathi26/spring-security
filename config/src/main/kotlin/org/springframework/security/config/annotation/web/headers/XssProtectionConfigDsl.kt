@@ -24,8 +24,8 @@ import org.springframework.security.web.header.writers.XXssProtectionHeaderWrite
  * A Kotlin DSL to configure the [HttpSecurity] XSS protection header using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
- * @author Daniel Garnier-Moiroux
+ *  Eleftheria Stein
+ *  Daniel Garnier-Moiroux
  * @since 5.3
  * @property headerValue the value of the X-XSS-Protection header. OWASP recommends [HeaderValue.DISABLED].
  */

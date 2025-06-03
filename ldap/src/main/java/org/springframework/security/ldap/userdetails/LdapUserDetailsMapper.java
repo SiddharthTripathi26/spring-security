@@ -36,8 +36,8 @@ import org.springframework.util.Assert;
  * The context mapper used by the LDAP authentication provider to create an LDAP user
  * object.
  *
- * @author Luke Taylor
- * @author Eddú Meléndez
+ * Luke Taylor
+ *
  */
 public class LdapUserDetailsMapper implements UserDetailsContextMapper {
 

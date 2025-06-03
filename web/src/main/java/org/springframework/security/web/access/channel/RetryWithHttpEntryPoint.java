@@ -23,7 +23,7 @@ package org.springframework.security.web.access.channel;
  * properly handle HTTP POSTs or other usage where a standard redirect would cause an
  * issue.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class RetryWithHttpEntryPoint extends AbstractRetryEntryPoint {
 

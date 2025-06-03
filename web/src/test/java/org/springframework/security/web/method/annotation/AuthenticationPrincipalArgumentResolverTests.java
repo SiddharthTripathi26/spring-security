@@ -45,7 +45,7 @@ import static org.mockito.BDDMockito.mock;
 import static org.mockito.BDDMockito.verify;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class AuthenticationPrincipalArgumentResolverTests {

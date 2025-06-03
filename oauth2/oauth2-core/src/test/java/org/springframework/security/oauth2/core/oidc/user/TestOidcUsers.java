@@ -28,7 +28,7 @@ import org.springframework.security.oauth2.core.oidc.OidcIdToken;
 import org.springframework.security.oauth2.core.oidc.OidcUserInfo;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
  */
 public final class TestOidcUsers {
 

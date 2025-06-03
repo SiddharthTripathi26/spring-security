@@ -30,7 +30,8 @@ import org.springframework.security.util.InMemoryResource;
  * Constructs an {@link MapReactiveUserDetailsService} from a resource using
  * {@link UserDetailsResourceFactoryBean}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  * @see UserDetailsResourceFactoryBean
  */

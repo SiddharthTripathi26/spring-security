@@ -27,8 +27,7 @@ import org.springframework.security.core.SpringSecurityCoreVersion;
  * A remembered <code>Authentication</code> must provide a fully valid
  * <code>Authentication</code>, including the <code>GrantedAuthority</code>s that apply.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public class RememberMeAuthenticationToken extends AbstractAuthenticationToken {
 

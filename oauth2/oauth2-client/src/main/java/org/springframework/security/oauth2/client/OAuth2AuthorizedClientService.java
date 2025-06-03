@@ -28,7 +28,8 @@ import org.springframework.security.oauth2.core.OAuth2AccessToken;
  * who is the {@link OAuth2AuthorizedClient#getPrincipalName() Principal} that originally
  * granted the authorization.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2AuthorizedClient
  * @see ClientRegistration

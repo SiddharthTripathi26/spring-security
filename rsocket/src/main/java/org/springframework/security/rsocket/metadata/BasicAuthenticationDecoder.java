@@ -30,7 +30,8 @@ import org.springframework.util.MimeType;
 /**
  * Decodes {@link UsernamePasswordMetadata#BASIC_AUTHENTICATION_MIME_TYPE}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  * @deprecated Basic Authentication did not evolve into a standard. Use Simple
  * Authentication instead.

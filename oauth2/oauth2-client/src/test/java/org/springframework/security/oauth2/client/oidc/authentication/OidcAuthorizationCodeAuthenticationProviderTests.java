@@ -73,8 +73,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OidcAuthorizationCodeAuthenticationProvider}.
  *
- * @author Joe Grandja
- * @author Mark Heckler
+ * Joe Grandja Mark Heckler
  */
 public class OidcAuthorizationCodeAuthenticationProviderTests {
 

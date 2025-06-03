@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * {@link LogoutSuccessHandler} implementation that will perform a request dispatcher
  * "forward" to the specified target URL.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.0
  */
 public class ForwardLogoutSuccessHandler implements LogoutSuccessHandler {

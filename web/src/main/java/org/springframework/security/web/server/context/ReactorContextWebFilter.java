@@ -30,7 +30,8 @@ import org.springframework.web.server.WebFilterChain;
  * Uses a {@link ServerSecurityContextRepository} to provide the {@link SecurityContext}
  * to initialize the {@link ReactiveSecurityContextHolder}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class ReactorContextWebFilter implements WebFilter {

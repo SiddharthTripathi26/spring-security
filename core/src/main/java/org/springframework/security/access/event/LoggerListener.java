@@ -29,7 +29,8 @@ import org.springframework.core.log.LogMessage;
  * information level, and public invocation events logged at the debug level.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Logging is now embedded in Spring Security components. If you need further
  * logging, please consider using your own {@link ApplicationListener}
  */

@@ -22,7 +22,8 @@ package org.springframework.security.ldap.ppolicy;
  * The <tt>status</tt> property should be checked for more detail on the cause of the
  * exception.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class PasswordPolicyException extends RuntimeException {

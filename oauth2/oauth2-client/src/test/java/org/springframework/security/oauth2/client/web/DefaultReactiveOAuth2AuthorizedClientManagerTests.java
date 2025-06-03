@@ -64,7 +64,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link DefaultReactiveOAuth2AuthorizedClientManager}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class DefaultReactiveOAuth2AuthorizedClientManagerTests {
 

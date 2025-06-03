@@ -25,7 +25,8 @@ import org.springframework.web.server.ServerWebExchange;
  * associated to the {@link ServerWebExchange}. For example, it may be stored in
  * {@link org.springframework.web.server.WebSession}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  * @see WebSessionServerCsrfTokenRepository
  *

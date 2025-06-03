@@ -24,7 +24,7 @@ import org.springframework.jdbc.datasource.DriverManagerDataSource;
  * A Datasource bean which starts an in-memory HSQL database with the supplied name and
  * shuts down the database when the application context it is defined in is closed.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class TestDataSource extends DriverManagerDataSource implements DisposableBean {
 

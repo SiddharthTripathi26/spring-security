@@ -31,7 +31,8 @@ import org.springframework.security.web.util.matcher.RequestMatcher;
 /**
  * Standard implementation of {@code SecurityFilterChain}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public final class DefaultSecurityFilterChain implements SecurityFilterChain {

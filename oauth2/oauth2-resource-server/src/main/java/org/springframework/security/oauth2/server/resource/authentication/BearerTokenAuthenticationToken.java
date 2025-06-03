@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * Used by {@link BearerTokenAuthenticationFilter} to prepare an authentication attempt
  * and supported by {@link JwtAuthenticationProvider}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public class BearerTokenAuthenticationToken extends AbstractAuthenticationToken {

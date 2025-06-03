@@ -32,8 +32,8 @@ import org.springframework.util.Assert;
 /**
  * Base root object for use in Spring Security expression evaluations.
  *
- * @author Luke Taylor
- * @author Evgeniy Cheban
+ * Luke Taylor Evgeniy Cheban
+ *
  * @since 3.0
  */
 public abstract class SecurityExpressionRoot implements SecurityExpressionOperations {

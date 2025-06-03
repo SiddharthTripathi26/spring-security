@@ -26,7 +26,7 @@ import org.springframework.security.oauth2.server.resource.introspection.OpaqueT
 /**
  * A Kotlin DSL to configure opaque token Resource Server Support using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property introspectionUri the URI of the Introspection endpoint.
  * @property introspector the [OpaqueTokenIntrospector] to use.

@@ -22,8 +22,8 @@ import org.springframework.security.saml2.provider.service.registration.RelyingP
  * Resolves the SAML 2.0 Relying Party Metadata for a given
  * {@link RelyingPartyRegistration}
  *
- * @author Jakub Kubrynski
- * @author Josh Cummings
+ * Jakub Kubrynski Josh Cummings
+ *
  * @since 5.4
  */
 public interface Saml2MetadataResolver {

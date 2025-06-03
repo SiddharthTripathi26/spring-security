@@ -25,7 +25,8 @@ import org.springframework.util.StringUtils;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author TSARDD
+ * TSARDD
+ *
  * @since 18-okt-2007
  */
 public class SimpleMappableRolesRetrieverTests {

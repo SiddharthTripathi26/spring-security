@@ -57,10 +57,8 @@ import org.springframework.util.StringUtils;
  * {@link PortMapper} is consulted to determine the HTTP:HTTPS pairs. The value of
  * {@code forceHttps} will have no effect if an absolute URL is used.
  *
- * @author Ben Alex
- * @author colin sampaleanu
- * @author Omri Spector
- * @author Luke Taylor
+ * Ben Alex colin sampaleanu Omri Spector Luke Taylor
+ *
  * @since 3.0
  */
 public class LoginUrlAuthenticationEntryPoint implements AuthenticationEntryPoint, InitializingBean {

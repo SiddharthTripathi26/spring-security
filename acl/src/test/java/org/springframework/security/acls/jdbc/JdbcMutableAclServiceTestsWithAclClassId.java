@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThat;
  * Integration tests the ACL system using ACL class id type of UUID and using an in-memory
  * database.
  *
- * @author Paul Wheeler
+ * Paul Wheeler
  */
 @ContextConfiguration(locations = { "/jdbcMutableAclServiceTestsWithAclClass-context.xml" })
 public class JdbcMutableAclServiceTestsWithAclClassId extends JdbcMutableAclServiceTests {

@@ -22,7 +22,7 @@ import org.springframework.security.rsocket.api.PayloadExchange;
 import org.springframework.security.rsocket.api.PayloadExchangeType;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public final class PayloadExchangeMatchers {
 

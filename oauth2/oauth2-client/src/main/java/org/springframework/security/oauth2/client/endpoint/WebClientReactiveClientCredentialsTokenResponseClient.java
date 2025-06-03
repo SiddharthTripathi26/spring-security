@@ -26,7 +26,8 @@ import org.springframework.security.oauth2.core.endpoint.OAuth2AccessTokenRespon
  * &quot;exchanges&quot; a client credential for an access token credential at the
  * Authorization Server's Token Endpoint.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see ReactiveOAuth2AccessTokenResponseClient
  * @see OAuth2AuthorizationCodeGrantRequest

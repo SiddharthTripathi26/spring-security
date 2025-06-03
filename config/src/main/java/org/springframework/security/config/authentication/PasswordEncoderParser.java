@@ -33,7 +33,7 @@ import org.springframework.util.StringUtils;
 /**
  * Stateful parser for the &lt;password-encoder&gt; element.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class PasswordEncoderParser {
 

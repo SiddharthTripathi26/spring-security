@@ -23,7 +23,7 @@ import org.gradle.api.plugins.JavaBasePlugin;
 import org.gradle.api.tasks.TaskProvider;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  */
 public class CheckProhibitedDependenciesLifecyclePlugin implements Plugin<Project> {
 	public static final String CHECK_PROHIBITED_DEPENDENCIES_TASK_NAME = "checkForProhibitedDependencies";

@@ -134,8 +134,8 @@ import org.springframework.web.servlet.handler.HandlerMappingIntrospector;
  * }
  * </pre>
  *
- * @author Rob Winch
- * @author Joe Grandja
+ * Rob Winch Joe Grandja
+ *
  * @since 3.2
  * @see EnableWebSecurity
  */
@@ -3444,7 +3444,8 @@ public final class HttpSecurity extends AbstractConfiguredSecurityBuilder<Defaul
 	/**
 	 * Allows mapping HTTP requests that this {@link HttpSecurity} will be used for
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	public class RequestMatcherConfigurer extends AbstractRequestMatcherRegistry<RequestMatcherConfigurer> {

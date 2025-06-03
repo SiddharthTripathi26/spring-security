@@ -24,7 +24,8 @@ import org.springframework.security.core.context.SecurityContext;
  * Tests using the current {@link SecurityContext} on
  * {@link DelegatingSecurityContextExecutorService}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  *
  */

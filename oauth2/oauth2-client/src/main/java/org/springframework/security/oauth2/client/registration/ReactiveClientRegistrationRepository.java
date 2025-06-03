@@ -27,7 +27,8 @@ import reactor.core.publisher.Mono;
  * store a sub-set copy of the <i>primary</i> client registration information externally
  * from the Authorization Server.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see ClientRegistration
  */

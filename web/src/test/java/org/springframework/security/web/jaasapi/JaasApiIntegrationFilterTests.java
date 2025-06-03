@@ -58,7 +58,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests the JaasApiIntegrationFilter.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 public class JaasApiIntegrationFilterTests {
 

@@ -34,7 +34,7 @@ import org.springframework.security.config.test.SpringTestContextExtension;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Tadaya Tsuyukubo
+ * Tadaya Tsuyukubo
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class ReactiveMethodSecurityConfigurationTests {

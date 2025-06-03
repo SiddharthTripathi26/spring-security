@@ -34,7 +34,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link InMemoryConfiguration}.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 public class InMemoryConfigurationTests {
 

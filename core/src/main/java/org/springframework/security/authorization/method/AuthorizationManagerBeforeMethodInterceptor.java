@@ -48,8 +48,8 @@ import org.springframework.util.Assert;
  * A {@link MethodInterceptor} which uses a {@link AuthorizationManager} to determine if
  * an {@link Authentication} may invoke the given {@link MethodInvocation}
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.6
  */
 public final class AuthorizationManagerBeforeMethodInterceptor

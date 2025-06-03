@@ -28,7 +28,8 @@ import org.springframework.security.core.Authentication;
  * If no {@link Observation} is present when an event is fired, then the event is
  * unrecorded.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public final class ObservationSecurityContextChangedListener implements SecurityContextChangedListener {

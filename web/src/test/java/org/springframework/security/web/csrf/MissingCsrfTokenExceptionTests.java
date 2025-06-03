@@ -19,7 +19,7 @@ package org.springframework.security.web.csrf;
 import org.junit.jupiter.api.Test;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class MissingCsrfTokenExceptionTests {

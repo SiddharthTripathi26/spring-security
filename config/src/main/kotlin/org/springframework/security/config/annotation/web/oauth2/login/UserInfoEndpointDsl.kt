@@ -29,7 +29,7 @@ import org.springframework.security.oauth2.core.user.OAuth2User
  * A Kotlin DSL to configure the Authorization Server's UserInfo Endpoint using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property userService the OAuth 2.0 service used for obtaining the user attributes of the End-User
  * from the UserInfo Endpoint.

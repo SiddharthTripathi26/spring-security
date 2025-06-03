@@ -32,7 +32,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Eddú Meléndez
+ *
  */
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration(classes = WithMockUserParentTests.Config.class)

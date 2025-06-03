@@ -76,8 +76,8 @@ import org.springframework.util.Assert;
  * performed directly against the directory, unlike with the LDAP authentication provider
  * setup.
  *
- * @author Luke Taylor
- * @author Josh Cummings
+ * Luke Taylor Josh Cummings
+ *
  * @since 2.0
  */
 public class LdapUserDetailsManager implements UserDetailsManager {
@@ -452,7 +452,8 @@ public class LdapUserDetailsManager implements UserDetailsManager {
 	 * Can be directed at any LDAP server that supports the Password Modify Extended
 	 * Operation.
 	 *
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 4.2.9
 	 */
 	private static class PasswordModifyRequest implements ExtendedRequest {

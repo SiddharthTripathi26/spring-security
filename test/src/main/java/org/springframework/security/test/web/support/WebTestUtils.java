@@ -41,7 +41,8 @@ import org.springframework.web.context.support.WebApplicationContextUtils;
 /**
  * A utility class for testing spring security
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public abstract class WebTestUtils {

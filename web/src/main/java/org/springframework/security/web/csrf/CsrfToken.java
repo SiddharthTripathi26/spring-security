@@ -21,7 +21,8 @@ import java.io.Serializable;
 /**
  * Provides the information about an expected CSRF token.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see DefaultCsrfToken
  */

@@ -32,8 +32,8 @@ import org.springframework.security.oauth2.core.user.DefaultOAuth2User;
  * The default claim used for accessing the &quot;name&quot; of the user {@code Principal}
  * from {@link #getClaims()} is {@link IdTokenClaimNames#SUB}.
  *
- * @author Joe Grandja
- * @author Vedran Pavic
+ * Joe Grandja Vedran Pavic
+ *
  * @since 5.0
  * @see OidcUser
  * @see DefaultOAuth2User

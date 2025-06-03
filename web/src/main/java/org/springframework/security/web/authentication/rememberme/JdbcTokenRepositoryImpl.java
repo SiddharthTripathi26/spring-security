@@ -29,7 +29,8 @@ import org.springframework.jdbc.core.support.JdbcDaoSupport;
 /**
  * JDBC based persistent login token repository implementation.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class JdbcTokenRepositoryImpl extends JdbcDaoSupport implements PersistentTokenRepository {

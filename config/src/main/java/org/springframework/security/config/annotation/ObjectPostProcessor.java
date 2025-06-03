@@ -26,7 +26,7 @@ import org.springframework.beans.factory.InitializingBean;
  * {@link DisposableBean#destroy()} has been invoked.
  *
  * @param <T> the bound of the types of Objects this {@link ObjectPostProcessor} supports.
- * @author Rob Winch
+ * Rob Winch
  * @since 3.2
  */
 public interface ObjectPostProcessor<T> {

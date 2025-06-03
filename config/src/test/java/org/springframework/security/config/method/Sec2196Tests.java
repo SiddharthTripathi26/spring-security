@@ -29,7 +29,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class Sec2196Tests {

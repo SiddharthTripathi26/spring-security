@@ -35,7 +35,7 @@ import javax.crypto.spec.PBEParameterSpec;
 /**
  * Static helper for working with the Cipher API.
  *
- * @author Keith Donald
+ * Keith Donald
  */
 final class CipherUtils {
 

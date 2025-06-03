@@ -21,7 +21,8 @@ import org.springframework.aop.Advisor;
 /**
  * Ordering of Spring Security's authorization {@link Advisor}s
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see PreAuthorizeAuthorizationManager
  * @see PostAuthorizeAuthorizationManager

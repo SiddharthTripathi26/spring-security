@@ -34,7 +34,8 @@ import jakarta.servlet.http.Cookie;
  * {@link Cookie#setDomain(String)} throws {@link NullPointerException}. This is
  * registered with {@link CookieMixin} but you can also use it with your own mixin.
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see CookieMixin
  */

@@ -38,9 +38,8 @@ import org.springframework.util.Assert;
  * <p>
  * Support is also provided for disabling URL rewriting
  *
- * @author Luke Taylor
- * @author Marten Algesten
- * @author Rob Winch
+ * Luke Taylor Marten Algesten Rob Winch
+ *
  * @since 3.0
  * @deprecated Use
  * {@link SecurityContextRepository#loadDeferredContext(HttpServletRequest)} instead.

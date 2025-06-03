@@ -24,7 +24,8 @@ import org.springframework.util.StringUtils;
 /**
  * Utilities for working with the {@link OidcUserRequest}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 final class OidcUserRequestUtils {

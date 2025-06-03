@@ -27,7 +27,8 @@ import org.springframework.security.core.AuthenticationException;
 /**
  * An {@link ReactiveAuthenticationManager} that observes the authentication
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public class ObservationReactiveAuthenticationManager implements ReactiveAuthenticationManager {

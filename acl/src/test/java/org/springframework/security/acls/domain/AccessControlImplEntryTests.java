@@ -32,7 +32,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link AccessControlEntryImpl}.
  *
- * @author Andrei Stefan
+ * Andrei Stefan
  */
 public class AccessControlImplEntryTests {
 

@@ -27,7 +27,8 @@ import org.springframework.security.core.Authentication;
 /**
  * A logout handler which publishes {@link LogoutSuccessEvent}
  *
- * @author Onur Kagan Ozcan
+ * Onur Kagan Ozcan
+ *
  * @since 5.2.0
  */
 public final class LogoutSuccessEventPublishingLogoutHandler implements LogoutHandler, ApplicationEventPublisherAware {

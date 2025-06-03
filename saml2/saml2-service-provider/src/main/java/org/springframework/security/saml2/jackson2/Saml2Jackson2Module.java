@@ -35,7 +35,8 @@ import org.springframework.security.saml2.provider.service.authentication.logout
  * {@link Saml2PostAuthenticationRequestMixin}, {@link Saml2ErrorMixin} and
  * {@link Saml2AuthenticationExceptionMixin}.
  *
- * @author Ulrich Grave
+ * Ulrich Grave
+ *
  * @since 5.7
  * @see SecurityJackson2Modules
  */

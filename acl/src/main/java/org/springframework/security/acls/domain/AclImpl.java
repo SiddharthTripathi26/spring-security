@@ -37,7 +37,7 @@ import org.springframework.util.ObjectUtils;
 /**
  * Base implementation of <code>Acl</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AclImpl implements Acl, MutableAcl, AuditableAcl, OwnershipAcl {
 

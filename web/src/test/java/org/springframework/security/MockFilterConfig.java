@@ -24,7 +24,7 @@ import jakarta.servlet.FilterConfig;
 import jakarta.servlet.ServletContext;
 
 /**
- * @author Ben Alex
+ * Ben Alex
  */
 @SuppressWarnings("unchecked")
 public class MockFilterConfig implements FilterConfig {

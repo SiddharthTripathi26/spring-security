@@ -8,7 +8,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 class LocalDateAdapter extends TypeAdapter<LocalDate> {
 	@Override

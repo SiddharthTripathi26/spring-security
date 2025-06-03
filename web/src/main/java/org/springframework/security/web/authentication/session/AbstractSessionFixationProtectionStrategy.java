@@ -33,7 +33,8 @@ import org.springframework.web.util.WebUtils;
 /**
  * A base class for performing session fixation protection.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public abstract class AbstractSessionFixationProtectionStrategy

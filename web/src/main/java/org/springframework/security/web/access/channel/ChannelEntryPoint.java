@@ -30,7 +30,7 @@ import jakarta.servlet.http.HttpServletResponse;
  * can delegate to another class. The <code>ChannelEntryPoint</code> is a pluggable
  * interface to assist <code>ChannelProcessor</code>s in performing this delegation.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface ChannelEntryPoint {
 

@@ -19,7 +19,8 @@ package org.springframework.security.oauth2.server.resource.introspection;
 /**
  * Base exception for all OAuth 2.0 Introspection related errors
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 public class OAuth2IntrospectionException extends RuntimeException {

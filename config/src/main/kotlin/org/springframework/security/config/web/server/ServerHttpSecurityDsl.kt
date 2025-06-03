@@ -45,7 +45,7 @@ import org.springframework.web.server.WebFilter
  * }
  * ```
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @param httpConfiguration the configurations to apply to [ServerHttpSecurity]
  */
@@ -56,7 +56,7 @@ operator fun ServerHttpSecurity.invoke(httpConfiguration: ServerHttpSecurityDsl.
  * A [ServerHttpSecurity] Kotlin DSL created by [`http { }`][invoke]
  * in order to configure [ServerHttpSecurity] using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @param init the configurations to apply to the provided [ServerHttpSecurity]
  * @property authenticationManager the default [ReactiveAuthenticationManager] to use

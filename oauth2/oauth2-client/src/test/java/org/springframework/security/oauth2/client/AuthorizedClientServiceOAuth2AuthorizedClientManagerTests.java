@@ -49,7 +49,7 @@ import static org.mockito.Mockito.verifyNoInteractions;
 /**
  * Tests for {@link AuthorizedClientServiceOAuth2AuthorizedClientManager}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class AuthorizedClientServiceOAuth2AuthorizedClientManagerTests {
 

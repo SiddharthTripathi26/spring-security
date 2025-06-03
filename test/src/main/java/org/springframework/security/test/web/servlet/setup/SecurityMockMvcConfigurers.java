@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
  * Provides Security related
  * {@link org.springframework.test.web.servlet.setup.MockMvcConfigurer} implementations.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class SecurityMockMvcConfigurers {

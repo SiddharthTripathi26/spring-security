@@ -27,7 +27,7 @@ import org.springframework.security.acls.model.Sid;
 /**
  * Performs lookups for {@link org.springframework.security.acls.model.AclService}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface LookupStrategy {
 

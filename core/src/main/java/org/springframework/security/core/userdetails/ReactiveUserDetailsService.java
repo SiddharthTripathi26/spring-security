@@ -21,7 +21,8 @@ import reactor.core.publisher.Mono;
 /**
  * An API for finding the {@link UserDetails} by username.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public interface ReactiveUserDetailsService {

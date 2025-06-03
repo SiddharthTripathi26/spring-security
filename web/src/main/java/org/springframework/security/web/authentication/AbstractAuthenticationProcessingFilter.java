@@ -109,8 +109,7 @@ import org.springframework.web.filter.GenericFilterBean;
  * can be injected} to enable things like session-fixation attack prevention or to control
  * the number of simultaneous sessions a principal may have.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public abstract class AbstractAuthenticationProcessingFilter extends GenericFilterBean
 		implements ApplicationEventPublisherAware, MessageSourceAware {

@@ -39,8 +39,8 @@ import org.springframework.security.core.context.SecurityContextHolderStrategy;
  * {@link MethodInvocation} by evaluating an expression from the {@link PostFilter}
  * annotation.
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.6
  */
 public final class PostFilterAuthorizationMethodInterceptor

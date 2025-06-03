@@ -22,7 +22,7 @@ import org.springframework.security.core.AuthenticationException;
 /**
  * Processes an {@link Authentication} request.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AuthenticationManager {
 

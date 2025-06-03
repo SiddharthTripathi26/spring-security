@@ -31,7 +31,8 @@ import org.springframework.web.server.ServerWebExchange;
  * A {@link ServerCsrfTokenRepository} that stores the {@link CsrfToken} in the
  * {@link HttpSession}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class WebSessionServerCsrfTokenRepository implements ServerCsrfTokenRepository {

@@ -31,7 +31,8 @@ import org.springframework.security.core.context.SecurityContextHolderStrategy;
  * A {@link WithAnonymousUserSecurityContextFactory} that runs with an
  * {@link AnonymousAuthenticationToken}. .
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1
  * @see WithUserDetails
  */

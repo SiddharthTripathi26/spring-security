@@ -57,9 +57,8 @@ import org.springframework.web.server.WebFilterChain;
  * at the time it is subscribed.
  * </p>
  *
- * @author Rob Winch
- * @author Parikshit Dutta
- * @author Steve Riesenberg
+ * Rob Winch Parikshit Dutta Steve Riesenberg
+ *
  * @since 5.0
  */
 public class CsrfWebFilter implements WebFilter {

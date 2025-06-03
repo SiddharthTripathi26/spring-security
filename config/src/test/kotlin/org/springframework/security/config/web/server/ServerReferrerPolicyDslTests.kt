@@ -34,7 +34,7 @@ import org.springframework.web.reactive.config.EnableWebFlux
 /**
  * Tests for [ServerReferrerPolicyDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerReferrerPolicyDslTests {

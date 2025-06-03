@@ -35,8 +35,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link RequestMatcherDelegatingAuthorizationManager}.
  *
- * @author Evgeniy Cheban
- * @author Parikshit Dutta
+ * Evgeniy Cheban Parikshit Dutta
  */
 public class RequestMatcherDelegatingAuthorizationManagerTests {
 

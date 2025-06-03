@@ -72,7 +72,7 @@ import org.springframework.util.Assert;
  * and the user isn't reauthenticated on each request. The default cache implementation is
  * therefore {@link NullUserCache}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public abstract class AbstractUserDetailsAuthenticationProvider
 		implements AuthenticationProvider, InitializingBean, MessageSourceAware {

@@ -32,7 +32,7 @@ import org.springframework.gradle.github.RepositoryRef;
 import org.springframework.gradle.github.changelog.GitHubChangelogPlugin;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class CreateGitHubReleaseTask extends DefaultTask {
 	@Input

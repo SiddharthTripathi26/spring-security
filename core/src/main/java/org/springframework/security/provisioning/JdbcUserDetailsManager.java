@@ -60,7 +60,8 @@ import org.springframework.util.Assert;
  * which the individual is a member, it's important that you take this into account when
  * using this implementation for managing your users.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class JdbcUserDetailsManager extends JdbcDaoImpl implements UserDetailsManager, GroupManager {

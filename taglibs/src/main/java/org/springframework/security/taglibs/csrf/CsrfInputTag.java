@@ -22,7 +22,8 @@ import org.springframework.security.web.csrf.CsrfToken;
  * A JSP tag that prints out a hidden form field for the CSRF token. See the JSP Tab
  * Library documentation for more information.
  *
- * @author Nick Williams
+ * Nick Williams
+ *
  * @since 3.2.2
  */
 public class CsrfInputTag extends AbstractCsrfTag {

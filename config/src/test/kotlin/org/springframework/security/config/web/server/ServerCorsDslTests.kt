@@ -36,7 +36,7 @@ import org.springframework.web.reactive.config.EnableWebFlux
 /**
  * Tests for [ServerCorsDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerCorsDslTests {

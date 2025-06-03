@@ -38,8 +38,7 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.BDDMockito.given;
 
 /**
- * @author Rob Winch
- * @author Dan Zheng
+ * Rob Winch Dan Zheng
  */
 @ExtendWith(MockitoExtension.class)
 public class MediaTypeRequestMatcherTests {

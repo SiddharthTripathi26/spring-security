@@ -29,7 +29,7 @@ import org.springframework.security.core.userdetails.UserDetails;
  * <p>
  * Configured against the {@link SwitchUserFilter}.
  *
- * @author Ben Alex
+ * Ben Alex
  *
  */
 public interface SwitchUserAuthorityChanger {

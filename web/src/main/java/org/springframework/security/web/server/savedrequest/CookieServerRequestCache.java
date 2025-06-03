@@ -45,8 +45,8 @@ import org.springframework.web.server.ServerWebExchange;
  * An implementation of {@link ServerRequestCache} that saves the requested URI in a
  * cookie.
  *
- * @author Eleftheria Stein
- * @author Mathieu Ouellet
+ * Eleftheria Stein Mathieu Ouellet
+ *
  * @since 5.4
  */
 public class CookieServerRequestCache implements ServerRequestCache {

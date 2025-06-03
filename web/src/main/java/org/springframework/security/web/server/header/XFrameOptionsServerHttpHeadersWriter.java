@@ -24,7 +24,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * {@code ServerHttpHeadersWriter} implementation for the X-Frame-Options headers.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class XFrameOptionsServerHttpHeadersWriter implements ServerHttpHeadersWriter {
@@ -58,7 +59,8 @@ public class XFrameOptionsServerHttpHeadersWriter implements ServerHttpHeadersWr
 	 * Content-Security-Policy <a href=
 	 * "https://w3c.github.io/webappsec/specs/content-security-policy/#directive-frame-ancestors">frame-ancestors</a>.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.0
 	 */
 	public enum Mode {

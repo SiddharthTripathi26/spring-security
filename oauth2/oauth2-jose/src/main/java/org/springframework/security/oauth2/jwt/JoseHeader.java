@@ -34,8 +34,8 @@ import org.springframework.util.Assert;
  * Token, whether the JWT is a JWS or JWE, that describe the cryptographic operations
  * applied to the JWT and optionally, additional properties of the JWT.
  *
- * @author Anoop Garlapati
- * @author Joe Grandja
+ * Anoop Garlapati Joe Grandja
+ *
  * @since 5.6
  * @see Jwt
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7519#section-5">JWT JOSE

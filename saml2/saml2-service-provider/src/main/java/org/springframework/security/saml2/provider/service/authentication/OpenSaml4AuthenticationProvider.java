@@ -130,7 +130,8 @@ import org.springframework.util.StringUtils;
  * This provider does not perform an X509 certificate validation on the configured
  * asserting party, IDP, verification certificates.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.5
  * @see <a href=
  * "https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf#page=38">SAML 2

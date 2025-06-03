@@ -23,7 +23,7 @@ import org.springframework.security.core.AuthenticationException;
  * Application event which indicates authentication failure due to the user's account
  * being disabled.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationFailureDisabledEvent extends AbstractAuthenticationFailureEvent {
 

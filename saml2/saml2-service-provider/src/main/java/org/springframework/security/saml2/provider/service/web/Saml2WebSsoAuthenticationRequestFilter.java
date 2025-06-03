@@ -57,8 +57,8 @@ import org.springframework.web.util.UriUtils;
  * {@link RelyingPartyRegistration#getRegistrationId() registration identifier} of the
  * relying party that is used for initiating the authentication request.
  *
- * @author Filip Hanik
- * @author Josh Cummings
+ * Filip Hanik Josh Cummings
+ *
  * @since 5.2
  */
 public class Saml2WebSsoAuthenticationRequestFilter extends OncePerRequestFilter {

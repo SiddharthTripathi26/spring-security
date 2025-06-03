@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  * code, resource owner password credentials, and client credentials. It also provides an
  * extensibility mechanism for defining additional grant types.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc6749#section-1.3">Section
  * 1.3 Authorization Grant</a>

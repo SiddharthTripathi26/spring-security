@@ -38,7 +38,8 @@ import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
  *     mapper.registerModule(new CoreJackson2Module());
  * </pre>
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see CoreJackson2Module
  * @see SecurityJackson2Modules

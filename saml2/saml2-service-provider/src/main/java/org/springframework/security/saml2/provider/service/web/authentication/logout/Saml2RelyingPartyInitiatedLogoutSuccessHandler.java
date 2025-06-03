@@ -39,7 +39,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * A success handler for issuing a SAML 2.0 Logout Request to the the SAML 2.0 Asserting
  * Party
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public final class Saml2RelyingPartyInitiatedLogoutSuccessHandler implements LogoutSuccessHandler {

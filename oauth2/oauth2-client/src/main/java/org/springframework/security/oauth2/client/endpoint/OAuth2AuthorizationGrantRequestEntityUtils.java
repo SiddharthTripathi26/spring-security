@@ -34,7 +34,8 @@ import org.springframework.security.oauth2.core.ClientAuthenticationMethod;
  * representation of an OAuth 2.0 Access Token Request for the specific Authorization
  * Grant.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AuthorizationCodeGrantRequestEntityConverter
  * @see OAuth2ClientCredentialsGrantRequestEntityConverter

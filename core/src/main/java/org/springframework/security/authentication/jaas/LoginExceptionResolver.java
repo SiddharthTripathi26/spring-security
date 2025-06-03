@@ -28,7 +28,7 @@ import org.springframework.security.core.AuthenticationException;
  * would return a
  * {@link org.springframework.security.authentication.BadCredentialsException}.
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public interface LoginExceptionResolver {
 

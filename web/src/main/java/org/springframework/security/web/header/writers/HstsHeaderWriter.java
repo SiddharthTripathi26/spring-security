@@ -52,8 +52,8 @@ import org.springframework.util.Assert;
  * details on HSTS preload.
  * </p>
  *
- * @author Rob Winch
- * @author Ankur Pathak
+ * Rob Winch Ankur Pathak
+ *
  * @since 3.2
  */
 public final class HstsHeaderWriter implements HeaderWriter {

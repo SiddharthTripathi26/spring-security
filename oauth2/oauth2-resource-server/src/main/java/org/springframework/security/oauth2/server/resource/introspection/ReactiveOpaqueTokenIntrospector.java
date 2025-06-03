@@ -33,7 +33,8 @@ import org.springframework.security.oauth2.core.OAuth2AuthenticatedPrincipal;
  * Another sensible implementation of this interface would be to query a backing store of
  * tokens, for example a distributed cache.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 @FunctionalInterface

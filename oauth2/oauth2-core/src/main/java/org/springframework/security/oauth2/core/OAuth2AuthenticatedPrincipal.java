@@ -27,7 +27,8 @@ import org.springframework.security.core.GrantedAuthority;
  * An {@link AuthenticatedPrincipal} that represents the principal associated with an
  * OAuth 2.0 token.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 public interface OAuth2AuthenticatedPrincipal extends AuthenticatedPrincipal {

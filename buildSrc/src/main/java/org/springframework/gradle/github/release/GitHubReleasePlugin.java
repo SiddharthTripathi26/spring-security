@@ -21,7 +21,7 @@ import org.gradle.api.Plugin;
 import org.gradle.api.Project;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class GitHubReleasePlugin implements Plugin<Project> {
 	@Override

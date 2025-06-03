@@ -27,7 +27,8 @@ import org.springframework.security.access.ConfigAttribute;
  * <p>
  * Used by {@code SecuredAnnotationSecurityMetadataSource}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @deprecated Used only by now-deprecated classes. Consider
  * {@link org.springframework.security.authorization.method.SecuredAuthorizationManager}
  * for `@Secured` methods.

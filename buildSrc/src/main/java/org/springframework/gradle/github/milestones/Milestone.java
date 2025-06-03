@@ -22,7 +22,7 @@ import java.time.LocalDateTime;
 import java.util.Date;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class Milestone {
 	private String title;

@@ -38,7 +38,8 @@ import static org.mockito.ArgumentMatchers.isNull;
  * Abstract base class for testing classes that extend
  * {@link AbstractDelegatingSecurityContextSupport}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  *
  */

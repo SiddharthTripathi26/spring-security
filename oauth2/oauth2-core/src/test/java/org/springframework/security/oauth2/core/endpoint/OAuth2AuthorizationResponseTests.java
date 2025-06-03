@@ -24,7 +24,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link OAuth2AuthorizationResponse}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2AuthorizationResponseTests {
 

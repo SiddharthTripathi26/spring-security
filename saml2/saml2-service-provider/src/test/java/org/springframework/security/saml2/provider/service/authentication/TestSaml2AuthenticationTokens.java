@@ -22,7 +22,7 @@ import org.springframework.security.saml2.provider.service.registration.TestRely
 /**
  * Tests instances for {@link Saml2AuthenticationToken}
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
  */
 public final class TestSaml2AuthenticationTokens {
 

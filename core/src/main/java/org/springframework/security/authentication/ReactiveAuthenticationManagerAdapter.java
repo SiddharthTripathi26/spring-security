@@ -30,8 +30,8 @@ import org.springframework.util.Assert;
  * store passwords in a hash that is intentionally slow which would block ever request
  * from coming in unless it was put on another thread.
  *
- * @author Rob Winch
- * @author Tadaya Tsuyukubo
+ * Rob Winch Tadaya Tsuyukubo
+ *
  * @since 5.0
  */
 public class ReactiveAuthenticationManagerAdapter implements ReactiveAuthenticationManager {

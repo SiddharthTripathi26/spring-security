@@ -46,7 +46,8 @@ import org.springframework.web.reactive.function.client.ExchangeFunction;
  *  }
  * </pre>
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 public final class ServerBearerExchangeFilterFunction implements ExchangeFilterFunction {

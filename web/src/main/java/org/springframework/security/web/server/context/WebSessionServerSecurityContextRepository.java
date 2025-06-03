@@ -31,8 +31,8 @@ import org.springframework.web.server.WebSession;
  * {@link org.springframework.web.server.WebSession}. When a {@link SecurityContext} is
  * saved, the session id is changed to prevent session fixation attacks.
  *
- * @author Rob Winch
- * @author Mathieu Ouellet
+ * Rob Winch Mathieu Ouellet
+ *
  * @since 5.0
  */
 public class WebSessionServerSecurityContextRepository implements ServerSecurityContextRepository {

@@ -34,7 +34,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class GitHubActionsApiTests {
 	private GitHubActionsApi gitHubActionsApi;

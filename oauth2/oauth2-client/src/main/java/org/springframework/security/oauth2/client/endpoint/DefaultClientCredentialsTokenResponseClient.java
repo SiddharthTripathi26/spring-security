@@ -41,7 +41,8 @@ import org.springframework.web.client.RestTemplate;
  * implementation uses a {@link RestOperations} when requesting an access token credential
  * at the Authorization Server's Token Endpoint.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AccessTokenResponseClient
  * @see OAuth2ClientCredentialsGrantRequest

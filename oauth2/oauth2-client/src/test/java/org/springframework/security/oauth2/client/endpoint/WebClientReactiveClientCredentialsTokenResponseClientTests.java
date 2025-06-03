@@ -62,7 +62,7 @@ import static org.mockito.Mockito.validateMockitoUsage;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class WebClientReactiveClientCredentialsTokenResponseClientTests {
 

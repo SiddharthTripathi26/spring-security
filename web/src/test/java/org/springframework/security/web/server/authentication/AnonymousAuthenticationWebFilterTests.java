@@ -34,7 +34,8 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.server.ServerWebExchange;
 
 /**
- * @author Ankur Pathak
+ * Ankur Pathak
+ *
  * @since 5.2.0
  */
 @ExtendWith(MockitoExtension.class)

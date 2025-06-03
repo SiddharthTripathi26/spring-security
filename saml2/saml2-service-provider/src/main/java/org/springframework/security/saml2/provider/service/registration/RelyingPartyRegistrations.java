@@ -27,9 +27,8 @@ import org.springframework.security.saml2.Saml2Exception;
 /**
  * A utility class for constructing instances of {@link RelyingPartyRegistration}
  *
- * @author Josh Cummings
- * @author Ryan Cassar
- * @author Marcus da Coregio
+ * Josh Cummings Ryan Cassar Marcus da Coregio
+ *
  * @since 5.4
  */
 public final class RelyingPartyRegistrations {

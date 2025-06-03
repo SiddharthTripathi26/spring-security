@@ -79,7 +79,8 @@ import org.springframework.web.socket.sockjs.transport.TransportHandlingSockJsSe
  * }
  * </pre>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  * @see WebSocketMessageBrokerSecurityConfiguration
  * @deprecated Use {@link EnableWebSocketSecurity} instead

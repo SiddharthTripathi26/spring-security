@@ -34,7 +34,7 @@ import org.springframework.util.Assert;
 /**
  * LDAP Utility methods.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public final class LdapUtils {
 

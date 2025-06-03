@@ -33,7 +33,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.security.config.Customizer.withDefaults;
 
 /**
- * @author Shazin Sadakath
+ * Shazin Sadakath
+ *
  * @since 5.0
  */
 public class LogoutSpecTests {

@@ -48,7 +48,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link org.springframework.security.acls.domain.SpringCacheBasedAclCache}
  *
- * @author Marten Deinum
+ * Marten Deinum
  */
 public class SpringCacheBasedAclCacheTests {
 

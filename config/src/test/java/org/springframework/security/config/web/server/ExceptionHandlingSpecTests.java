@@ -31,7 +31,8 @@ import org.springframework.test.web.reactive.server.WebTestClient;
 import static org.springframework.security.config.Customizer.withDefaults;
 
 /**
- * @author Denys Ivano
+ * Denys Ivano
+ *
  * @since 5.0.5
  */
 public class ExceptionHandlingSpecTests {

@@ -34,7 +34,8 @@ import org.springframework.security.web.csrf.MissingCsrfTokenException;
  * of any {@link SimpMessageType#CONNECT} message. The expected {@link CsrfToken} is
  * populated by CsrfTokenHandshakeInterceptor.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class CsrfChannelInterceptor implements ChannelInterceptor {

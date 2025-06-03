@@ -27,7 +27,8 @@ import org.springframework.security.core.Authentication;
 /**
  * An {@link ReactiveAuthorizationManager} that observes the authentication
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public final class ObservationReactiveAuthorizationManager<T> implements ReactiveAuthorizationManager<T> {

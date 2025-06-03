@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link OAuth2RefreshToken}.
  *
- * @author Alexey Nesterov
+ * Alexey Nesterov
  */
 public class OAuth2RefreshTokenTests {
 

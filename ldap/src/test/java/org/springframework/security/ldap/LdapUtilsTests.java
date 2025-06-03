@@ -29,7 +29,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests {@link LdapUtils}
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class LdapUtilsTests {
 

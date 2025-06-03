@@ -20,7 +20,7 @@ package org.springframework.security.access;
  * Thrown if an {@link org.springframework.security.core.Authentication Authentication}
  * object does not hold a required authority.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AccessDeniedException extends RuntimeException {
 

@@ -45,8 +45,7 @@ import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.BDDMockito.given;
 
 /**
- * @author Francois Beausoleil
- * @author Luke Taylor
+ * Francois Beausoleil Luke Taylor
  */
 @ExtendWith(MockitoExtension.class)
 public class AuthorizeTagTests {

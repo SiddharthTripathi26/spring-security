@@ -34,7 +34,8 @@ import static org.mockito.BDDMockito.given;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 @ExtendWith(MockitoExtension.class)

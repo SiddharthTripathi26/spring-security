@@ -22,7 +22,7 @@ import org.springframework.security.core.AuthenticationException;
  * Thrown if an authentication request is rejected because the credentials are invalid.
  * For this exception to be thrown, it means the account is neither locked nor disabled.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class BadCredentialsException extends AuthenticationException {
 

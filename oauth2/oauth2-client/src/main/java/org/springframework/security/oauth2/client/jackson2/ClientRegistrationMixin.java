@@ -27,7 +27,8 @@ import org.springframework.security.oauth2.client.registration.ClientRegistratio
  * This mixin class is used to serialize/deserialize {@link ClientRegistration}. It also
  * registers a custom deserializer {@link ClientRegistrationDeserializer}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see ClientRegistration
  * @see ClientRegistrationDeserializer

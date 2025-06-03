@@ -29,7 +29,8 @@ import org.springframework.security.web.authentication.preauth.PreAuthenticatedA
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.2
  */
 public class PreAuthenticatedAuthenticationTokenMixinTests extends AbstractMixinTests {

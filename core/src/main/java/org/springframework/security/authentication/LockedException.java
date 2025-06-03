@@ -20,7 +20,7 @@ package org.springframework.security.authentication;
  * Thrown if an authentication request is rejected because the account is locked. Makes no
  * assertion as to whether or not the credentials were valid.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class LockedException extends AccountStatusException {
 

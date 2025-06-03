@@ -46,7 +46,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Dan Zheng
+ * Dan Zheng
+ *
  * @since 5.2
  */
 @ExtendWith(MockitoExtension.class)

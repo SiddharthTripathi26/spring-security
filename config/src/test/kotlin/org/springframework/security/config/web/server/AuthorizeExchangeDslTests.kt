@@ -37,7 +37,7 @@ import java.util.Base64
 /**
  * Tests for [AuthorizeExchangeDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class AuthorizeExchangeDslTests {

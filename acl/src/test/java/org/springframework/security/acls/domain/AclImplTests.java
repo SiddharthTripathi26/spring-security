@@ -53,7 +53,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link AclImpl}.
  *
- * @author Andrei Stefan
+ * Andrei Stefan
  */
 public class AclImplTests {
 

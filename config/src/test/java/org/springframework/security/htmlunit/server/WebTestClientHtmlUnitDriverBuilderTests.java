@@ -37,7 +37,8 @@ import org.springframework.web.bind.annotation.ResponseBody;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class WebTestClientHtmlUnitDriverBuilderTests {

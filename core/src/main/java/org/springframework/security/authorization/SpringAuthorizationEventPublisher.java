@@ -32,8 +32,8 @@ import org.springframework.util.Assert;
  * to decide whether to publish, this implementation only publishes
  * {@link AuthorizationDeniedEvent}s.
  *
- * @author Parikshit Dutta
- * @author Josh Cummings
+ * Parikshit Dutta Josh Cummings
+ *
  * @since 5.7
  */
 public final class SpringAuthorizationEventPublisher implements AuthorizationEventPublisher {

@@ -27,7 +27,8 @@ import org.springframework.security.rsocket.api.PayloadExchange;
 /**
  * An interface for determining if a {@link PayloadExchangeMatcher} matches.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public interface PayloadExchangeMatcher {

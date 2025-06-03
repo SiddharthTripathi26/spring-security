@@ -33,7 +33,7 @@ import org.springframework.util.xml.DomUtils;
  * Wraps a UserDetailsService bean with a DaoAuthenticationProvider and registers the
  * latter with the ProviderManager.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class AuthenticationProviderBeanDefinitionParser implements BeanDefinitionParser {
 

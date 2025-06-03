@@ -26,7 +26,7 @@ import org.springframework.security.acls.model.Permission;
  * for creating your own permission classes.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class BasePermission extends AbstractPermission {
 

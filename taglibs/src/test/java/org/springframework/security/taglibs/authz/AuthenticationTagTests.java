@@ -42,7 +42,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests {@link AuthenticationTag}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationTagTests {
 

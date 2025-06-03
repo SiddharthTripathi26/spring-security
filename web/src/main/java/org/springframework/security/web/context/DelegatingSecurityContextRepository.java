@@ -27,8 +27,8 @@ import org.springframework.security.core.context.SecurityContext;
 import org.springframework.util.Assert;
 
 /**
- * @author Steve Riesenberg
- * @author Josh Cummings
+ * Steve Riesenberg Josh Cummings
+ *
  * @since 5.8
  */
 public final class DelegatingSecurityContextRepository implements SecurityContextRepository {

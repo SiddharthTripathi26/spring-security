@@ -42,8 +42,8 @@ import org.springframework.util.Assert;
  * {@code Principal} (user) via {@link #getAttributes()} and returning it from
  * {@link #getName()}.
  *
- * @author Joe Grandja
- * @author Eddú Meléndez
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2User
  */

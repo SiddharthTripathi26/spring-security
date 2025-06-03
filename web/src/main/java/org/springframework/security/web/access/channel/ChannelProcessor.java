@@ -33,7 +33,7 @@ import org.springframework.security.web.FilterInvocation;
  * If an implementation has an issue with the channel security, they should take action
  * themselves. The callers of the implementation do not take any action.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface ChannelProcessor {
 

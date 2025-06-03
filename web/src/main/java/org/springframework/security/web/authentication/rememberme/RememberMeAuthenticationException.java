@@ -23,7 +23,7 @@ import org.springframework.security.core.AuthenticationException;
  * {@link org.springframework.security.core.Authentication} exception occurs while using
  * the remember-me authentication.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class RememberMeAuthenticationException extends AuthenticationException {
 

@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
  * Creates an {@link AuthenticationManager} that can perform LDAP authentication using
  * password comparison.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
+ *
  * @since 5.7
  */
 public class LdapPasswordComparisonAuthenticationManagerFactory

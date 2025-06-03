@@ -62,7 +62,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests {@link BasicLookupStrategy}
  *
- * @author Andrei Stefan
+ * Andrei Stefan
  */
 public abstract class AbstractBasicLookupStrategyTests {
 

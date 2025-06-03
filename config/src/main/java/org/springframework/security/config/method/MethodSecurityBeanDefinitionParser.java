@@ -66,7 +66,8 @@ import org.springframework.util.xml.DomUtils;
 /**
  * Processes the top-level "method-security" element.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public class MethodSecurityBeanDefinitionParser implements BeanDefinitionParser {

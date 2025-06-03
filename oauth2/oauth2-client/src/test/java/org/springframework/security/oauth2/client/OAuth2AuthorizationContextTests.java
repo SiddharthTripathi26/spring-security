@@ -32,7 +32,7 @@ import static org.assertj.core.api.Assertions.entry;
 /**
  * Tests for {@link OAuth2AuthorizationContext}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2AuthorizationContextTests {
 

@@ -38,7 +38,8 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.BDDMockito.given;
 
 /**
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 @ExtendWith(MockitoExtension.class)

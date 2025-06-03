@@ -27,7 +27,7 @@ import jakarta.servlet.http.HttpServletRequest;
  * Placed into a separate class for visibility, so that changes to URL formatting
  * conventions will affect all users.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public final class UrlUtils {
 

@@ -55,7 +55,7 @@ import static org.mockito.Mockito.spy;
 /**
  * Tests for {@link NimbusJwtEncoder}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class NimbusJwtEncoderTests {
 

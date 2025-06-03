@@ -32,7 +32,8 @@ import org.springframework.util.ClassUtils;
  * the server a specific Id, but hasn't used the server-ref attribute to link this to the
  * other ldap definitions. See SEC-799.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class ContextSourceSettingPostProcessor implements BeanFactoryPostProcessor, Ordered {

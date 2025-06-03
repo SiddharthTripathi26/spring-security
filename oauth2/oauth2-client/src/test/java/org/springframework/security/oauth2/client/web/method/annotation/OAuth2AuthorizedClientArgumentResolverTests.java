@@ -76,7 +76,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link OAuth2AuthorizedClientArgumentResolver}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2AuthorizedClientArgumentResolverTests {
 

@@ -41,7 +41,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link ServerRequestCacheWebFilter}
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
  */
 @ExtendWith(MockitoExtension.class)
 public class ServerRequestCacheWebFilterTests {

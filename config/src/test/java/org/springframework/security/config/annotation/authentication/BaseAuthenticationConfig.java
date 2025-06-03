@@ -21,7 +21,7 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.authentication.builders.AuthenticationManagerBuilder;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @Configuration
 public class BaseAuthenticationConfig {

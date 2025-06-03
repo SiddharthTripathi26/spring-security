@@ -23,7 +23,7 @@ import org.springframework.security.web.authentication.preauth.x509.X509Principa
 /**
  * A Kotlin DSL to configure [ServerHttpSecurity] X509 based pre authentication using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property principalExtractor the [X509PrincipalExtractor] used to obtain the principal for use within the framework.
  * @property authenticationManager the [ReactiveAuthenticationManager] used to determine if the provided

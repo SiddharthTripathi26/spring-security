@@ -42,7 +42,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link ServletBearerExchangeFilterFunction}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(MockitoExtension.class)
 public class ServletBearerExchangeFilterFunctionTests {

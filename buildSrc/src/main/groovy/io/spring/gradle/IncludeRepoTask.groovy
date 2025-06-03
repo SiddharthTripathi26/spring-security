@@ -30,7 +30,7 @@ import org.gradle.api.tasks.TaskAction
 /**
  * Checkout a project template from a git repository.
  *
- * @author Marcus Da Coregio
+ *  Marcus Da Coregio
  */
 @CompileStatic
 abstract class IncludeRepoTask extends DefaultTask {

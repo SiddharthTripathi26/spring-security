@@ -77,8 +77,8 @@ import org.springframework.util.Assert;
  * should validate their input and encode their output. </strong>
  * </p>
  *
- * @author Joe Grandja
- * @author Ankur Pathak
+ * Joe Grandja Ankur Pathak
+ *
  * @since 4.1
  */
 public final class ContentSecurityPolicyHeaderWriter implements HeaderWriter {

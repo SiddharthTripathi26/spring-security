@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * Converts a JWT claim set, claim by claim. Can be configured with custom converters by
  * claim name.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  * @see ClaimTypeConverter
  */

@@ -123,7 +123,8 @@ import org.springframework.util.ReflectionUtils;
  * ResolvableMethod.on(TestController.class).mockCall((o) -> o.handle(null)).method();
  * </pre>
  *
- * @author Rossen Stoyanchev
+ * Rossen Stoyanchev
+ *
  * @since 5.2
  */
 public final class ResolvableMethod {

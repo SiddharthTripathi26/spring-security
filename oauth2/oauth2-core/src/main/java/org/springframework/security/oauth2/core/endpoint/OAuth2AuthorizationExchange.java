@@ -22,7 +22,8 @@ import org.springframework.util.Assert;
  * An &quot;exchange&quot; of an OAuth 2.0 Authorization Request and Response for the
  * authorization code grant type.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2AuthorizationRequest
  * @see OAuth2AuthorizationResponse

@@ -26,7 +26,8 @@ import org.springframework.security.oauth2.core.endpoint.OAuth2AuthorizationExch
 import org.springframework.security.oauth2.core.endpoint.TestOAuth2AuthorizationExchanges;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public final class TestOAuth2AuthorizationCodeAuthenticationTokens {

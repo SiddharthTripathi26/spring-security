@@ -61,7 +61,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link WebClientReactivePasswordTokenResponseClient}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class WebClientReactivePasswordTokenResponseClientTests {
 

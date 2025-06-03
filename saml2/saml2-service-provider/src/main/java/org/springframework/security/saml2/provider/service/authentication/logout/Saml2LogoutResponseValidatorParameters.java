@@ -21,7 +21,8 @@ import org.springframework.security.saml2.provider.service.registration.RelyingP
 /**
  * A holder of the parameters needed to invoke {@link Saml2LogoutResponseValidator}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public class Saml2LogoutResponseValidatorParameters {

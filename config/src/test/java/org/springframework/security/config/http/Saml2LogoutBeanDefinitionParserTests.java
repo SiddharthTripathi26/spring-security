@@ -78,7 +78,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link Saml2LogoutBeanDefinitionParser}
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
  */
 @ExtendWith({ SpringExtension.class, SpringTestContextExtension.class })
 @SecurityTestExecutionListeners

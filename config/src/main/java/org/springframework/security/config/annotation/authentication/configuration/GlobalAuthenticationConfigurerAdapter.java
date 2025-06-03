@@ -27,7 +27,8 @@ import org.springframework.security.config.annotation.authentication.builders.Au
  * {@link AuthenticationConfiguration} to configure the global
  * {@link AuthenticationManagerBuilder}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 @Order(100)

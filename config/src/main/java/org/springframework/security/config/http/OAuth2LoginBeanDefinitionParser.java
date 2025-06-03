@@ -70,7 +70,8 @@ import org.springframework.web.accept.ContentNegotiationStrategy;
 import org.springframework.web.accept.HeaderContentNegotiationStrategy;
 
 /**
- * @author Ruby Hartono
+ * Ruby Hartono
+ *
  * @since 5.3
  */
 final class OAuth2LoginBeanDefinitionParser implements BeanDefinitionParser {

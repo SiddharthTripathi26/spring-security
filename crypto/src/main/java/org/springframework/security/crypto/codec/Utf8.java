@@ -27,7 +27,7 @@ import java.nio.charset.StandardCharsets;
  * <p>
  * For internal use only.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public final class Utf8 {
 

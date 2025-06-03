@@ -55,7 +55,7 @@ import org.springframework.web.client.RestTemplate
 /**
  * Tests for [OpaqueTokenDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class OpaqueTokenDslTests {

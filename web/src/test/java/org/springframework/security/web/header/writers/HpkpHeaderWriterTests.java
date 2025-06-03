@@ -32,8 +32,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Tim Ysewyn
- * @author Ankur Pathak
+ * Tim Ysewyn Ankur Pathak
  *
  */
 public class HpkpHeaderWriterTests {

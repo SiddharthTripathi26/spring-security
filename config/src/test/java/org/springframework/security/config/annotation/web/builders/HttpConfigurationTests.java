@@ -48,8 +48,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link HttpSecurity}.
  *
- * @author Rob Winch
- * @author Joe Grandja
+ * Rob Winch Joe Grandja
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class HttpConfigurationTests {

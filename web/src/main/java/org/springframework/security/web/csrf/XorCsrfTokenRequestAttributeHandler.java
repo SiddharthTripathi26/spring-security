@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  * masking the value of the {@link CsrfToken} on each request and resolving the raw token
  * value from the masked value as either a header or parameter value of the request.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public final class XorCsrfTokenRequestAttributeHandler extends CsrfTokenRequestAttributeHandler {

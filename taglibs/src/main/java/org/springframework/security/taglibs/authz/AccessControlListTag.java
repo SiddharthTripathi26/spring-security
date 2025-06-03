@@ -49,9 +49,7 @@ import org.springframework.security.web.context.support.SecurityWebApplicationCo
  * {@code PermissionEvaluator} instance. There cannot be more than one of these present
  * for the tag to function.
  *
- * @author Ben Alex
- * @author Luke Taylor
- * @author Rob Winch
+ * Ben Alex Luke Taylor Rob Winch
  */
 public class AccessControlListTag extends TagSupport {
 

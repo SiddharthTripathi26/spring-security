@@ -25,7 +25,7 @@ import org.springframework.util.StringUtils;
 /**
  * Offers static methods for directly manipulating fields.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public final class FieldUtils {
 

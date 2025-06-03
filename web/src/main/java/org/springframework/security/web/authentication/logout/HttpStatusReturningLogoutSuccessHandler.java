@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * code of {@code 200}. This is useful in REST-type scenarios where a redirect upon a
  * successful logout is not desired.
  *
- * @author Gunnar Hillert
+ * Gunnar Hillert
+ *
  * @since 4.0.2
  */
 public class HttpStatusReturningLogoutSuccessHandler implements LogoutSuccessHandler {

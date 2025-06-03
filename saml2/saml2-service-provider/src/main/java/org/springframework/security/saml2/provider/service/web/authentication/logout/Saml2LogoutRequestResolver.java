@@ -30,7 +30,8 @@ import org.springframework.security.saml2.provider.service.registration.RelyingP
  * for example, the location and binding specified in
  * {@link RelyingPartyRegistration#getAssertingPartyDetails()}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see RelyingPartyRegistration
  */

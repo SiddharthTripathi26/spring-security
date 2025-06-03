@@ -68,7 +68,8 @@ import org.springframework.security.oauth2.core.user.OAuth2UserAuthority;
  * <b>NOTE:</b> Use {@link SecurityJackson2Modules#getModules(ClassLoader)} to get a list
  * of all security modules.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see SecurityJackson2Modules
  * @see OAuth2AuthorizationRequestMixin

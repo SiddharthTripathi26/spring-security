@@ -31,7 +31,7 @@ import org.springframework.objenesis.instantiator.util.UnsafeUtils;
  * The code in this class has been adopted from Powermock's <a href=
  * "https://github.com/noushadali/powermock/blob/powermock-1.5.4/reflect/src/main/java/org/powermock/reflect/internal/WhiteboxImpl.java#L326">WhiteboxImpl</a>.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 final class StaticFinalReflectionUtils {
 

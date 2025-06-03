@@ -32,7 +32,8 @@ import org.springframework.security.oauth2.core.oidc.user.DefaultOidcUser;
 /**
  * This mixin class is used to serialize/deserialize {@link DefaultOidcUser}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see DefaultOidcUser
  * @see OAuth2ClientJackson2Module

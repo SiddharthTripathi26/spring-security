@@ -25,8 +25,7 @@ import org.springframework.security.core.Authentication;
  * A reactive authorization manager which can determine if an {@link Authentication} has
  * access to a specific object.
  *
- * @param <T> the type of object that the authorization check is being done on.
- * @author Rob Winch
+ * @param <T> the type of object that the authorization check is being done on. Rob Winch
  * @since 5.0
  */
 public interface ReactiveAuthorizationManager<T> {

@@ -26,7 +26,7 @@ import org.springframework.security.web.firewall.DefaultHttpFirewall;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class LogoutHandlerTests {
 

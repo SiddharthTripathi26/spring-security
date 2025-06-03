@@ -22,7 +22,8 @@ import org.springframework.security.web.csrf.CsrfToken;
 /**
  * Thrown when an invalid or missing {@link CsrfToken} is found in the HttpServletRequest
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 @SuppressWarnings("serial")

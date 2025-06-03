@@ -25,8 +25,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Add the x-xss-protection header.
  *
- * @author Rob Winch
- * @author Daniel Garnier-Moiroux
+ * Rob Winch Daniel Garnier-Moiroux
+ *
  * @since 5.0
  */
 public class XXssProtectionServerHttpHeadersWriter implements ServerHttpHeadersWriter {
@@ -88,7 +88,8 @@ public class XXssProtectionServerHttpHeadersWriter implements ServerHttpHeadersW
 	/**
 	 * The value of the x-xss-protection header. One of: "0", "1", "1 ; mode=block"
 	 *
-	 * @author Daniel Garnier-Moiroux
+	 * Daniel Garnier-Moiroux
+	 *
 	 * @since 5.8
 	 */
 	public enum HeaderValue {

@@ -27,7 +27,8 @@ import org.springframework.web.server.ServerWebExchange;
  * An implementation of {@link ServerRequestCache} that does nothing. This is used in
  * stateless applications
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public final class NoOpServerRequestCache implements ServerRequestCache {

@@ -35,7 +35,8 @@ import org.springframework.util.MimeTypeUtils;
 import org.springframework.util.StringUtils;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 class PayloadSocketAcceptor implements SocketAcceptor {

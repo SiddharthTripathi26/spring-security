@@ -21,7 +21,8 @@ package org.springframework.security.oauth2.jose.jws;
  * specification and used by JSON Web Signature (JWS) to create a MAC of the contents of
  * the JWS Protected Header and JWS Payload.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see JwsAlgorithm
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7518">JSON Web Algorithms

@@ -32,7 +32,8 @@ import org.springframework.web.server.WebSession;
  * An implementation of an {@link OAuth2AuthorizedClientRepository} that stores
  * {@link OAuth2AuthorizedClient}'s in the {@code HttpSession}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see OAuth2AuthorizedClientRepository
  * @see OAuth2AuthorizedClient

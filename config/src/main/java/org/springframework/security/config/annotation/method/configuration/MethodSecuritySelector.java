@@ -31,8 +31,8 @@ import org.springframework.lang.NonNull;
  * Dynamically determines which imports to include using the {@link EnableMethodSecurity}
  * annotation.
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.6
  */
 final class MethodSecuritySelector implements ImportSelector {

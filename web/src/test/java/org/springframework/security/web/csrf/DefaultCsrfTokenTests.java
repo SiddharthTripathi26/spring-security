@@ -21,7 +21,7 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class DefaultCsrfTokenTests {

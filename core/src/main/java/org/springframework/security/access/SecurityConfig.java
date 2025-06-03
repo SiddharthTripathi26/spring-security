@@ -25,7 +25,7 @@ import org.springframework.util.StringUtils;
 /**
  * Stores a {@link ConfigAttribute} as a <code>String</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SecurityConfig implements ConfigAttribute {
 

@@ -55,9 +55,8 @@ import org.springframework.util.StringUtils;
  * used for {@link OidcIdToken} signature verification. The provided
  * {@link ReactiveJwtDecoder} is associated to a specific {@link ClientRegistration}.
  *
- * @author Joe Grandja
- * @author Rafael Dominguez
- * @author Mark Heckler
+ * Joe Grandja Rafael Dominguez Mark Heckler
+ *
  * @since 5.2
  * @see ReactiveJwtDecoderFactory
  * @see ClientRegistration

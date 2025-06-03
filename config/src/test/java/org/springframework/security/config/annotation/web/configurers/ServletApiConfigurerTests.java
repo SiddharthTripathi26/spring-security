@@ -78,9 +78,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link ServletApiConfigurer}
  *
- * @author Rob Winch
- * @author Eleftheria Stein
- * @author Onur Kagan Ozcan
+ * Rob Winch Eleftheria Stein Onur Kagan Ozcan
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class ServletApiConfigurerTests {

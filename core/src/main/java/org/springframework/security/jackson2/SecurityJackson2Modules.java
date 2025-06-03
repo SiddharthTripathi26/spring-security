@@ -66,7 +66,8 @@ import org.springframework.util.ClassUtils;
  *     mapper.registerModule(new Saml2Jackson2Module());
  * </pre>
  *
- * @author Jitendra Singh.
+ * Jitendra Singh.
+ *
  * @since 4.2
  */
 public final class SecurityJackson2Modules {
@@ -192,7 +193,7 @@ public final class SecurityJackson2Modules {
 	 * an {@code allow all} {@link PolymorphicTypeValidator} and overrides the
 	 * {@code TypeIdResolver}
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	static class AllowlistTypeResolverBuilder extends ObjectMapper.DefaultTypeResolverBuilder {
 

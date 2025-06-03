@@ -25,7 +25,7 @@ import org.springframework.security.core.AuthenticationException;
  * This LoginExceptionResolver simply wraps the LoginException with an
  * AuthenticationServiceException.
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class DefaultLoginExceptionResolver implements LoginExceptionResolver {
 

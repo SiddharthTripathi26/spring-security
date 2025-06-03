@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
  * The authentication method used when authenticating the client with the authorization
  * server.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc6749#section-2.3">Section
  * 2.3 Client Authentication</a>

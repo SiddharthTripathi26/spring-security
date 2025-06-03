@@ -23,7 +23,7 @@ import org.springframework.beans.BeansException;
 import org.springframework.beans.factory.config.BeanPostProcessor;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class BeanNameCollectingPostProcessor implements BeanPostProcessor {
 

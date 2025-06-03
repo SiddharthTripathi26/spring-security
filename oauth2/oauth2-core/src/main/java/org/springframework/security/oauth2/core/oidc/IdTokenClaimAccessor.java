@@ -27,7 +27,8 @@ import org.springframework.security.oauth2.core.ClaimAccessor;
  * Token, which provides information about the authentication of an End-User by an
  * Authorization Server.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see ClaimAccessor
  * @see StandardClaimAccessor

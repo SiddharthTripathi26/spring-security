@@ -42,7 +42,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link HttpsRedirectWebFilter}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(MockitoExtension.class)
 public class HttpsRedirectWebFilterTests {

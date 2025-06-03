@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link LdapShaPasswordEncoder}.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 @SuppressWarnings("deprecation")
 public class LdapShaPasswordEncoderTests {

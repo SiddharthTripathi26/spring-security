@@ -41,7 +41,8 @@ import org.springframework.util.ClassUtils;
  * wildcard support is provided.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0
  * @deprecated Use the {@code use-authorization-manager} attribute for
  * {@code <method-security>} and {@code <intercept-methods>} instead or use

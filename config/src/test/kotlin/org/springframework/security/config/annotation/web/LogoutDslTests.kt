@@ -47,7 +47,7 @@ import org.springframework.test.web.servlet.post
 /**
  * Tests for [LogoutDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class LogoutDslTests {

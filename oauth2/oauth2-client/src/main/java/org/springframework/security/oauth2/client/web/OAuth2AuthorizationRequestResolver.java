@@ -26,8 +26,8 @@ import org.springframework.security.oauth2.core.endpoint.OAuth2AuthorizationRequ
  * by the {@link OAuth2AuthorizationRequestRedirectFilter} for resolving Authorization
  * Requests.
  *
- * @author Joe Grandja
- * @author Rob Winch
+ * Joe Grandja Rob Winch
+ *
  * @since 5.1
  * @see OAuth2AuthorizationRequest
  * @see OAuth2AuthorizationRequestRedirectFilter

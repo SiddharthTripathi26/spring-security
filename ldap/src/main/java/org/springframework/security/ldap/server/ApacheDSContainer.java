@@ -69,10 +69,8 @@ import org.springframework.util.Assert;
  * This class is intended for testing and internal security namespace use, only, and is
  * not considered part of the framework's public API.
  *
- * @author Luke Taylor
- * @author Rob Winch
- * @author Gunnar Hillert
- * @author Evgeniy Cheban
+ * Luke Taylor Rob Winch Gunnar Hillert Evgeniy Cheban
+ *
  * @deprecated Use {@link UnboundIdContainer} instead because ApacheDS 1.x is no longer
  * supported with no GA version to replace it.
  */

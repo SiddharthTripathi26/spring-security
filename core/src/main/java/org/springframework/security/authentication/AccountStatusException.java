@@ -22,7 +22,7 @@ import org.springframework.security.core.AuthenticationException;
  * Base class for authentication exceptions which are caused by a particular user account
  * status (locked, disabled etc).
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public abstract class AccountStatusException extends AuthenticationException {
 

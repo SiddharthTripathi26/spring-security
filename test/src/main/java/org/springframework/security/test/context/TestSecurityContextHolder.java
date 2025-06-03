@@ -53,8 +53,8 @@ import org.springframework.util.Assert;
  * {@link SecurityContextHolder} are cleared out</li>
  * </ul>
  *
- * @author Rob Winch
- * @author Tadaya Tsuyukubo
+ * Rob Winch Tadaya Tsuyukubo
+ *
  * @since 4.0
  */
 public final class TestSecurityContextHolder {

@@ -30,7 +30,8 @@ import org.springframework.security.core.userdetails.ReactiveUserDetailsService;
 import org.springframework.security.crypto.password.PasswordEncoder;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 @Configuration(proxyBeanMethods = false)

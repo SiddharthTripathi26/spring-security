@@ -40,7 +40,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OAuth2PasswordGrantRequestEntityConverter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2PasswordGrantRequestEntityConverterTests {
 

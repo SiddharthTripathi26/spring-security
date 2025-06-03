@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * A {@link ServerLogoutHandler} implementation which writes HTTP headers during logout.
  * </p>
  *
- * @author MD Sayem Ahmed
+ * MD Sayem Ahmed
+ *
  * @since 5.2
  */
 public final class HeaderWriterServerLogoutHandler implements ServerLogoutHandler {

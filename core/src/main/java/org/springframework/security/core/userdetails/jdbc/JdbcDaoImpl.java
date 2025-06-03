@@ -104,9 +104,7 @@ import org.springframework.util.Assert;
  * this by setting the <tt>groupAuthoritiesByUsernameQuery</tt> property, but the format
  * of the rows returned should match the default.
  *
- * @author Ben Alex
- * @author colin sampaleanu
- * @author Luke Taylor
+ * Ben Alex colin sampaleanu Luke Taylor
  */
 public class JdbcDaoImpl extends JdbcDaoSupport implements UserDetailsService, MessageSourceAware {
 

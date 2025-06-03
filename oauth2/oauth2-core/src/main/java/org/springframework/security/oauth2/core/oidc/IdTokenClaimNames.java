@@ -20,7 +20,8 @@ package org.springframework.security.oauth2.core.oidc;
  * The names of the &quot;claims&quot; defined by the OpenID Connect Core 1.0
  * specification that can be returned in the ID Token.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OidcIdToken
  * @see <a target="_blank" href=

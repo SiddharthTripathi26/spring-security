@@ -27,7 +27,8 @@ import org.springframework.util.FileCopyUtils;
 /**
  * Creates a {@link SecureRandom} instance.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0.1
  */
 public class SecureRandomFactoryBean implements FactoryBean<SecureRandom> {

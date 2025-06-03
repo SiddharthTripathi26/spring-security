@@ -31,7 +31,8 @@ import org.springframework.web.filter.CorsFilter;
 /**
  * Parser for the {@code CorsFilter}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1.1
  */
 public class CorsBeanDefinitionParser {

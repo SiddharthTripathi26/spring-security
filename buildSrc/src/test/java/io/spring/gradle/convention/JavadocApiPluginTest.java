@@ -27,7 +27,7 @@ import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  */
 public class JavadocApiPluginTest {
 	Project rootProject;

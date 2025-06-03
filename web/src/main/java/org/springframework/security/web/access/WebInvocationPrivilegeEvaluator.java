@@ -21,7 +21,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Allows users to determine whether they have privileges for a given web URI.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public interface WebInvocationPrivilegeEvaluator {

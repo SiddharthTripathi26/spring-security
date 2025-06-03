@@ -26,7 +26,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * An interface for determining if a {@link ServerWebExchangeMatcher} matches.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public interface ServerWebExchangeMatcher {

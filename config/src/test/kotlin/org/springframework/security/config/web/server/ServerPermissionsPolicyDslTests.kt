@@ -32,7 +32,7 @@ import org.springframework.web.reactive.config.EnableWebFlux
 /**
  * Tests for [ServerPermissionsPolicyDsl]
  *
- * @author Christophe Gilles
+ *  Christophe Gilles
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerPermissionsPolicyDslTests {

@@ -37,9 +37,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * certain headers which enable browser protection. Like X-Frame-Options, X-XSS-Protection
  * and X-Content-Type-Options.
  *
- * @author Marten Deinum
- * @author Josh Cummings
- * @author Ankur Pathak
+ * Marten Deinum Josh Cummings Ankur Pathak
+ *
  * @since 3.2
  */
 public class HeaderWriterFilter extends OncePerRequestFilter {

@@ -25,7 +25,8 @@ import org.springframework.security.oauth2.core.ClaimAccessor;
  * A {@link ConversionService} configured with converters that provide type conversion for
  * claim values.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see GenericConversionService
  * @see ClaimAccessor

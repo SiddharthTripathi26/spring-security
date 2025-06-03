@@ -38,9 +38,9 @@ import org.springframework.util.ClassUtils;
 import org.springframework.util.StringUtils;
 
 /**
- * @author Luke Taylor
- * @author Eddú Meléndez
- * @author Evgeniy Cheban
+ * Luke Taylor
+ *
+ * Evgeniy Cheban
  */
 public class LdapServerBeanDefinitionParser implements BeanDefinitionParser {
 

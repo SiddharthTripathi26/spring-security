@@ -25,8 +25,8 @@ import java.util.Map;
  * Represents a Spring Security XSD Element. It is created when parsing the current xsd to
  * compare to the documented appendix.
  *
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
+ *
  * @see SpringSecurityXsdParser
  * @see XsdDocumentedTests
  */

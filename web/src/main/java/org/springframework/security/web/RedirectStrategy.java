@@ -25,7 +25,8 @@ import jakarta.servlet.http.HttpServletResponse;
  * Encapsulates the redirection logic for all classes in the framework which perform
  * redirects.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public interface RedirectStrategy {

@@ -32,8 +32,8 @@ import org.springframework.security.web.authentication.WebAuthenticationDetails;
  * This WebAuthenticationDetails implementation allows for storing a list of
  * pre-authenticated Granted Authorities.
  *
- * @author Ruud Senden
- * @author Luke Taylor
+ * Ruud Senden Luke Taylor
+ *
  * @since 2.0
  */
 public class PreAuthenticatedGrantedAuthoritiesWebAuthenticationDetails extends WebAuthenticationDetails

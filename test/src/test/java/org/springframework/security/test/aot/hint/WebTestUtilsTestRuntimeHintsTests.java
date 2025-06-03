@@ -35,7 +35,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link WebTestUtilsTestRuntimeHints}.
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
  */
 class WebTestUtilsTestRuntimeHintsTests {
 

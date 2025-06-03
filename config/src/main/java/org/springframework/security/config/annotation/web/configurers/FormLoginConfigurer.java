@@ -64,8 +64,8 @@ import org.springframework.security.web.util.matcher.RequestMatcher;
  * information from the configuration</li>
  * </ul>
  *
- * @author Rob Winch
- * @author Shazin Sadakath
+ * Rob Winch Shazin Sadakath
+ *
  * @since 3.2
  */
 public final class FormLoginConfigurer<H extends HttpSecurityBuilder<H>> extends

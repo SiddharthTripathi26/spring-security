@@ -42,9 +42,8 @@ import org.springframework.security.core.GrantedAuthority;
  * {@link UsernamePasswordAuthenticationTokenMixin} but you can also registered it with
  * your own mixin class.
  *
- * @author Jitendra Singh
- * @author Greg Turnquist
- * @author Onur Kagan Ozcan
+ * Jitendra Singh Greg Turnquist Onur Kagan Ozcan
+ *
  * @since 4.2
  * @see UsernamePasswordAuthenticationTokenMixin
  */

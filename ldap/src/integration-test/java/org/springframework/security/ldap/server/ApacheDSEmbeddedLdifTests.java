@@ -30,7 +30,7 @@ import static org.assertj.core.api.Assertions.assertThat;
  * Tests reproducing problems with loading structures from ldif on embedded ApacheDS
  * server.
  *
- * @author Marcin Zajączkowski
+ * Marcin Zajączkowski
  */
 public class ApacheDSEmbeddedLdifTests {
 

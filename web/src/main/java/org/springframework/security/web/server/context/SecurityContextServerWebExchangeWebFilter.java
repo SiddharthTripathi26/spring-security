@@ -27,7 +27,8 @@ import org.springframework.web.server.WebFilterChain;
  * Override the {@link ServerWebExchange#getPrincipal()} to be looked up using
  * {@link ReactiveSecurityContextHolder}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class SecurityContextServerWebExchangeWebFilter implements WebFilter {

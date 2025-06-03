@@ -52,10 +52,9 @@ import org.springframework.util.ClassUtils;
 /**
  * Configures LDAP {@link AuthenticationProvider} in the {@link ProviderManagerBuilder}.
  *
- * @param <B> the {@link ProviderManagerBuilder} type that this is configuring.
- * @author Rob Winch
- * @author Eddú Meléndez
- * @author Tony Dalbrekt
+ * @param <B> the {@link ProviderManagerBuilder} type that this is configuring. Rob Winch
+ *
+ * Tony Dalbrekt
  * @since 3.2
  */
 public class LdapAuthenticationProviderConfigurer<B extends ProviderManagerBuilder<B>>
@@ -407,7 +406,7 @@ public class LdapAuthenticationProviderConfigurer<B extends ProviderManagerBuild
 	/**
 	 * Sets up Password based comparison
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	public final class PasswordCompareConfigurer {
 
@@ -452,8 +451,8 @@ public class LdapAuthenticationProviderConfigurer<B extends ProviderManagerBuild
 	 * Allows building a {@link BaseLdapPathContextSource} and optionally creating an
 	 * embedded LDAP instance.
 	 *
-	 * @author Rob Winch
-	 * @author Evgeniy Cheban
+	 * Rob Winch Evgeniy Cheban
+	 *
 	 * @since 3.2
 	 */
 	public final class ContextSourceBuilder {

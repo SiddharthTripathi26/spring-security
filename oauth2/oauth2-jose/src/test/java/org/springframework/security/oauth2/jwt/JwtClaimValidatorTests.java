@@ -32,7 +32,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link JwtClaimValidator}.
  *
- * @author Zeeshan Adnan
+ * Zeeshan Adnan
  */
 public class JwtClaimValidatorTests {
 

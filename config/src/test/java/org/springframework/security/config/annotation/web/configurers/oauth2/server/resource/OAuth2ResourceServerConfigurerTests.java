@@ -175,8 +175,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link OAuth2ResourceServerConfigurer}
  *
- * @author Josh Cummings
- * @author Evgeniy Cheban
+ * Josh Cummings Evgeniy Cheban
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class OAuth2ResourceServerConfigurerTests {

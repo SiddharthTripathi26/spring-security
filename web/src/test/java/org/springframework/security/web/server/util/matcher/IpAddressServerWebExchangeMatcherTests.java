@@ -34,7 +34,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link IpAddressServerWebExchangeMatcher}
  *
- * @author Guirong Hu
+ * Guirong Hu
  */
 @ExtendWith(MockitoExtension.class)
 public class IpAddressServerWebExchangeMatcherTests {

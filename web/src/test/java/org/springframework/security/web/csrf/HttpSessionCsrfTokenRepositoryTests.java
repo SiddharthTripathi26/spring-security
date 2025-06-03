@@ -27,7 +27,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 import static org.springframework.security.web.csrf.CsrfTokenAssert.assertThatCsrfToken;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class HttpSessionCsrfTokenRepositoryTests {

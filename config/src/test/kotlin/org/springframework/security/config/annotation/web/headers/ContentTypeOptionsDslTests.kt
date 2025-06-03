@@ -34,7 +34,7 @@ import org.springframework.test.web.servlet.get
 /**
  * Tests for [ContentTypeOptionsDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ContentTypeOptionsDslTests {

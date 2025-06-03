@@ -34,7 +34,7 @@ import static org.mockito.Mockito.verifyNoInteractions;
 /**
  * Tests for {@link SpringAuthorizationEventPublisher}
  *
- * @author Parikshit Dutta
+ * Parikshit Dutta
  */
 public class SpringAuthorizationEventPublisherTests {
 

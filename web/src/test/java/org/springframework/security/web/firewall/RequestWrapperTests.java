@@ -35,7 +35,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class RequestWrapperTests {
 

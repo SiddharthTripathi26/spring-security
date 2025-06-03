@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * An exception that results from an unsuccessful {@link OAuth2TokenValidatorResult}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public class JwtValidationException extends BadJwtException {

@@ -25,7 +25,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * A strategy for performing redirects.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 @FunctionalInterface

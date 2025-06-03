@@ -40,8 +40,8 @@ import org.springframework.util.Assert;
 /**
  * Expression-based {@code FilterInvocationSecurityMetadataSource}.
  *
- * @author Luke Taylor
- * @author Eddú Meléndez
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public final class ExpressionBasedFilterInvocationSecurityMetadataSource

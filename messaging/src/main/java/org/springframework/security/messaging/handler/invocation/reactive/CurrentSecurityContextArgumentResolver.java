@@ -87,7 +87,8 @@ import org.springframework.util.StringUtils;
  * }
  * </pre>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class CurrentSecurityContextArgumentResolver implements HandlerMethodArgumentResolver {

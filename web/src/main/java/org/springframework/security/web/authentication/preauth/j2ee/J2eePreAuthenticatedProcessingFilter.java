@@ -26,7 +26,8 @@ import org.springframework.security.web.authentication.preauth.AbstractPreAuthen
  * container-based authentication mechanism. It will use the J2EE user principal name as
  * the pre-authenticated principal.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public class J2eePreAuthenticatedProcessingFilter extends AbstractPreAuthenticatedProcessingFilter {

@@ -43,7 +43,8 @@ import org.springframework.web.util.UriUtils;
  * A representation of an OAuth 2.0 Authorization Request for the authorization code grant
  * type.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AuthorizationGrantType
  * @see OAuth2AuthorizationResponseType

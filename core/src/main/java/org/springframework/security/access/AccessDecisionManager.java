@@ -25,7 +25,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Makes a final access control (authorization) decision.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Use {@link AuthorizationManager} instead
  */
 @Deprecated

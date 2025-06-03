@@ -19,7 +19,7 @@ package org.springframework.security.config;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class TransactionalTestBusinessBean implements TestBusinessBean {
 

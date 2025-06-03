@@ -19,7 +19,7 @@ package org.springframework.security.config.annotation.web.headers
 /**
  * Marker annotation indicating that the annotated class is part of the headers security DSL.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  */
 @DslMarker

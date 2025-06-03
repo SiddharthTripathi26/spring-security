@@ -56,8 +56,7 @@ import org.springframework.web.reactive.function.client.WebClient.RequestHeaders
  * Accepts a JSON response body containing an OAuth 2.0 Access token or error.
  * </p>
  *
- * @param <T> type of grant request
- * @author Phil Clay
+ * @param <T> type of grant request Phil Clay
  * @since 5.3
  * @see <a href="https://tools.ietf.org/html/rfc6749#section-3.2">RFC-6749 Token
  * Endpoint</a>

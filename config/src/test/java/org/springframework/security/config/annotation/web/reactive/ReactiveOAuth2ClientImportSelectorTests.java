@@ -50,7 +50,7 @@ import static org.mockito.Mockito.verifyNoInteractions;
 /**
  * Tests for {@link ReactiveOAuth2ClientImportSelector}.
  *
- * @author Alavudin Kuttikkattil
+ * Alavudin Kuttikkattil
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class ReactiveOAuth2ClientImportSelectorTests {

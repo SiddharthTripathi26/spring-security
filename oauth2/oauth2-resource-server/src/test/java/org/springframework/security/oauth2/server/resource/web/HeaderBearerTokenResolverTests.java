@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link HeaderBearerTokenResolver}
  *
- * @author Elena Felder
+ * Elena Felder
  */
 public class HeaderBearerTokenResolverTests {
 

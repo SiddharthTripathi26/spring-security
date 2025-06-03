@@ -36,7 +36,7 @@ import java.util.function.Supplier
 /**
  * A Kotlin DSL to configure [HttpSecurity] request authorization using idiomatic Kotlin code.
  *
- * @author Yuriy Savchenko
+ *  Yuriy Savchenko
  * @since 5.7
  * @property shouldFilterAllDispatcherTypes whether the [AuthorizationFilter] should filter all dispatcher types
  */

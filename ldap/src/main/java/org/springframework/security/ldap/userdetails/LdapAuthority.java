@@ -27,7 +27,7 @@ import org.springframework.util.Assert;
  * An authority that contains at least a DN and a role name for an LDAP entry but can also
  * contain other desired attributes to be fetched during an LDAP authority search.
  *
- * @author Filip Hanik
+ * Filip Hanik
  */
 public class LdapAuthority implements GrantedAuthority {
 

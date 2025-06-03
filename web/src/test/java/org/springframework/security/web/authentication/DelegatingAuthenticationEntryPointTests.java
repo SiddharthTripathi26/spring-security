@@ -34,7 +34,8 @@ import static org.mockito.Mockito.verify;
 /**
  * Test class for {@link DelegatingAuthenticationEntryPoint}
  *
- * @author Mike Wiesner
+ * Mike Wiesner
+ *
  * @since 3.0.2
  * @version $Id:$
  */

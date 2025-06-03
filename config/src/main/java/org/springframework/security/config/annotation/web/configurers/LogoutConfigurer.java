@@ -63,8 +63,8 @@ import org.springframework.util.Assert;
  *
  * No shared objects are used.
  *
- * @author Rob Winch
- * @author Onur Kagan Ozcan
+ * Rob Winch Onur Kagan Ozcan
+ *
  * @since 3.2
  * @see RememberMeConfigurer
  */

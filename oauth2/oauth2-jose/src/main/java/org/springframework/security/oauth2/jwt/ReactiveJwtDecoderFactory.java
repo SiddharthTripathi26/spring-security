@@ -22,8 +22,7 @@ package org.springframework.security.oauth2.jwt;
  * {@code ReactiveJwtDecoder}.
  *
  * @param <C> The type that provides contextual information used to create a specific
- * {@code ReactiveJwtDecoder}.
- * @author Joe Grandja
+ * {@code ReactiveJwtDecoder}. Joe Grandja
  * @since 5.2
  * @see ReactiveJwtDecoder
  */

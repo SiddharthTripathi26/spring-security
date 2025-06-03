@@ -41,7 +41,8 @@ import org.springframework.security.web.access.AccessDeniedHandler;
  * scope error</a>; otherwise, it will simply indicate the scheme (Bearer) and any
  * configured realm.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public final class BearerTokenAccessDeniedHandler implements AccessDeniedHandler {

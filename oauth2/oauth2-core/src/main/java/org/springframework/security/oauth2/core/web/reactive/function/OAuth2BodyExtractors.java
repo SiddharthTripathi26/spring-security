@@ -25,7 +25,8 @@ import org.springframework.web.reactive.function.BodyExtractor;
 /**
  * Static factory methods for OAuth2 {@link BodyExtractor} implementations.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public abstract class OAuth2BodyExtractors {

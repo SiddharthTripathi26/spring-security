@@ -48,7 +48,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * integrating with code that requires a JAAS <code>Subject</code> to be populated.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @see #doFilter(ServletRequest, ServletResponse, FilterChain)
  * @see #obtainSubject(ServletRequest)
  */

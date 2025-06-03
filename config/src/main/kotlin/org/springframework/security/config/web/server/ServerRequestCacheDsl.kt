@@ -21,7 +21,7 @@ import org.springframework.security.web.server.savedrequest.ServerRequestCache
 /**
  * A Kotlin DSL to configure the request cache using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property requestCache allows explicit configuration of the [ServerRequestCache] to be used.
  */

@@ -66,8 +66,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * {@link #OAuth2AuthorizationRequestRedirectFilter(OAuth2AuthorizationRequestResolver)}
  * to override the resolving of authorization requests.
  *
- * @author Joe Grandja
- * @author Rob Winch
+ * Joe Grandja Rob Winch
+ *
  * @since 5.0
  * @see OAuth2AuthorizationRequest
  * @see OAuth2AuthorizationRequestResolver

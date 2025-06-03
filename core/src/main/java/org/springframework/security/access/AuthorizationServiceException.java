@@ -22,7 +22,7 @@ package org.springframework.security.access;
  * This might be thrown if an <code>AccessDecisionManager</code> implementation could not
  * locate a required method argument, for example.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthorizationServiceException extends AccessDeniedException {
 

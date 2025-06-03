@@ -32,7 +32,7 @@ import org.springframework.web.servlet.support.RequestDataValueProcessor;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class CsrfRequestDataValueProcessorTests {

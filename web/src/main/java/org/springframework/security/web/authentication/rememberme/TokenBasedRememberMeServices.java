@@ -89,8 +89,7 @@ import org.springframework.util.StringUtils;
  * value will be used for the <tt>maxAge</tt> property of the cookie, meaning that it will
  * not be stored when the browser is closed.
  *
- * @author Ben Alex
- * @author Marcus Da Coregio
+ * Ben Alex Marcus Da Coregio
  */
 public class TokenBasedRememberMeServices extends AbstractRememberMeServices {
 

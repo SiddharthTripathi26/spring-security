@@ -28,7 +28,8 @@ import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
  *     mapper.registerModule(new WebServletJackson2Module());
  * </pre>
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see WebServletJackson2Module
  * @see org.springframework.security.jackson2.SecurityJackson2Modules

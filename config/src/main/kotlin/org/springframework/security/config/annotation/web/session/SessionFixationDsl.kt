@@ -25,7 +25,7 @@ import jakarta.servlet.http.HttpSession
  * A Kotlin DSL to configure session fixation protection using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  */
 @SessionSecurityMarker

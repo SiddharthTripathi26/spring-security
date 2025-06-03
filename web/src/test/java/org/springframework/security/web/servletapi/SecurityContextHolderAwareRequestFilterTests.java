@@ -65,9 +65,8 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link SecurityContextHolderAwareRequestFilter}.
  *
- * @author Ben Alex
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Ben Alex Rob Winch
+ *
  */
 @ExtendWith(MockitoExtension.class)
 public class SecurityContextHolderAwareRequestFilterTests {

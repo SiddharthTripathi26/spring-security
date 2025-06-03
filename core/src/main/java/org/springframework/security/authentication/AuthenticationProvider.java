@@ -23,7 +23,7 @@ import org.springframework.security.core.AuthenticationException;
  * Indicates a class can process a specific
  * {@link org.springframework.security.core.Authentication} implementation.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AuthenticationProvider {
 

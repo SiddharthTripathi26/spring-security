@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * {@link NegatedRequestMatcher} will return false. If the {@link RequestMatcher} passed
  * in returns false, {@link NegatedRequestMatcher} will return true.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public class NegatedRequestMatcher implements RequestMatcher {

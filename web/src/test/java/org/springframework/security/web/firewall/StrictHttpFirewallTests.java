@@ -29,8 +29,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  */
 public class StrictHttpFirewallTests {
 

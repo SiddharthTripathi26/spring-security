@@ -25,7 +25,7 @@ import org.springframework.security.access.PermissionEvaluator;
 import org.springframework.security.core.Authentication;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class JpaPermissionEvaluator implements PermissionEvaluator {

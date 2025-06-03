@@ -28,7 +28,8 @@ import org.springframework.security.saml2.provider.service.authentication.Saml2A
 /**
  * This mixin class is used to serialize/deserialize {@link Saml2AuthenticationException}.
  *
- * @author Ulrich Grave
+ * Ulrich Grave
+ *
  * @since 5.7
  * @see Saml2AuthenticationException
  * @see Saml2Jackson2Module

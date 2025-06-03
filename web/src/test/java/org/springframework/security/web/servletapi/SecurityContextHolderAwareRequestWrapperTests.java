@@ -36,7 +36,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests {@link SecurityContextHolderAwareRequestWrapper}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SecurityContextHolderAwareRequestWrapperTests {
 

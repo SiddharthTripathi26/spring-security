@@ -30,7 +30,8 @@ import org.springframework.web.servlet.support.RequestDataValueProcessor;
  * Integration with Spring Web MVC that automatically adds the {@link CsrfToken} into
  * forms with hidden inputs when using Spring tag libraries.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class CsrfRequestDataValueProcessor implements RequestDataValueProcessor {

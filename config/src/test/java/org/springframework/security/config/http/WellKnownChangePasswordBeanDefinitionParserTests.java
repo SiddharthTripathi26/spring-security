@@ -31,7 +31,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link WellKnownChangePasswordBeanDefinitionParser}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class WellKnownChangePasswordBeanDefinitionParserTests {

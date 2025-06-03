@@ -46,8 +46,8 @@ import org.springframework.security.core.GrantedAuthority;
  * <p>
  * All comparisons and prefixes are case sensitive.
  *
- * @author Ben Alex
- * @author colin sampaleanu
+ * Ben Alex colin sampaleanu
+ *
  * @deprecated Use
  * {@link org.springframework.security.authorization.AuthorityAuthorizationManager}
  * instead

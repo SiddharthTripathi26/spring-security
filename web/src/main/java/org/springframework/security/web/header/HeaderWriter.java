@@ -22,8 +22,8 @@ import jakarta.servlet.http.HttpServletResponse;
 /**
  * Contract for writing headers to a {@link HttpServletResponse}
  *
- * @author Marten Deinum
- * @author Rob Winch
+ * Marten Deinum Rob Winch
+ *
  * @since 3.2
  * @see HeaderWriterFilter
  */

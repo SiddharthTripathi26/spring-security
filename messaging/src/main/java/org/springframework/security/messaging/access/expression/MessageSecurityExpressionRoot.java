@@ -25,8 +25,8 @@ import org.springframework.security.core.Authentication;
 /**
  * The {@link SecurityExpressionRoot} used for {@link Message} expressions.
  *
- * @author Rob Winch
- * @author Evgeniy Cheban
+ * Rob Winch Evgeniy Cheban
+ *
  * @since 4.0
  */
 public class MessageSecurityExpressionRoot extends SecurityExpressionRoot {

@@ -36,7 +36,8 @@ import org.springframework.security.web.csrf.DefaultCsrfToken;
  * </pre> <b>Note: use {@link SecurityJackson2Modules#getModules(ClassLoader)} to get list
  * of all security modules.</b>
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see SecurityJackson2Modules
  */

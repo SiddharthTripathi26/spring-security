@@ -24,8 +24,7 @@ import java.util.function.Supplier;
  * <p>
  * The preferred strategy is loaded by {@link SecurityContextHolder}.
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
  */
 public interface SecurityContextHolderStrategy {
 

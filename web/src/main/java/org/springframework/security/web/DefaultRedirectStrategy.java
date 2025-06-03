@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  * Simple implementation of <tt>RedirectStrategy</tt> which is the default used throughout
  * the framework.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class DefaultRedirectStrategy implements RedirectStrategy {

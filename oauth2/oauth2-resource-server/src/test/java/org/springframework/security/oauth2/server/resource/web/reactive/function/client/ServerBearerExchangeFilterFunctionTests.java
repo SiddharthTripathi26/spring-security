@@ -39,7 +39,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link ServerBearerExchangeFilterFunction}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class ServerBearerExchangeFilterFunctionTests {
 

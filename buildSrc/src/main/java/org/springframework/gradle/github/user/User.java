@@ -1,7 +1,7 @@
 package org.springframework.gradle.github.user;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class User {
 	private Long id;

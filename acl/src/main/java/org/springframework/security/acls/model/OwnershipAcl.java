@@ -23,7 +23,7 @@ package org.springframework.security.acls.model;
  * Generally the owner of an ACL is able to call any ACL mutator method, as well as assign
  * a new owner.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface OwnershipAcl extends MutableAcl {
 

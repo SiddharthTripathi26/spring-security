@@ -26,7 +26,7 @@ import java.util.Properties;
  * A Properties which sorts they keys so that they can be written to a File with
  * the keys sorted.
  *
- * @author Rob Winch
+ *  Rob Winch
  *
  */
 class SortedProperties extends Properties {

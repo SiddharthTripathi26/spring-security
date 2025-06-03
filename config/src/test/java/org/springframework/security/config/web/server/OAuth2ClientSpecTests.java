@@ -65,8 +65,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
- * @author Parikshit Dutta
+ * Rob Winch Parikshit Dutta
+ *
  * @since 5.1
  */
 @ExtendWith({ SpringExtension.class, SpringTestContextExtension.class })

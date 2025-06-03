@@ -25,7 +25,7 @@ import org.springframework.security.web.session.SessionInformationExpiredStrateg
  * A Kotlin DSL to configure the behaviour of multiple sessions using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property maximumSessions controls the maximum number of sessions for a user.
  * @property expiredUrl the URL to redirect to if a user tries to access a resource and

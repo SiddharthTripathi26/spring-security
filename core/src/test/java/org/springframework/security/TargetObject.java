@@ -22,7 +22,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
 /**
  * Represents a secured object.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class TargetObject implements ITargetObject {
 

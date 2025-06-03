@@ -38,7 +38,7 @@ import static org.mockito.Mockito.atLeastOnce;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class NamespaceHttpBasicTests {
 

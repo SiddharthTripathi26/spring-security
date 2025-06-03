@@ -38,7 +38,7 @@ import org.springframework.util.ObjectUtils;
  * Abstract {@link AfterInvocationProvider} which provides commonly-used ACL-related
  * services.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public abstract class AbstractAclProvider implements AfterInvocationProvider {
 

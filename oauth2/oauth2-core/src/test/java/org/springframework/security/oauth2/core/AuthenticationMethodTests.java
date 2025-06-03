@@ -24,7 +24,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link AuthenticationMethod}.
  *
- * @author MyeongHyeon Lee
+ * MyeongHyeon Lee
  */
 public class AuthenticationMethodTests {
 

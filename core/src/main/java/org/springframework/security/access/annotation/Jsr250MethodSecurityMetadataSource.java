@@ -33,7 +33,8 @@ import org.springframework.security.access.method.AbstractFallbackMethodSecurity
 /**
  * Sources method security metadata from major JSR 250 security annotations.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.Jsr250AuthorizationManager}

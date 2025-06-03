@@ -22,7 +22,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @Entity

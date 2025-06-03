@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
  * credential, which was granted by the Resource Owner to the
  * {@link #getClientRegistration() Client}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AbstractOAuth2AuthorizationGrantRequest
  * @see ClientRegistration

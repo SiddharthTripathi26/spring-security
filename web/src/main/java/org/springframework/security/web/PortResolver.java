@@ -27,7 +27,7 @@ import jakarta.servlet.ServletRequest;
  * construct the URL correctly after a redirect.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface PortResolver {
 

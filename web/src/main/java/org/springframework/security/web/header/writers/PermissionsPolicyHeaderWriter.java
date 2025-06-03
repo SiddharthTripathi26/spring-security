@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * A declaration of a permissions policy contains a set of security policies, each
  * responsible for declaring the restrictions for a particular feature type.
  *
- * @author Christophe Gilles
+ * Christophe Gilles
+ *
  * @since 5.5
  */
 public final class PermissionsPolicyHeaderWriter implements HeaderWriter {

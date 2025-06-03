@@ -28,7 +28,8 @@ import org.springframework.context.annotation.Import;
  * Add this annotation to a {@code Configuration} class to have Spring Security
  * {@link RSocketSecurity} support added.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  * @see RSocketSecurity
  */

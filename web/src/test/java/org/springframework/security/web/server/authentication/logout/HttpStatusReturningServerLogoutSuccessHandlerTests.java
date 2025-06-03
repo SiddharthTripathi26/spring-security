@@ -30,7 +30,8 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 public class HttpStatusReturningServerLogoutSuccessHandlerTests {

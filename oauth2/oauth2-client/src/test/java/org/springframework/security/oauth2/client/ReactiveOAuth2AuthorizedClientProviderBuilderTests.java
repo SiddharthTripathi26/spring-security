@@ -48,7 +48,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link ReactiveOAuth2AuthorizedClientProviderBuilder}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class ReactiveOAuth2AuthorizedClientProviderBuilderTests {
 

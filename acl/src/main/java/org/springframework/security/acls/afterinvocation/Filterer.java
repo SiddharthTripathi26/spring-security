@@ -21,8 +21,7 @@ import java.util.Iterator;
 /**
  * Filterer strategy interface.
  *
- * @author Ben Alex
- * @author Paulo Neves
+ * Ben Alex Paulo Neves
  */
 interface Filterer<T> extends Iterable<T> {
 

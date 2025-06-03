@@ -48,10 +48,8 @@ import static org.springframework.security.config.Customizer.withDefaults;
 /**
  * Tests for {@link ServerHttpSecurity.HeaderSpec}.
  *
- * @author Rob Winch
- * @author Vedran Pavic
- * @author Ankur Pathak
- * @author Marcus Da Coregio
+ * Rob Winch Vedran Pavic Ankur Pathak Marcus Da Coregio
+ *
  * @since 5.0
  */
 public class HeaderSpecTests {

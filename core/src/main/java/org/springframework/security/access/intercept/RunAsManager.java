@@ -56,7 +56,8 @@ import org.springframework.security.core.Authentication;
  * implementation of <code>RunAsManager</code>.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Authentication is now separated from authorization in Spring Security. This
  * class is only used by now-deprecated components. There is not yet an equivalent
  * replacement in Spring Security.

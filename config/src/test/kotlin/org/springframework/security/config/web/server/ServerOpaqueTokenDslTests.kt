@@ -39,7 +39,7 @@ import org.springframework.context.annotation.Configuration
 /**
  * Tests for [ServerOpaqueTokenDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerOpaqueTokenDslTests {

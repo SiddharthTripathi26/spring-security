@@ -44,7 +44,7 @@ import org.springframework.security.core.Authentication;
  * remember-me tokens" type capability, as this will be implementation specific and
  * requires no hooks into Spring Security.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface RememberMeServices {
 

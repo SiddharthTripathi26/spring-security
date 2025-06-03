@@ -64,7 +64,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoInteractions;
 
 /**
- * @author Artur Otrzonsek
+ * Artur Otrzonsek
  */
 @ExtendWith(MockitoExtension.class)
 public class SwitchUserWebFilterTests {

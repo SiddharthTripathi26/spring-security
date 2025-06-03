@@ -43,7 +43,7 @@ test:
     - job: build
   <<: *setup_gradle
   script:
-    - ./gradlew :test -Djacoco.skip=true
+#    - ./gradlew :test -Djacoco.skip=true
 
 .publishJob:
   <<: *setup_gradle

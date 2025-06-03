@@ -28,7 +28,8 @@ import org.springframework.util.CollectionUtils;
 /**
  * A {@link Converter} that provides type conversion for claim values.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see Converter
  */

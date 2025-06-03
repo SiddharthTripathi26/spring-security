@@ -25,7 +25,7 @@ import org.springframework.security.rsocket.api.PayloadExchange;
 import org.springframework.security.rsocket.api.PayloadInterceptorChain;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 class AuthenticationPayloadInterceptorChain implements PayloadInterceptorChain {
 

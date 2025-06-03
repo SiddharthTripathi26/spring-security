@@ -30,7 +30,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  */
 public class DefaultCsrfTokenMixinTests extends AbstractMixinTests {

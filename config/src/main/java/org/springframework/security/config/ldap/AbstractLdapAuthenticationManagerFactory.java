@@ -32,7 +32,8 @@ import org.springframework.security.ldap.userdetails.UserDetailsContextMapper;
 /**
  * Creates an {@link AuthenticationManager} that can perform LDAP authentication.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
+ *
  * @since 5.7
  */
 public abstract class AbstractLdapAuthenticationManagerFactory<T extends AbstractLdapAuthenticator> {

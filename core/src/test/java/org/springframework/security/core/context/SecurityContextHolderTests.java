@@ -29,7 +29,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests {@link SecurityContextHolder}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SecurityContextHolderTests {
 

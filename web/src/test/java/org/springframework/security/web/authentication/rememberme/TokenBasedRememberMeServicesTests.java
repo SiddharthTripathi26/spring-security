@@ -48,8 +48,7 @@ import static org.mockito.Mockito.mock;
  * {@link org.springframework.security.web.authentication.rememberme.TokenBasedRememberMeServices}
  * .
  *
- * @author Ben Alex
- * @author Marcus Da Coregio
+ * Ben Alex Marcus Da Coregio
  */
 public class TokenBasedRememberMeServicesTests {
 

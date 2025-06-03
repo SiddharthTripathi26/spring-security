@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
 /**
  * For internal use only, as this contract is likely to change.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 final class PostAuthorizeExpressionAttributeRegistry extends AbstractExpressionAttributeRegistry<ExpressionAttribute> {

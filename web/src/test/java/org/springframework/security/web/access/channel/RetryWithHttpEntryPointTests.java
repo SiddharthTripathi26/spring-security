@@ -36,7 +36,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests {@link RetryWithHttpEntryPoint}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class RetryWithHttpEntryPointTests {
 

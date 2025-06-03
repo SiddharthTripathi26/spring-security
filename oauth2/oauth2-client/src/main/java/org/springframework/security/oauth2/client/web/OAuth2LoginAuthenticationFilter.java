@@ -75,7 +75,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * the {@link SecurityContextRepository} to complete the authentication processing.</li>
  * </ul>
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AbstractAuthenticationProcessingFilter
  * @see OAuth2LoginAuthenticationToken

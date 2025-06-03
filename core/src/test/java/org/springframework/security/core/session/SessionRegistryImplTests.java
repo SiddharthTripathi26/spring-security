@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests {@link SessionRegistryImpl}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SessionRegistryImplTests {
 

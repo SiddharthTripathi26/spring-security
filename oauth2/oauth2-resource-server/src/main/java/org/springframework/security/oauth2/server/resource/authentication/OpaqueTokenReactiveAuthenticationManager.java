@@ -52,8 +52,8 @@ import org.springframework.util.Assert;
  * include mapping {@link GrantedAuthority}s from token attributes or retrieving from
  * another source).
  *
- * @author Josh Cummings
- * @author Jerome Wacongne &lt;ch4mp@c4-soft.com&gt;
+ * Josh Cummings Jerome Wacongne &lt;ch4mp@c4-soft.com&gt;
+ *
  * @since 5.2
  * @see ReactiveAuthenticationManager
  */

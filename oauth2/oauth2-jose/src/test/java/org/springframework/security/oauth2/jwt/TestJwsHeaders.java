@@ -23,7 +23,7 @@ import java.util.Map;
 import org.springframework.security.oauth2.jose.jws.SignatureAlgorithm;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
  */
 public final class TestJwsHeaders {
 

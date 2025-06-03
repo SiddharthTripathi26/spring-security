@@ -35,7 +35,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @ExtendWith(SpringExtension.class)
 public class AuthenticationConfigurationPublishTests {

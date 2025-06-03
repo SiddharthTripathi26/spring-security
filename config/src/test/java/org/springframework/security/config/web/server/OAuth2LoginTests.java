@@ -115,8 +115,8 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 5.1
  */
 @ExtendWith(SpringTestContextExtension.class)

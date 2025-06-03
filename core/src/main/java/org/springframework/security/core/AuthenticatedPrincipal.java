@@ -30,7 +30,8 @@ import org.springframework.security.authentication.AuthenticationManager;
  * This interface allows implementors to expose specific attributes of their custom
  * representation of <code>Principal</code> in a generic way.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see Authentication#getPrincipal()
  * @see org.springframework.security.core.userdetails.UserDetails

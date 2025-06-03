@@ -32,7 +32,8 @@ import com.fasterxml.jackson.databind.node.ArrayNode;
 /**
  * Custom deserializer for {@link UnmodifiableSetMixin}.
  *
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  * @see UnmodifiableSetMixin
  */

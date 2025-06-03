@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
  * value of the HTTP parameter matches the pattern, then the result will be ALLOW-FROM
  * &lt;paramter-value&gt;.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 3.2
  * @deprecated ALLOW-FROM is an obsolete directive that no longer works in modern
  * browsers. Instead use Content-Security-Policy with the <a href=

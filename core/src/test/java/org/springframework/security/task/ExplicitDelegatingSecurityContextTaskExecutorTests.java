@@ -30,7 +30,8 @@ import org.springframework.security.core.context.SecurityContext;
  * Tests using an explicit {@link SecurityContext} on
  * {@link DelegatingSecurityContextExecutor}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  *
  */

@@ -34,8 +34,8 @@ import org.springframework.util.Assert;
  * If no {@code MessageExpressionConfigAttribute} is found, then {@code ACCESS_ABSTAIN} is
  * returned.
  *
- * @author Rob Winch
- * @author Daniel Bustamante Ospina
+ * Rob Winch Daniel Bustamante Ospina
+ *
  * @since 4.0
  * @deprecated Use
  * {@link org.springframework.security.messaging.access.intercept.MessageMatcherDelegatingAuthorizationManager}

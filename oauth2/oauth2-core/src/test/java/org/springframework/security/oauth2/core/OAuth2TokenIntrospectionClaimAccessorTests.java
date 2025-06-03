@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatNullPointerException;
 /**
  * Tests for {@link OAuth2TokenIntrospectionClaimAccessor}.
  *
- * @author David Kovac
+ * David Kovac
  */
 public class OAuth2TokenIntrospectionClaimAccessorTests {
 

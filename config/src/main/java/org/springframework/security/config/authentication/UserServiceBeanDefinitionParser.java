@@ -37,8 +37,7 @@ import org.springframework.util.StringUtils;
 import org.springframework.util.xml.DomUtils;
 
 /**
- * @author Luke Taylor
- * @author Ben Alex
+ * Luke Taylor Ben Alex
  */
 public class UserServiceBeanDefinitionParser extends AbstractUserDetailsServiceBeanDefinitionParser {
 

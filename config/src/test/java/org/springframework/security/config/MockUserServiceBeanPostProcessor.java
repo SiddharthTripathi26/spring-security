@@ -23,7 +23,7 @@ import org.springframework.beans.factory.config.BeanPostProcessor;
  * Test bean post processor which injects a message into a
  * PostProcessedMockUserDetailsService.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class MockUserServiceBeanPostProcessor implements BeanPostProcessor {
 

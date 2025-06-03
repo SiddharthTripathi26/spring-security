@@ -111,7 +111,8 @@ import org.springframework.util.Assert;
  * <a href="https://www.ietf.org/internet-drafts/draft-ietf-ldapbis-authmeth-19.txt">
  * draft -ietf-ldapbis-authmeth-19.txt</a>.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @see BindAuthenticator
  * @see DefaultLdapAuthoritiesPopulator
  */

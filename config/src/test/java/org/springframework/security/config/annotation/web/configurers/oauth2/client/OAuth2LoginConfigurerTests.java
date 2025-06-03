@@ -117,8 +117,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link OAuth2LoginConfigurer}.
  *
- * @author Kazuki Shimizu
- * @author Joe Grandja
+ * Kazuki Shimizu Joe Grandja
+ *
  * @since 5.0.1
  */
 @ExtendWith(SpringTestContextExtension.class)

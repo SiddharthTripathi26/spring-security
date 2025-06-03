@@ -24,7 +24,7 @@ import org.springframework.security.web.context.SecurityContextRepository
  * A Kotlin DSL to configure [HttpSecurity] security context using idiomatic Kotlin code.
  *
  * @property securityContextRepository the [SecurityContextRepository] used for persisting [org.springframework.security.core.context.SecurityContext] between requests
- * @author Norbert Nowak
+ *  Norbert Nowak
  * @since 5.7
  */
 @SecurityMarker

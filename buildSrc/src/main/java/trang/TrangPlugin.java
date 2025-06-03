@@ -5,7 +5,7 @@ import org.gradle.api.Project;
 
 /**
  * Used for converting .rnc files to .xsd files.
- * @author Rob Winch
+ *  Rob Winch
  */
 public class TrangPlugin implements Plugin<Project> {
 	@Override

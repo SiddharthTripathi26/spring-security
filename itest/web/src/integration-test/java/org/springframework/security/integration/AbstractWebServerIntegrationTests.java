@@ -32,7 +32,7 @@ import static org.springframework.security.test.web.servlet.setup.SecurityMockMv
  * to return a list of context file names which is passed to the
  * <tt>ContextLoaderListener</tt> when starting up the webapp.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public abstract class AbstractWebServerIntegrationTests {
 

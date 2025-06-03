@@ -59,8 +59,8 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link DefaultOAuth2UserService}.
  *
- * @author Joe Grandja
- * @author Eddú Meléndez
+ * Joe Grandja
+ *
  */
 public class DefaultOAuth2UserServiceTests {
 

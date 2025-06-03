@@ -38,7 +38,8 @@ import org.springframework.security.saml2.provider.service.registration.Saml2Mes
  *     mapper.registerModule(new Saml2Jackson2Module());
  * </pre>
  *
- * @author Ulrich Grave
+ * Ulrich Grave
+ *
  * @since 5.7
  * @see Saml2Jackson2Module
  * @see SecurityJackson2Modules

@@ -46,9 +46,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * <a href="https://tools.ietf.org/html/rfc8414#section-3">Authorization Server
  * Metadata</a> based on provided issuer.
  *
- * @author Rob Winch
- * @author Josh Cummings
- * @author Rafiullah Hamedy
+ * Rob Winch Josh Cummings Rafiullah Hamedy
+ *
  * @since 5.1
  */
 public final class ClientRegistrations {

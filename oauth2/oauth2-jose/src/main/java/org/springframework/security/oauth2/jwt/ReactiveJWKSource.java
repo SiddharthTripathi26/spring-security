@@ -25,7 +25,8 @@ import reactor.core.publisher.Mono;
 /**
  * A reactive version of {@link com.nimbusds.jose.jwk.source.JWKSource}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 interface ReactiveJWKSource {

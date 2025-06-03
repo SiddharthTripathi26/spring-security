@@ -38,7 +38,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link OAuth2UserRequestEntityConverter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2UserRequestEntityConverterTests {
 

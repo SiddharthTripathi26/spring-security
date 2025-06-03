@@ -58,9 +58,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link AspectJMethodSecurityInterceptor}.
  *
- * @author Ben Alex
- * @author Luke Taylor
- * @author Rob Winch
+ * Ben Alex Luke Taylor Rob Winch
  */
 public class AspectJMethodSecurityInterceptorTests {
 

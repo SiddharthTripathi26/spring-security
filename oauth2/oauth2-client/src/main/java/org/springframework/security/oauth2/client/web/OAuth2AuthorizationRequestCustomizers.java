@@ -33,7 +33,8 @@ import org.springframework.security.oauth2.core.endpoint.PkceParameterNames;
  * A factory of customizers that customize the {@link OAuth2AuthorizationRequest OAuth 2.0
  * Authorization Request} via the {@link OAuth2AuthorizationRequest.Builder}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.7
  * @see OAuth2AuthorizationRequest.Builder
  * @see DefaultOAuth2AuthorizationRequestResolver#setAuthorizationRequestCustomizer(Consumer)

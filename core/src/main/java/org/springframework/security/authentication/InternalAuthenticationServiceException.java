@@ -32,7 +32,7 @@ package org.springframework.security.authentication;
  * validating an OIDC response from an OIDC provider.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class InternalAuthenticationServiceException extends AuthenticationServiceException {

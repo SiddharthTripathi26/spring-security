@@ -26,7 +26,8 @@ import org.springframework.util.MimeType;
 /**
  * Default implementation of {@link PayloadExchange}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class DefaultPayloadExchange implements PayloadExchange {

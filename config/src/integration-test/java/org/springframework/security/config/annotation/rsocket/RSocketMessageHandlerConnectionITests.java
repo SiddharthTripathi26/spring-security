@@ -53,11 +53,9 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Rob Winch
- * @author Luis Felipe Vega
- * @author Jesús Ascama Arias
- * @author Manuel Tejeda
- * @author Ebert Toribio
+ * Rob Winch Luis Felipe Vega
+ *
+ * Manuel Tejeda Ebert Toribio
  */
 @ContextConfiguration
 @ExtendWith(SpringExtension.class)

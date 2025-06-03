@@ -39,8 +39,8 @@ import org.springframework.security.oauth2.core.OAuth2AuthenticatedPrincipal;
  * {@link OAuth2AuthenticatedPrincipal} which is associated to an {@link Authentication}
  * object and may be accessed via {@link Authentication#getPrincipal()}.
  *
- * @author Joe Grandja
- * @author Eddú Meléndez
+ * Joe Grandja
+ *
  * @since 5.0
  * @see DefaultOAuth2User
  * @see OAuth2AuthenticatedPrincipal

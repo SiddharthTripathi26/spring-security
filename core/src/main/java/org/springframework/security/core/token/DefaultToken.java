@@ -23,7 +23,8 @@ import org.springframework.util.Assert;
 /**
  * The default implementation of {@link Token}.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0.1
  */
 public class DefaultToken implements Token {

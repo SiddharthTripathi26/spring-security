@@ -46,7 +46,8 @@ import org.springframework.context.annotation.Import;
  * }
  * </pre>
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.8
  */
 @Retention(RetentionPolicy.RUNTIME)

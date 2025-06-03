@@ -32,7 +32,8 @@ import static org.springframework.core.annotation.MergedAnnotations.SearchStrate
  * {@link TestRuntimeHintsRegistrar} implementation that register runtime hints for
  * {@link WithSecurityContext#factory()} classes.
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
+ *
  * @since 6.0
  */
 class WithSecurityContextTestRuntimeHints implements TestRuntimeHintsRegistrar {

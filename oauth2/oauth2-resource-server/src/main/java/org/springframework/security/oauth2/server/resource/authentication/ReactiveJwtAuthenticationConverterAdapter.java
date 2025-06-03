@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * A reactive {@link Converter} for adapting a non-blocking imperative {@link Converter}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1.1
  */
 public class ReactiveJwtAuthenticationConverterAdapter implements Converter<Jwt, Mono<AbstractAuthenticationToken>> {

@@ -20,7 +20,8 @@ package org.springframework.security.oauth2.server.resource;
  * Standard error codes defined by the OAuth 2.0 Authorization Framework: Bearer Token
  * Usage.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.1
  * @see <a href="https://tools.ietf.org/html/rfc6750#section-3.1" target="_blank">RFC 6750
  * Section 3.1: Error Codes</a>

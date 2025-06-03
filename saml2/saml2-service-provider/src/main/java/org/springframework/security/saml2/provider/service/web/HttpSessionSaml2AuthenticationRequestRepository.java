@@ -27,7 +27,8 @@ import org.springframework.security.saml2.provider.service.authentication.Abstra
  * {@link HttpSession} to store and retrieve the
  * {@link AbstractSaml2AuthenticationRequest}
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 5.6
  */
 public class HttpSessionSaml2AuthenticationRequestRepository

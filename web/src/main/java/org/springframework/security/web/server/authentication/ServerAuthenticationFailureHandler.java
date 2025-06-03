@@ -24,7 +24,8 @@ import org.springframework.security.web.server.WebFilterExchange;
 /**
  * Handles authentication failure
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public interface ServerAuthenticationFailureHandler {

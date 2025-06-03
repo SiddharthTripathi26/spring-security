@@ -17,7 +17,7 @@
 package org.springframework.security.web.authentication.rememberme;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class CookieTheftException extends RememberMeAuthenticationException {
 

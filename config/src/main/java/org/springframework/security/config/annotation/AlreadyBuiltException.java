@@ -19,7 +19,8 @@ package org.springframework.security.config.annotation;
 /**
  * Thrown when {@link AbstractSecurityBuilder#build()} is two or more times.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public class AlreadyBuiltException extends IllegalStateException {

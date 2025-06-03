@@ -28,7 +28,7 @@ import org.springframework.util.Assert;
 /**
  * An immutable default implementation of <code>AccessControlEntry</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AccessControlEntryImpl implements AccessControlEntry, AuditableAccessControlEntry {
 

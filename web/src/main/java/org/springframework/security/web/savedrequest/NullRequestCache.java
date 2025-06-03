@@ -23,7 +23,8 @@ import jakarta.servlet.http.HttpServletResponse;
  * Null implementation of <tt>RequestCache</tt>. Typically used when creation of a session
  * is not desired.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class NullRequestCache implements RequestCache {

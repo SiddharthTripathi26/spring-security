@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link ReactiveJwtAuthenticationConverterAdapter}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class ReactiveJwtAuthenticationConverterAdapterTests {
 

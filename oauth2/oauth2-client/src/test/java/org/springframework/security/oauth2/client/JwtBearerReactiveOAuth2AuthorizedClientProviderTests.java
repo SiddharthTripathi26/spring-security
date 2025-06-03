@@ -54,7 +54,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link JwtBearerReactiveOAuth2AuthorizedClientProvider}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
  */
 public class JwtBearerReactiveOAuth2AuthorizedClientProviderTests {
 

@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link org.springframework.security.util.StringSplitUtils}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class DigestAuthUtilsTests {
 

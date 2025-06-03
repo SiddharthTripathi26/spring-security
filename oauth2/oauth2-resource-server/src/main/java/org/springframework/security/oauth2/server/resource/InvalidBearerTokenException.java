@@ -21,7 +21,8 @@ import org.springframework.security.oauth2.core.OAuth2AuthenticationException;
 /**
  * An {@link OAuth2AuthenticationException} that indicates an invalid bearer token.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.3
  */
 public class InvalidBearerTokenException extends OAuth2AuthenticationException {

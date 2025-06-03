@@ -64,8 +64,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 /**
  * Tests for {@link SecurityContextConfigurer}
  *
- * @author Rob Winch
- * @author Eleftheria Stein
+ * Rob Winch Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class SecurityContextConfigurerTests {

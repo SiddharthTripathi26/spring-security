@@ -33,7 +33,8 @@ import org.springframework.security.web.FilterInvocation;
  * may be nice to allow users to augment expressions and queries
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1
  */
 abstract class AbstractVariableEvaluationContextPostProcessor

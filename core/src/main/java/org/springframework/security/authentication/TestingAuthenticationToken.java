@@ -27,7 +27,7 @@ import org.springframework.security.core.authority.AuthorityUtils;
  * <p>
  * The corresponding authentication provider is {@link TestingAuthenticationProvider}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class TestingAuthenticationToken extends AbstractAuthenticationToken {
 

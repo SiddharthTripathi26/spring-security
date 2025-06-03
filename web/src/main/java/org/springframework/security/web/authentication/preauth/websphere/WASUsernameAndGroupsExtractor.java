@@ -24,7 +24,8 @@ import java.util.List;
  * <p>
  * Only for internal use.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0.0
  */
 interface WASUsernameAndGroupsExtractor {

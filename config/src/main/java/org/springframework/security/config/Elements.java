@@ -19,8 +19,7 @@ package org.springframework.security.config;
 /**
  * Contains all the element names used by Spring Security 3 namespace support.
  *
- * @author Ben Alex
- * @author Evgeniy Cheban
+ * Ben Alex Evgeniy Cheban
  */
 public abstract class Elements {
 

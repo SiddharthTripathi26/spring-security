@@ -45,7 +45,8 @@ import org.springframework.util.xml.DomUtils;
  * Allows for convenient creation of a {@link FilterInvocationSecurityMetadataSource} bean
  * for use with a FilterSecurityInterceptor.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @deprecated Use `use-authorization-manager` property instead
  */
 @Deprecated

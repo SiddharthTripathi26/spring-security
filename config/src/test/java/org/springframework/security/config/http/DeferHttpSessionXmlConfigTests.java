@@ -34,7 +34,7 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class DeferHttpSessionXmlConfigTests {

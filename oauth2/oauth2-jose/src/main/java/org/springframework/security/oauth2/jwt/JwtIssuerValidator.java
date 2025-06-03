@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
 /**
  * Validates the "iss" claim in a {@link Jwt}, that is matches a configured value
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public final class JwtIssuerValidator implements OAuth2TokenValidator<Jwt> {

@@ -44,7 +44,8 @@ import static org.mockito.Mockito.verify;
  * Test An implementation of {@link TaskScheduler} invoking it whenever the trigger
  * indicates a next execution time.
  *
- * @author Richard Valdivieso
+ * Richard Valdivieso
+ *
  * @since 5.1
  */
 public class DelegatingSecurityContextTaskSchedulerTests {

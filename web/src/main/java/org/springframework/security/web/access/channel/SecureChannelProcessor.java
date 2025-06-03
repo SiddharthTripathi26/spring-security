@@ -38,7 +38,7 @@ import org.springframework.util.Assert;
  * <p>
  * The default <code>secureKeyword</code> is <code>REQUIRES_SECURE_CHANNEL</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SecureChannelProcessor implements InitializingBean, ChannelProcessor {
 

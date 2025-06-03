@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link PermissionsPolicyHeaderWriter}.
  *
- * @author Christophe Gilles
+ * Christophe Gilles
  */
 public class PermissionsPolicyHeaderWriterTests {
 

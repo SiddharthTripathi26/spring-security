@@ -32,7 +32,8 @@ import org.springframework.security.core.Authentication;
  * exception. <tt>LogoutHandler</tt> implementations expect to be invoked to perform
  * necessary cleanup, so should not throw exceptions.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public interface LogoutSuccessHandler {

@@ -34,8 +34,7 @@ import org.springframework.util.Assert;
  * An {@link AuthenticationProvider} implementation that retrieves user details from a
  * {@link UserDetailsService}.
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
  */
 public class DaoAuthenticationProvider extends AbstractUserDetailsAuthenticationProvider {
 

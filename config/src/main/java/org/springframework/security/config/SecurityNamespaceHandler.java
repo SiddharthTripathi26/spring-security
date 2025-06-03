@@ -56,9 +56,8 @@ import org.springframework.util.ClassUtils;
  * Parses elements from the "security" namespace
  * (http://www.springframework.org/schema/security).
  *
- * @author Luke Taylor
- * @author Ben Alex
- * @author Rob Winch
+ * Luke Taylor Ben Alex Rob Winch
+ *
  * @since 2.0
  */
 public final class SecurityNamespaceHandler implements NamespaceHandler {

@@ -22,8 +22,8 @@ import java.util.Base64;
  * A StringKeyGenerator that generates base64-encoded String keys. Delegates to a
  * {@link BytesKeyGenerator} for the actual key generation.
  *
- * @author Joe Grandja
- * @author Rob Winch
+ * Joe Grandja Rob Winch
+ *
  * @since 5.0
  */
 public class Base64StringKeyGenerator implements StringKeyGenerator {

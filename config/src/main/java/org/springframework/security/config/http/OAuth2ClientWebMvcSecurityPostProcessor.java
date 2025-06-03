@@ -35,7 +35,8 @@ import org.springframework.security.oauth2.client.web.method.annotation.OAuth2Au
 import org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.4
  */
 final class OAuth2ClientWebMvcSecurityPostProcessor implements BeanDefinitionRegistryPostProcessor, BeanFactoryAware {

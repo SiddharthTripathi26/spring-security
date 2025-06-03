@@ -29,7 +29,8 @@ import org.springframework.util.Assert;
 /**
  * An adapter of {@link InvalidSessionStrategy} to {@link AccessDeniedHandler}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class InvalidSessionAccessDeniedHandler implements AccessDeniedHandler {

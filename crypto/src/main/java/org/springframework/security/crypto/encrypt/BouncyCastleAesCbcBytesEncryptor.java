@@ -32,7 +32,7 @@ import org.springframework.security.crypto.util.EncodingUtils;
  * that uses Bouncy Castle instead of JCE. The algorithm is equivalent to
  * "AES/CBC/PKCS5Padding".
  *
- * @author William Tran
+ * William Tran
  */
 public class BouncyCastleAesCbcBytesEncryptor extends BouncyCastleAesBytesEncryptor {
 

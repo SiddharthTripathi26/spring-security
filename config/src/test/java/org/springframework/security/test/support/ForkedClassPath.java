@@ -29,7 +29,8 @@ import org.junit.jupiter.api.extension.ExtendWith;
  * {@link ClassPathExclusions} or {@link ClassPathOverrides} are needed, but just a copy
  * of the classpath.
  *
- * @author Christoph Dreis
+ * Christoph Dreis
+ *
  * @since 2.4.0
  */
 @Retention(RetentionPolicy.RUNTIME)

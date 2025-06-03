@@ -31,7 +31,8 @@ import org.springframework.util.MultiValueMap;
  * {@link RequestEntity} representation of an OAuth 2.0 Access Token Request for the
  * Authorization Code Grant.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see AbstractOAuth2AuthorizationGrantRequestEntityConverter
  * @see OAuth2AuthorizationCodeGrantRequest

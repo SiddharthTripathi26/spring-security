@@ -47,7 +47,8 @@ import org.springframework.util.StringUtils;
  * A {@link MethodInterceptor} which filters a reactive method argument by evaluating an
  * expression from the {@link PreFilter} annotation.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 public final class PreFilterAuthorizationReactiveMethodInterceptor

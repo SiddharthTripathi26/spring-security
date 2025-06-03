@@ -28,7 +28,8 @@ import org.springframework.web.util.pattern.PathPattern;
 /**
  * Provides factory methods for creating common {@link ServerWebExchangeMatcher}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public abstract class ServerWebExchangeMatchers {

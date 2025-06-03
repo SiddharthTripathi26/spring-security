@@ -34,7 +34,8 @@ import org.springframework.util.StringUtils;
 /**
  * Defines the {@link RequestMatcher} types supported by the namespace.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public enum MatcherType {

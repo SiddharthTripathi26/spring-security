@@ -35,7 +35,8 @@ import org.springframework.util.Assert;
  * the End-User ({@code Principal}) granted authorization to so that it can access it's
  * protected resources at the UserInfo Endpoint.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AbstractAuthenticationToken
  * @see OAuth2User

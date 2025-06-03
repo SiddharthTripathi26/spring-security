@@ -21,7 +21,7 @@ import org.springframework.security.core.Authentication;
 /**
  * Evaluates <code>Authentication</code> tokens
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AuthenticationTrustResolver {
 

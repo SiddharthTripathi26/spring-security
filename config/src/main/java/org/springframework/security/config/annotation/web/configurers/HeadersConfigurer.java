@@ -67,13 +67,10 @@ import org.springframework.util.Assert;
  * X-XSS-Protection: 0
  * </pre>
  *
- * @author Rob Winch
- * @author Tim Ysewyn
- * @author Joe Grandja
- * @author Eddú Meléndez
- * @author Vedran Pavic
- * @author Ankur Pathak
- * @author Daniel Garnier-Moiroux
+ * Rob Winch Tim Ysewyn Joe Grandja
+ *
+ * Vedran Pavic Ankur Pathak Daniel Garnier-Moiroux
+ *
  * @since 3.2
  */
 public class HeadersConfigurer<H extends HttpSecurityBuilder<H>>

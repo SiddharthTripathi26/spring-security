@@ -28,7 +28,8 @@ import org.springframework.security.core.Authentication;
  * Annotation that is used to resolve {@link Authentication#getPrincipal()} to a method
  * argument.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  *
  * See: <a href=

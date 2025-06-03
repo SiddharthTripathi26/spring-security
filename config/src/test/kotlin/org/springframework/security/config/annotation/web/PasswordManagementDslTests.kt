@@ -32,7 +32,7 @@ import org.springframework.test.web.servlet.get
 /**
  * Tests for [PasswordManagementDsl].
  *
- * @author Evgeniy Cheban
+ *  Evgeniy Cheban
  */
 @ExtendWith(SpringTestContextExtension::class)
 class PasswordManagementDslTests {

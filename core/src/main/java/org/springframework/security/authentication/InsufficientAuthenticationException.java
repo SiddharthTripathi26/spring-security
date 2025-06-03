@@ -29,7 +29,7 @@ import org.springframework.security.core.AuthenticationException;
  * {@code AuthenticationEntryPoint} to be called, allowing the principal to authenticate
  * with a stronger level of authentication.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class InsufficientAuthenticationException extends AuthenticationException {
 

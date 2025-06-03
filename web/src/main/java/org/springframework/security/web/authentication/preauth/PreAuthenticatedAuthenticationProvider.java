@@ -44,7 +44,8 @@ import org.springframework.util.Assert;
  * they should already be pre-authenticated. However, the AuthenticationUserDetailsService
  * implementation may still throw a UsernameNotFoundException, for example.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public class PreAuthenticatedAuthenticationProvider implements AuthenticationProvider, InitializingBean, Ordered {

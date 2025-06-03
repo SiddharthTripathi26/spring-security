@@ -30,7 +30,8 @@ import org.springframework.web.server.WebFilter;
  * A {@link SecurityWebFilterChain} that leverages a {@link ServerWebExchangeMatcher} to
  * determine which {@link WebFilter} to execute.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class MatcherSecurityWebFilterChain implements SecurityWebFilterChain {

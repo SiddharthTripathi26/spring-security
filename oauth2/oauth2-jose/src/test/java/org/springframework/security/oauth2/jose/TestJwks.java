@@ -29,7 +29,7 @@ import com.nimbusds.jose.jwk.OctetSequenceKey;
 import com.nimbusds.jose.jwk.RSAKey;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
  */
 public final class TestJwks {
 

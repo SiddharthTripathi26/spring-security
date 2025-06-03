@@ -25,7 +25,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Success handler that continues the filter chain after authentication success.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class WebFilterChainServerAuthenticationSuccessHandler implements ServerAuthenticationSuccessHandler {

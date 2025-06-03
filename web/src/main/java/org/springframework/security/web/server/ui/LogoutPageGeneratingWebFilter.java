@@ -36,7 +36,8 @@ import org.springframework.web.server.WebFilterChain;
 /**
  * Generates a default log out page.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class LogoutPageGeneratingWebFilter implements WebFilter {

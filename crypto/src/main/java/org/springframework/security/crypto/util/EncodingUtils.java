@@ -21,7 +21,7 @@ package org.springframework.security.crypto.util;
  * <p>
  * For internal use only.
  *
- * @author Keith Donald
+ * Keith Donald
  */
 public final class EncodingUtils {
 

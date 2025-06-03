@@ -28,7 +28,8 @@ import org.springframework.security.authentication.event.AbstractAuthenticationF
 /**
  * ApplicationListener which collects events for use in test assertions
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public class CollectingAppListener implements ApplicationListener {

@@ -19,7 +19,8 @@ package org.springframework.security.saml2.provider.service.registration;
 /**
  * A repository for {@link RelyingPartyRegistration}s
  *
- * @author Filip Hanik
+ * Filip Hanik
+ *
  * @since 5.2
  */
 public interface RelyingPartyRegistrationRepository {

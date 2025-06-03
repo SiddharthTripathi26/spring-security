@@ -51,8 +51,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link AuthorizedClientServiceReactiveOAuth2AuthorizedClientManager}.
  *
- * @author Ankur Pathak
- * @author Phil Clay
+ * Ankur Pathak Phil Clay
  */
 public class AuthorizedClientServiceReactiveOAuth2AuthorizedClientManagerTests {
 

@@ -29,8 +29,7 @@ import org.springframework.util.StringUtils;
 /**
  * Parses the Spring Security Xsd Document
  *
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  */
 public class SpringSecurityXsdParser {
 

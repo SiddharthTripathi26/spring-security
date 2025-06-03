@@ -26,8 +26,8 @@ import org.springframework.util.Assert;
  * A {@link ReactiveAuthenticationManager} that uses a {@link ReactiveUserDetailsService}
  * to validate the provided username and password.
  *
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class UserDetailsRepositoryReactiveAuthenticationManager

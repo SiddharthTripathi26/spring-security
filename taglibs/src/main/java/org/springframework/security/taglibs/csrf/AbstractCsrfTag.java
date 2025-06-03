@@ -26,7 +26,8 @@ import org.springframework.security.web.csrf.CsrfToken;
 /**
  * An abstract tag for handling CSRF operations.
  *
- * @author Nick Williams
+ * Nick Williams
+ *
  * @since 3.2.2
  */
 abstract class AbstractCsrfTag extends TagSupport {

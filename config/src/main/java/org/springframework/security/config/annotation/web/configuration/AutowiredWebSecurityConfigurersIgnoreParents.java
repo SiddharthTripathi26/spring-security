@@ -34,7 +34,7 @@ import org.springframework.util.Assert;
  * A class used to get all the {@link WebSecurityConfigurer} instances from the current
  * {@link ApplicationContext} but ignoring the parent.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 public final class AutowiredWebSecurityConfigurersIgnoreParents {
 

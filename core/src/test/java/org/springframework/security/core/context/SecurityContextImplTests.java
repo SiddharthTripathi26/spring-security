@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests {@link SecurityContextImpl}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SecurityContextImplTests {
 

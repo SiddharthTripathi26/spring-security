@@ -27,7 +27,7 @@ import org.springframework.security.web.RedirectStrategy
  * A Kotlin DSL to configure the Authorization Server's Authorization Endpoint using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property baseUri the base URI used for authorization requests.
  * @property authorizationRequestResolver the resolver used for resolving [OAuth2AuthorizationRequest]'s.

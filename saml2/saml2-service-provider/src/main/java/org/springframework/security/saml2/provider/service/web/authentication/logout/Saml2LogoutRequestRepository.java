@@ -31,7 +31,8 @@ import org.springframework.security.saml2.provider.service.authentication.logout
  * {@code OpenSamlLogoutResponseHandler} for resolving the Logout Request associated with
  * that Logout Response.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see Saml2LogoutRequest
  * @see HttpSessionLogoutRequestRepository

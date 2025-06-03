@@ -58,8 +58,8 @@ import org.springframework.security.web.context.AbstractSecurityWebApplicationIn
  * exposing it as a {@link Configuration} or exposing a {@link WebSecurityCustomizer}
  * bean. This configuration is imported when using {@link EnableWebSecurity}.
  *
- * @author Rob Winch
- * @author Keesun Baik
+ * Rob Winch Keesun Baik
+ *
  * @since 3.2
  * @see EnableWebSecurity
  * @see WebSecurity
@@ -206,7 +206,8 @@ public class WebSecurityConfiguration implements ImportAware, BeanClassLoaderAwa
 	 * {@link AnnotationUtils#findAnnotation(Class, Class)} to look on super class
 	 * instances for the {@link Order} annotation.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	private static class AnnotationAwareOrderComparator extends OrderComparator {

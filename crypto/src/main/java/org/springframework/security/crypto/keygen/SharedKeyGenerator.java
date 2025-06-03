@@ -19,9 +19,7 @@ package org.springframework.security.crypto.keygen;
 /**
  * Key generator that simply returns the same key every time.
  *
- * @author Keith Donald
- * @author Annabelle Donald
- * @author Corgan Donald
+ * Keith Donald Annabelle Donald Corgan Donald
  */
 final class SharedKeyGenerator implements BytesKeyGenerator {
 

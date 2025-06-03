@@ -48,7 +48,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link RefreshTokenReactiveOAuth2AuthorizedClientProvider}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class RefreshTokenReactiveOAuth2AuthorizedClientProviderTests {
 

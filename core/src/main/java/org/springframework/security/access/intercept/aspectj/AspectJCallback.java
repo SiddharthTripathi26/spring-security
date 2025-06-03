@@ -21,7 +21,8 @@ package org.springframework.security.access.intercept.aspectj;
  * processing to continue. Typically implemented in the <code>around()</code> advice as a
  * simple <code>return proceed();</code> statement.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated This class will be removed from the public API. Please either use
  * `spring-security-aspects`, Spring Security's method security support or create your own
  * class that uses Spring AOP annotations.

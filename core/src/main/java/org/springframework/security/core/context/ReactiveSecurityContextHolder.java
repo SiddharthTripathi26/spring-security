@@ -26,7 +26,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Allows getting and setting the Spring {@link SecurityContext} into a {@link Context}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public final class ReactiveSecurityContextHolder {

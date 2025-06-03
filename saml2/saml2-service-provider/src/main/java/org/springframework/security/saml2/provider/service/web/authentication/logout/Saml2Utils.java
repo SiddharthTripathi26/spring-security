@@ -32,7 +32,7 @@ import org.springframework.security.saml2.Saml2Exception;
  *
  * For internal use only.
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 final class Saml2Utils {
 

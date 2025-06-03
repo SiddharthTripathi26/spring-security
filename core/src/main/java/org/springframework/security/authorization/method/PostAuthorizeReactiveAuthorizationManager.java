@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * has access to the returned object from the {@link MethodInvocation} by evaluating an
  * expression from the {@link PostAuthorize} annotation.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 public final class PostAuthorizeReactiveAuthorizationManager

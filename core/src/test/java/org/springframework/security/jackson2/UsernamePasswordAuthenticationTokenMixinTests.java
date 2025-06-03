@@ -34,9 +34,8 @@ import org.springframework.security.core.userdetails.User;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Jitendra Singh
- * @author Greg Turnquist
- * @author Onur Kagan Ozcan
+ * Jitendra Singh Greg Turnquist Onur Kagan Ozcan
+ *
  * @since 4.2
  */
 public class UsernamePasswordAuthenticationTokenMixinTests extends AbstractMixinTests {

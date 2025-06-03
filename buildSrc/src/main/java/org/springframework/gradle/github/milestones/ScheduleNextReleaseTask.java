@@ -27,7 +27,7 @@ import org.gradle.api.tasks.TaskAction;
 import org.springframework.gradle.github.RepositoryRef;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class ScheduleNextReleaseTask extends DefaultTask {
 	@Input

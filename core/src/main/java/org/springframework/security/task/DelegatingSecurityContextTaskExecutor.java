@@ -26,7 +26,8 @@ import org.springframework.security.core.context.SecurityContextHolder;
  * An {@link TaskExecutor} which wraps each {@link Runnable} in a
  * {@link DelegatingSecurityContextRunnable}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public class DelegatingSecurityContextTaskExecutor extends DelegatingSecurityContextExecutor implements TaskExecutor {

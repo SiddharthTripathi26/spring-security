@@ -24,7 +24,7 @@ import org.springframework.security.access.prepost.PostAuthorize;
 /**
  * Abstract AspectJ aspect for adapting a {@link MethodInvocation}
  *
- * @author Josh Cummings
+ *  Josh Cummings
  * @since 5.8
  */
 abstract aspect AbstractMethodInterceptorAspect {

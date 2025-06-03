@@ -33,7 +33,8 @@ import org.springframework.web.context.ServletContextAware;
  * {@link WebInvocationPrivilegeEvaluator} based on a
  * {@link org.springframework.security.web.util.matcher.RequestMatcher} evaluation
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 5.5.5
  */
 public final class RequestMatcherDelegatingWebInvocationPrivilegeEvaluator

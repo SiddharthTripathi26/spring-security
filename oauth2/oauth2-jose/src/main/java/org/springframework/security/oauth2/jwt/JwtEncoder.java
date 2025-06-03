@@ -26,8 +26,8 @@ package org.springframework.security.oauth2.jwt;
  * (JWE) structure. Therefore, implementors are responsible for signing a JWS and/or
  * encrypting a JWE.
  *
- * @author Anoop Garlapati
- * @author Joe Grandja
+ * Anoop Garlapati Joe Grandja
+ *
  * @since 5.6
  * @see Jwt
  * @see JwtEncoderParameters

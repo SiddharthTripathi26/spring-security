@@ -24,7 +24,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Allows permissions to be pre-cached when using pre or post filtering with expressions
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public interface PermissionCacheOptimizer extends AopInfrastructureBean {

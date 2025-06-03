@@ -50,7 +50,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OpenSamlLogoutResponseResolver}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class OpenSamlLogoutResponseResolverTests {
 

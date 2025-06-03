@@ -33,7 +33,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Performs a redirect on authentication success. The default is to redirect to a saved
  * request if present and otherwise "/".
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class RedirectServerAuthenticationSuccessHandler implements ServerAuthenticationSuccessHandler {

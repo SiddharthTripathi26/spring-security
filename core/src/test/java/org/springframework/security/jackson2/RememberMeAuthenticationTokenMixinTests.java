@@ -33,7 +33,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  */
 public class RememberMeAuthenticationTokenMixinTests extends AbstractMixinTests {

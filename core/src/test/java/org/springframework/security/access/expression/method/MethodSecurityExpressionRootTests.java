@@ -36,7 +36,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link MethodSecurityExpressionRoot}
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class MethodSecurityExpressionRootTests {
 

@@ -23,7 +23,7 @@ import org.springframework.security.web.server.header.CrossOriginOpenerPolicySer
  * A Kotlin DSL to configure the [HttpSecurity] Cross-Origin-Opener-Policy header using
  * idiomatic Kotlin code.
  *
- * @author Marcus Da Coregio
+ *  Marcus Da Coregio
  * @since 5.7
  * @property policy the policy to be used in the response header.
  */

@@ -31,7 +31,8 @@ import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
  *     mapper.registerModule(new CoreJackson2Module());
  * </pre>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0.2
  * @see UnmodifiableListDeserializer
  * @see CoreJackson2Module

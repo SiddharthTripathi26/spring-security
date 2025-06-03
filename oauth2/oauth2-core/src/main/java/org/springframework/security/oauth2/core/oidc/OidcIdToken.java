@@ -35,7 +35,8 @@ import org.springframework.util.Assert;
  * The {@code OidcIdToken} is a security token that contains &quot;claims&quot; about the
  * authentication of an End-User by an Authorization Server.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AbstractOAuth2Token
  * @see IdTokenClaimAccessor
@@ -82,7 +83,8 @@ public class OidcIdToken extends AbstractOAuth2Token implements IdTokenClaimAcce
 	/**
 	 * A builder for {@link OidcIdToken}s
 	 *
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.3
 	 */
 	public static final class Builder {

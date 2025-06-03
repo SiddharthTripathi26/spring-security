@@ -26,7 +26,8 @@ import org.springframework.test.web.servlet.ResultHandler;
 /**
  * Security related {@link MockMvc} {@link ResultHandler}s
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
+ *
  * @since 5.6
  */
 public final class SecurityMockMvcResultHandlers {
@@ -46,7 +47,8 @@ public final class SecurityMockMvcResultHandlers {
 	 * A {@link ResultHandler} that copies the {@link SecurityContext} from
 	 * {@link TestSecurityContextHolder} to {@link SecurityContextHolder}
 	 *
-	 * @author Marcus da Coregio
+	 * Marcus da Coregio
+	 *
 	 * @since 5.6
 	 */
 	private static class ExportTestSecurityContextHandler implements ResultHandler {

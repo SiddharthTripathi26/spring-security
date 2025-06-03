@@ -24,7 +24,7 @@ import org.springframework.core.io.ClassPathResource;
 /**
  * Support for ensuring preparing the givens in {@link XsdDocumentedTests}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class XmlSupport {
 

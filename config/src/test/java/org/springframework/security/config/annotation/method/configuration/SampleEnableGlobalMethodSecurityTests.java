@@ -42,7 +42,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Demonstrate the samples
  *
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @ExtendWith(SpringTestContextExtension.class)

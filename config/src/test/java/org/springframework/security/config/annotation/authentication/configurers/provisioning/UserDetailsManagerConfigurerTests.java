@@ -29,8 +29,7 @@ import org.springframework.security.provisioning.InMemoryUserDetailsManager;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
- * @author Adolfo Eloy
+ * Rob Winch Adolfo Eloy
  */
 public class UserDetailsManagerConfigurerTests {
 

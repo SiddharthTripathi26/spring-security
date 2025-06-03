@@ -36,7 +36,8 @@ import org.springframework.util.ClassUtils;
  * Sets up the Reactor Context with the Authentication from the TestSecurityContextHolder
  * and then clears the Reactor Context at the end of the tests.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  * @see WithSecurityContextTestExecutionListener
  * @see org.springframework.security.test.context.annotation.SecurityTestExecutionListeners

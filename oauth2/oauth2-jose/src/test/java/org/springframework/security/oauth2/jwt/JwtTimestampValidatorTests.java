@@ -39,7 +39,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests verifying {@link JwtTimestampValidator}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class JwtTimestampValidatorTests {
 

@@ -25,7 +25,8 @@ import org.springframework.expression.EvaluationContext;
  * This API is intentionally kept package scope as it may evolve over time.
  * </p>
  *
- * @author Daniel Bustamante Ospina
+ * Daniel Bustamante Ospina
+ *
  * @since 5.2
  * @deprecated Since {@link MessageExpressionVoter} is deprecated, there is no more need
  * for this class

@@ -40,7 +40,8 @@ import org.springframework.web.method.support.ModelAndViewContainer;
  * }
  * </code> </pre>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class CsrfTokenArgumentResolver implements HandlerMethodArgumentResolver {

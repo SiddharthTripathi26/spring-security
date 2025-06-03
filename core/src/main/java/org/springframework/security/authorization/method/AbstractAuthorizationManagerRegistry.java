@@ -29,7 +29,7 @@ import org.springframework.security.authorization.AuthorizationManager;
 /**
  * For internal use only, as this contract is likely to change
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 abstract class AbstractAuthorizationManagerRegistry {
 

@@ -40,9 +40,9 @@ import static org.mockito.BDDMockito.given;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Rob Winch
- * @author Eddú Meléndez
- * @author Evgeniy Cheban
+ * Rob Winch
+ *
+ * Evgeniy Cheban
  */
 @ExtendWith(MockitoExtension.class)
 public class MvcRequestMatcherTests {

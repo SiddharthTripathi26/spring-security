@@ -42,7 +42,8 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for {@link DelegatingSecurityContextRepository}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public class DelegatingSecurityContextRepositoryTests {

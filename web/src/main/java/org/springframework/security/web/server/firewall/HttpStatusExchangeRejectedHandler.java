@@ -28,7 +28,8 @@ import org.springframework.web.server.ServerWebExchange;
  * A simple implementation of {@link ServerExchangeRejectedHandler} that sends an error
  * with configurable status code.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 6.4
  */
 public class HttpStatusExchangeRejectedHandler implements ServerExchangeRejectedHandler {

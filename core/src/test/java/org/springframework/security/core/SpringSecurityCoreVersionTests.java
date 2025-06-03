@@ -43,8 +43,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Checks that the embedded version information is up to date.
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
  */
 @ExtendWith(MockitoExtension.class)
 public class SpringSecurityCoreVersionTests {

@@ -43,7 +43,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Resolves the Authentication
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class AuthenticationPrincipalArgumentResolver extends HandlerMethodArgumentResolverSupport {

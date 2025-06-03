@@ -19,7 +19,8 @@ package org.springframework.security.web.util;
 /**
  * Interface for handlers extracting the cause out of a specific {@link Throwable} type.
  *
- * @author Andreas Senft
+ * Andreas Senft
+ *
  * @since 2.0
  * @see ThrowableAnalyzer
  */

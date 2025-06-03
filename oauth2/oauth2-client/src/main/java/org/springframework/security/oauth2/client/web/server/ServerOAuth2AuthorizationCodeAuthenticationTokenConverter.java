@@ -37,7 +37,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * {@link OAuth2AuthorizationCodeAuthenticationToken} that can be authenticated. The
  * converter does not validate any errors it only performs a conversion.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see org.springframework.security.web.server.authentication.AuthenticationWebFilter#setServerAuthenticationConverter(ServerAuthenticationConverter)
  */

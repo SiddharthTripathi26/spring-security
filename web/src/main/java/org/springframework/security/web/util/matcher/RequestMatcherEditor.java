@@ -26,7 +26,8 @@ import org.springframework.security.web.authentication.DelegatingAuthenticationE
  * This allows to use a String in a BeanDefinition instead of an (inner) bean if a
  * RequestMatcher is required, e.g. in {@link DelegatingAuthenticationEntryPoint}
  *
- * @author Mike Wiesner
+ * Mike Wiesner
+ *
  * @since 3.0.2
  */
 public class RequestMatcherEditor extends PropertyEditorSupport {

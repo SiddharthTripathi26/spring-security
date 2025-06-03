@@ -23,7 +23,7 @@ import org.springframework.security.core.AuthenticationException;
  * that supports the presented {@link org.springframework.security.core.Authentication}
  * object.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class ProviderNotFoundException extends AuthenticationException {
 

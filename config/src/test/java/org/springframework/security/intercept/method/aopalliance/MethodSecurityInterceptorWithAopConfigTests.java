@@ -31,8 +31,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for SEC-428 (and SEC-1204).
  *
- * @author Luke Taylor
- * @author Ben Alex
+ * Luke Taylor Ben Alex
  */
 public class MethodSecurityInterceptorWithAopConfigTests {
 

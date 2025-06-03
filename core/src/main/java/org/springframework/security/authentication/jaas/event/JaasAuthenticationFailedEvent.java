@@ -22,7 +22,7 @@ import org.springframework.security.core.Authentication;
  * Fired when LoginContext.login throws a LoginException, or if any other exception is
  * thrown during that time.
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class JaasAuthenticationFailedEvent extends JaasAuthenticationEvent {
 

@@ -56,8 +56,8 @@ import org.springframework.web.context.request.ServletRequestAttributes;
  * {@code HttpServletRequest}, {@code HttpServletResponse} and {@code Authentication} to
  * the Reactor {@code Context} so that it's accessible in every flow, if required.
  *
- * @author Joe Grandja
- * @author Roman Matiushchenko
+ * Joe Grandja Roman Matiushchenko
+ *
  * @since 5.2
  * @see OAuth2ImportSelector
  */

@@ -22,7 +22,8 @@ import org.opensaml.saml.saml2.metadata.EntityDescriptor;
  * A {@link RelyingPartyRegistration.AssertingPartyDetails} that contains
  * OpenSAML-specific members
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.7
  */
 public final class OpenSamlAssertingPartyDetails extends RelyingPartyRegistration.AssertingPartyDetails {

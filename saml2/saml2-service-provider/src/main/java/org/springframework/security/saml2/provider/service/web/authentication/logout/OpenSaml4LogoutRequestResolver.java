@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
  * A {@link Saml2LogoutRequestResolver} for resolving SAML 2.0 Logout Requests with
  * OpenSAML 4
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public final class OpenSaml4LogoutRequestResolver implements Saml2LogoutRequestResolver {

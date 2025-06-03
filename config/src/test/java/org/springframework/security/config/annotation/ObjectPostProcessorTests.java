@@ -25,8 +25,7 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.assertThatObject;
 
 /**
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  *
  */
 public class ObjectPostProcessorTests {

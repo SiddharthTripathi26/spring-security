@@ -23,7 +23,8 @@ import org.springframework.util.Assert;
 /**
  * Indicates a session ID was changed for the purposes of session fixation protection.
  *
- * @author Nicholas Williams
+ * Nicholas Williams
+ *
  * @since 3.2
  * @see SessionFixationProtectionStrategy
  */

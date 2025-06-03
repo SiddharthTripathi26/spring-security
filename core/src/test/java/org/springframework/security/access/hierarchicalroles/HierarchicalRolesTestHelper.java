@@ -27,7 +27,7 @@ import org.springframework.security.core.GrantedAuthority;
 /**
  * Test helper class for the hierarchical roles tests.
  *
- * @author Michael Mayr
+ * Michael Mayr
  */
 public abstract class HierarchicalRolesTestHelper {
 

@@ -38,8 +38,8 @@ import org.springframework.util.Assert;
  * An {@link AuthorizationManager} which delegates to a specific
  * {@link AuthorizationManager} based on a {@link RequestMatcher} evaluation.
  *
- * @author Evgeniy Cheban
- * @author Parikshit Dutta
+ * Evgeniy Cheban Parikshit Dutta
+ *
  * @since 5.5
  */
 public final class RequestMatcherDelegatingAuthorizationManager implements AuthorizationManager<HttpServletRequest> {

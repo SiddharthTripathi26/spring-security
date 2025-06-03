@@ -42,7 +42,8 @@ import org.springframework.util.Assert;
  * implement the {@link GrantedAuthoritiesContainer} interface for this implementation to
  * work.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public class PreAuthenticatedGrantedAuthoritiesUserDetailsService

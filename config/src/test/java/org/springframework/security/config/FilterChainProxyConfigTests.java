@@ -48,8 +48,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests {@link FilterChainProxy}.
  *
- * @author Carlos Sanchez
- * @author Ben Alex
+ * Carlos Sanchez Ben Alex
  */
 public class FilterChainProxyConfigTests {
 

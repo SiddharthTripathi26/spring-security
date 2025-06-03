@@ -40,7 +40,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * registration id from the request, querying a
  * {@link RelyingPartyRegistrationRepository}, and resolving any template values.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.4
  */
 public final class DefaultRelyingPartyRegistrationResolver

@@ -47,7 +47,7 @@ import static org.mockito.Mockito.mock;
  * {@link org.springframework.security.access.intercept.MethodInvocationPrivilegeEvaluator}
  * .
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class MethodInvocationPrivilegeEvaluatorTests {
 

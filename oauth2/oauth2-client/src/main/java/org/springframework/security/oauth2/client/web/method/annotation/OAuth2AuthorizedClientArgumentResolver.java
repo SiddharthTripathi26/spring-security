@@ -59,7 +59,8 @@ import org.springframework.web.method.support.ModelAndViewContainer;
  * }
  * </pre>
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see RegisteredOAuth2AuthorizedClient
  */

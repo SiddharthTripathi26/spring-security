@@ -27,7 +27,8 @@ import org.springframework.util.Assert;
  * An {@link Executor} which wraps each {@link Runnable} in a
  * {@link DelegatingSecurityContextRunnable}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public class DelegatingSecurityContextExecutor extends AbstractDelegatingSecurityContextSupport implements Executor {

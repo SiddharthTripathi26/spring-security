@@ -21,8 +21,8 @@ package org.springframework.security.oauth2.jwt;
  * Signature (JWS) and JSON Web Encryption (JWE) specifications that may be contained in
  * the JOSE Header of a JWT.
  *
- * @author Anoop Garlapati
- * @author Joe Grandja
+ * Anoop Garlapati Joe Grandja
+ *
  * @since 5.6
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7519#section-5">JWT JOSE
  * Header</a>

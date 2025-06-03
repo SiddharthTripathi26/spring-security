@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link CommonOAuth2Provider}.
  *
- * @author Phillip Webb
+ * Phillip Webb
  */
 public class CommonOAuth2ProviderTests {
 

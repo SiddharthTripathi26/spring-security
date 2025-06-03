@@ -61,7 +61,7 @@ import static org.mockito.Mockito.verifyNoInteractions;
 /**
  * Tests for {@link AuthorizationFilter}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 public class AuthorizationFilterTests {
 

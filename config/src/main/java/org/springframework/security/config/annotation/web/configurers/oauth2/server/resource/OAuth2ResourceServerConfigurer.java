@@ -135,9 +135,8 @@ import org.springframework.web.accept.HeaderContentNegotiationStrategy;
  * <li>{@link AuthenticationManager}</li>
  * </ul>
  *
- * @author Josh Cummings
- * @author Evgeniy Cheban
- * @author Jerome Wacongne &lt;ch4mp@c4-soft.com&gt;
+ * Josh Cummings Evgeniy Cheban Jerome Wacongne &lt;ch4mp@c4-soft.com&gt;
+ *
  * @since 5.1
  * @see BearerTokenAuthenticationFilter
  * @see JwtAuthenticationProvider

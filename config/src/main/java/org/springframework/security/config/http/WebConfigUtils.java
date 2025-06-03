@@ -24,8 +24,7 @@ import org.springframework.util.StringUtils;
  * Utility methods used internally by the Spring Security http namespace configuration
  * code.
  *
- * @author Luke Taylor
- * @author Ben Alex
+ * Luke Taylor Ben Alex
  */
 final class WebConfigUtils {
 

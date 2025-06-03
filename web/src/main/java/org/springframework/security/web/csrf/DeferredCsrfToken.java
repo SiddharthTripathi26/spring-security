@@ -19,8 +19,8 @@ package org.springframework.security.web.csrf;
 /**
  * An interface that allows delayed access to a {@link CsrfToken} that may be generated.
  *
- * @author Rob Winch
- * @author Steve Riesenberg
+ * Rob Winch Steve Riesenberg
+ *
  * @since 5.8
  */
 public interface DeferredCsrfToken {

@@ -29,7 +29,8 @@ import jakarta.servlet.http.HttpServletResponseWrapper;
  * Base class for response wrappers which encapsulate the logic for handling an event when
  * the {@link jakarta.servlet.http.HttpServletResponse} is committed.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0.2
  */
 public abstract class OnCommittedResponseWrapper extends HttpServletResponseWrapper {
@@ -259,7 +260,7 @@ public abstract class OnCommittedResponseWrapper extends HttpServletResponseWrap
 	 * the original {@link java.io.PrintWriter} to ensure that the behavior is as close to
 	 * the original {@link java.io.PrintWriter} as possible. See SEC-2039
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	private class SaveContextPrintWriter extends PrintWriter {
 
@@ -502,7 +503,7 @@ public abstract class OnCommittedResponseWrapper extends HttpServletResponseWrap
 	 * to the original {@link jakarta.servlet.ServletOutputStream} as possible. See
 	 * SEC-2039
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	private class SaveContextServletOutputStream extends ServletOutputStream {
 

@@ -27,8 +27,7 @@ import org.springframework.security.core.SpringSecurityCoreVersion;
 /**
  * A holder of selected HTTP details related to a web authentication request.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public class WebAuthenticationDetails implements Serializable {
 

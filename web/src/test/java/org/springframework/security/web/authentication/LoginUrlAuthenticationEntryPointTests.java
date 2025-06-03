@@ -32,8 +32,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link LoginUrlAuthenticationEntryPoint}.
  *
- * @author Ben Alex
- * @author colin sampaleanu
+ * Ben Alex colin sampaleanu
  */
 public class LoginUrlAuthenticationEntryPointTests {
 

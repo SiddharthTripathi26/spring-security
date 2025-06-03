@@ -33,7 +33,7 @@ import org.springframework.util.Assert;
 /**
  * Base class for the authenticator implementations.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public abstract class AbstractLdapAuthenticator implements LdapAuthenticator, InitializingBean, MessageSourceAware {
 

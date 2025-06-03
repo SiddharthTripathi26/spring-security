@@ -26,8 +26,7 @@ import org.springframework.jdbc.core.JdbcTemplate;
 /**
  * Tests {@link BasicLookupStrategy} with Acl Class type id not specified.
  *
- * @author Andrei Stefan
- * @author Paul Wheeler
+ * Andrei Stefan Paul Wheeler
  */
 public class BasicLookupStrategyTests extends AbstractBasicLookupStrategyTests {
 

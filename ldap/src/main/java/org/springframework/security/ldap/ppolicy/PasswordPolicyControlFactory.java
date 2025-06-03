@@ -22,8 +22,7 @@ import javax.naming.ldap.ControlFactory;
 /**
  * Transforms a control object to a PasswordPolicyResponseControl object, if appropriate.
  *
- * @author Stefan Zoerner
- * @author Luke Taylor
+ * Stefan Zoerner Luke Taylor
  */
 public class PasswordPolicyControlFactory extends ControlFactory {
 

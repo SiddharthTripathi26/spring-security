@@ -27,7 +27,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public class JwtIssuerValidatorTests {

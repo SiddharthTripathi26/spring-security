@@ -29,7 +29,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author TSARDD
+ * TSARDD
+ *
  * @since 18-okt-2007
  */
 public class PreAuthenticatedGrantedAuthoritiesUserDetailsServiceTests {

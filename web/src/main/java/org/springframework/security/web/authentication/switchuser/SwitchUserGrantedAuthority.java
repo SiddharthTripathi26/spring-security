@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * Stores the {@code Authentication} object of the original user to be used later when
  * 'exiting' from a user switch.
  *
- * @author Mark St.Godard
+ * Mark St.Godard
+ *
  * @see org.springframework.security.web.authentication.switchuser.SwitchUserFilter
  */
 public final class SwitchUserGrantedAuthority implements GrantedAuthority {

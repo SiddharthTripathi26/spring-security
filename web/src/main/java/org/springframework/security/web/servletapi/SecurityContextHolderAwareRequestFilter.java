@@ -63,11 +63,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * {@link Runnable}.</li>
  * </ul>
  *
- * @author Orlando Garcia Carmona
- * @author Ben Alex
- * @author Luke Taylor
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Orlando Garcia Carmona Ben Alex Luke Taylor Rob Winch
+ *
  */
 public class SecurityContextHolderAwareRequestFilter extends GenericFilterBean {
 

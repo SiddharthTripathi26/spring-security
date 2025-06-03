@@ -36,7 +36,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link OAuth2IntrospectionAuthenticatedPrincipal}
  *
- * @author David Kovac
+ * David Kovac
  */
 public class OAuth2IntrospectionAuthenticatedPrincipalTests {
 

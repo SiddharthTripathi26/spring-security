@@ -36,7 +36,8 @@ import org.springframework.util.StringUtils;
  * An implementation of an {@link OAuth2AuthorizedClientProvider} for the
  * {@link AuthorizationGrantType#PASSWORD password} grant.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClientProvider
  * @see DefaultPasswordTokenResponseClient

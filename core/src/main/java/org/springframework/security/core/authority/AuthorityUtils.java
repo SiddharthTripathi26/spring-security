@@ -32,7 +32,7 @@ import org.springframework.util.StringUtils;
  * <p>
  * Mainly intended for internal use.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public final class AuthorityUtils {
 

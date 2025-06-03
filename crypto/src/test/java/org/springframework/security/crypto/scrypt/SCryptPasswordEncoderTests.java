@@ -22,7 +22,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Shazin Sadakath
+ * Shazin Sadakath
  *
  */
 public class SCryptPasswordEncoderTests {

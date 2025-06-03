@@ -39,7 +39,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Ben Alex
+ * Ben Alex
  */
 public class SecuredAnnotationDrivenBeanDefinitionParserTests {
 

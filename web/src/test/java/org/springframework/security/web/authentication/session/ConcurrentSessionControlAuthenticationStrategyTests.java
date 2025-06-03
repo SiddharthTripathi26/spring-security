@@ -43,7 +43,7 @@ import static org.mockito.ArgumentMatchers.anyBoolean;
 import static org.mockito.BDDMockito.given;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @ExtendWith(MockitoExtension.class)

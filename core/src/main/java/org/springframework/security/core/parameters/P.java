@@ -27,8 +27,7 @@ import java.lang.annotation.Target;
  * specify parameter names. This is useful for interfaces prior to JDK 8 which cannot
  * contain the parameter names.
  *
- * @see AnnotationParameterNameDiscoverer
- * @author Rob Winch
+ * @see AnnotationParameterNameDiscoverer Rob Winch
  * @since 5.0
  */
 @Target(ElementType.PARAMETER)

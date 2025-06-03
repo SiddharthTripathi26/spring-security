@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
 /**
  * A {@link ReactiveAuthenticationManager} for Jwt tokens.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public final class JwtReactiveAuthenticationManager implements ReactiveAuthenticationManager {

@@ -32,8 +32,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link DefaultOAuth2User}.
  *
- * @author Vedran Pavic
- * @author Joe Grandja
+ * Vedran Pavic Joe Grandja
  */
 public class DefaultOAuth2UserTests {
 

@@ -25,8 +25,8 @@ import org.springframework.util.Assert;
  * <a href="https://tools.ietf.org/html/rfc6750#section-3.1" target="_blank">Bearer Token
  * Error</a>.
  *
- * @author Vedran Pavic
- * @author Josh Cummings
+ * Vedran Pavic Josh Cummings
+ *
  * @since 5.1
  * @see BearerTokenErrorCodes
  * @see <a href="https://tools.ietf.org/html/rfc6750#section-3" target="_blank">RFC 6750

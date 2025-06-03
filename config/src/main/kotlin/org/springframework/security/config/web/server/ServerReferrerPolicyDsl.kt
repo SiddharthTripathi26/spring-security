@@ -22,7 +22,7 @@ import org.springframework.security.web.server.header.ReferrerPolicyServerHttpHe
  * A Kotlin DSL to configure the [ServerHttpSecurity] referrer policy header using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property policy the policy to be used in the response header.
  */

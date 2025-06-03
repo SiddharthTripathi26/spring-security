@@ -22,7 +22,8 @@ import java.util.List;
  * Allow customization of the logic for determining whether a permission or permissions
  * are granted to a particular sid or sids by an {@link Acl}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0.2
  */
 public interface PermissionGrantingStrategy {

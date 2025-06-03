@@ -25,7 +25,7 @@ import org.springframework.security.core.userdetails.UsernameNotFoundException;
  * May be optionally used to configure the LDAP authentication implementation when a more
  * sophisticated approach is required than just using a simple username-&gt;DN mapping.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface LdapUserSearch {
 

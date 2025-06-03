@@ -91,9 +91,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for {@link NimbusJwtDecoder}
  *
- * @author Josh Cummings
- * @author Joe Grandja
- * @author Mykyta Bezverkhyi
+ * Josh Cummings Joe Grandja Mykyta Bezverkhyi
  */
 public class NimbusJwtDecoderTests {
 

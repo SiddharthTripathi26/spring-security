@@ -56,7 +56,8 @@ import java.util.Arrays;
  * The amount of work increases exponentially (2**log_rounds), so each increment is twice
  * as much work. The default log_rounds is 10, and the valid range is 4 to 31.
  *
- * @author Damien Miller
+ * Damien Miller
+ *
  * @version 0.3
  */
 public class BCrypt {

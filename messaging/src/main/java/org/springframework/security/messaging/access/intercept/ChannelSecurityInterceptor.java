@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * <p>
  * Refer to {@link AbstractSecurityInterceptor} for details on the workflow.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  * @deprecated Use {@link AuthorizationChannelInterceptor} instead
  */

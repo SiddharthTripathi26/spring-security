@@ -21,7 +21,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 /**
- * @author Ankur Pathak
+ * Ankur Pathak
  */
 public class CsrfBeanDefinitionParserTests {
 

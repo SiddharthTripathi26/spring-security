@@ -55,7 +55,7 @@ import static org.mockito.BDDMockito.given;
 /**
  * Unit and Integration tests the ACL JdbcAclService using an in-memory database.
  *
- * @author Nena Raab
+ * Nena Raab
  */
 @ExtendWith(MockitoExtension.class)
 public class JdbcAclServiceTests {

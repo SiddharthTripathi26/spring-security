@@ -20,7 +20,7 @@ package org.springframework.security.config.web.server
  * A Kotlin DSL to configure the [ServerHttpSecurity] permissions policy header using
  * idiomatic Kotlin code.
  *
- * @author Christophe Gilles
+ *  Christophe Gilles
  * @since 5.5
  * @property policy the policy to be used in the response header.
  */

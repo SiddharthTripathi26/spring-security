@@ -23,7 +23,7 @@ import org.springframework.security.web.PortResolver;
 /**
  * Always returns the constructor-specified HTTP and HTTPS ports.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class MockPortResolver implements PortResolver {
 

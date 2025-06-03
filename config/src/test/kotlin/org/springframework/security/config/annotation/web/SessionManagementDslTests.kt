@@ -49,7 +49,7 @@ import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
 /**
  * Tests for [SessionManagementDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class SessionManagementDslTests {

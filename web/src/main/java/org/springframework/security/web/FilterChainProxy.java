@@ -136,10 +136,7 @@ import org.springframework.web.filter.GenericFilterBean;
  * {@code FilterChainProxy} does not invoke the standard filter lifecycle methods on any
  * filter beans that you add to the application context.
  *
- * @author Carlos Sanchez
- * @author Ben Alex
- * @author Luke Taylor
- * @author Rob Winch
+ * Carlos Sanchez Ben Alex Luke Taylor Rob Winch
  */
 public class FilterChainProxy extends GenericFilterBean {
 
@@ -394,7 +391,8 @@ public class FilterChainProxy extends GenericFilterBean {
 	 * A strategy for decorating the provided filter chain with one that accounts for the
 	 * {@link SecurityFilterChain} for a given request.
 	 *
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 6.0
 	 */
 	public interface FilterChainDecorator {
@@ -424,7 +422,8 @@ public class FilterChainProxy extends GenericFilterBean {
 	/**
 	 * A {@link FilterChainDecorator} that uses the {@link VirtualFilterChain}
 	 *
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 6.0
 	 */
 	public static final class VirtualFilterChainDecorator implements FilterChainDecorator {

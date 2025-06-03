@@ -28,7 +28,7 @@ import org.springframework.security.core.context.SecurityContext;
  * A {@link SocketAcceptor} that captures the {@link SecurityContext} and then continues
  * with the {@link RSocket}
  *
- * @author Rob Winch
+ * Rob Winch
  */
 class CaptureSecurityContextSocketAcceptor implements SocketAcceptor {
 

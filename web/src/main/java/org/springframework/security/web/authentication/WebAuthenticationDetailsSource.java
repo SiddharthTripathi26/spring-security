@@ -25,7 +25,7 @@ import org.springframework.security.authentication.AuthenticationDetailsSource;
  * from an <tt>HttpServletRequest</tt> object, creating a {@code WebAuthenticationDetails}
  * .
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class WebAuthenticationDetailsSource
 		implements AuthenticationDetailsSource<HttpServletRequest, WebAuthenticationDetails> {

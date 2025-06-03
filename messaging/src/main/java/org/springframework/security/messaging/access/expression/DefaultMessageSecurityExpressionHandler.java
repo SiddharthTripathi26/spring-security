@@ -33,9 +33,7 @@ import org.springframework.util.Assert;
  * The default implementation of {@link SecurityExpressionHandler} which uses a
  * {@link MessageSecurityExpressionRoot}.
  *
- * @param <T> the type for the body of the Message
- * @author Rob Winch
- * @author Evgeniy Cheban
+ * @param <T> the type for the body of the Message Rob Winch Evgeniy Cheban
  * @since 4.0
  */
 public class DefaultMessageSecurityExpressionHandler<T> extends AbstractSecurityExpressionHandler<Message<T>> {

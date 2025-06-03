@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
 /**
  * A {@link GrantedAuthority} that may be associated to an {@link OidcUser}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OidcUser
  */

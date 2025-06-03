@@ -36,7 +36,8 @@ import org.springframework.security.core.Authentication;
  * However, this class fits in readily with the traditional voter-based
  * <tt>AccessDecisionManager</tt> implementations used by Spring Security.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor}

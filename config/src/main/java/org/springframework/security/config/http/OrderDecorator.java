@@ -22,7 +22,7 @@ import org.springframework.core.Ordered;
 /**
  * Wrapper to provide ordering to a {@link BeanMetadataElement}.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 class OrderDecorator implements Ordered {
 

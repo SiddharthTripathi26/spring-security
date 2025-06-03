@@ -27,7 +27,8 @@ import org.springframework.security.core.SpringSecurityCoreVersion;
  * An immutable {@link org.springframework.security.core.Authentication} implementation
  * that supports {@link RunAsManagerImpl}.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Authentication is now separated from authorization in Spring Security. This
  * class is only used by now-deprecated components. There is not yet an equivalent
  * replacement in Spring Security.

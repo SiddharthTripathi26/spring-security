@@ -20,7 +20,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * @author Joe Scalise
+ * Joe Scalise
  */
 public class BusinessServiceImpl<E extends Entity> implements BusinessService {
 

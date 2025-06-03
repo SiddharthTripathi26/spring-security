@@ -76,8 +76,7 @@ import static org.mockito.Mockito.verifyNoInteractions;
 /**
  * Tests for {@link OAuth2AuthorizationCodeGrantFilter}.
  *
- * @author Joe Grandja
- * @author Parikshit Dutta
+ * Joe Grandja Parikshit Dutta
  */
 public class OAuth2AuthorizationCodeGrantFilterTests {
 

@@ -26,7 +26,7 @@ import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public final class TestOAuth2Users {
 

@@ -24,7 +24,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for {@link JwtClaimsSet}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class JwtClaimsSetTests {
 

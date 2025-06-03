@@ -39,7 +39,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests {@link ChannelDecisionManagerImpl}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 @SuppressWarnings("unchecked")
 public class ChannelDecisionManagerImplTests {

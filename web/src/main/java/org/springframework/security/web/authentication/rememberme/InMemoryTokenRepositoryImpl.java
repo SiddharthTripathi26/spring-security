@@ -27,7 +27,7 @@ import org.springframework.dao.DataIntegrityViolationException;
  * Simple <tt>PersistentTokenRepository</tt> implementation backed by a Map. Intended for
  * testing only.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class InMemoryTokenRepositoryImpl implements PersistentTokenRepository {
 

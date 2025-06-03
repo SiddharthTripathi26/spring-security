@@ -34,7 +34,8 @@ import org.springframework.util.ClassUtils;
  * Creates a {@link DefaultSpringSecurityContextSource} used to perform LDAP
  * authentication and starts and in-memory LDAP server.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
+ *
  * @since 5.7
  */
 public class EmbeddedLdapServerContextSourceFactoryBean

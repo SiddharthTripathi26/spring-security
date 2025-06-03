@@ -19,7 +19,8 @@ package org.springframework.security.web.access.intercept;
 import org.springframework.util.Assert;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class RequestKey {

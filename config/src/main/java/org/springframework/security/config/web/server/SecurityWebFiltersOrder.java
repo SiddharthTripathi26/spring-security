@@ -17,7 +17,8 @@
 package org.springframework.security.config.web.server;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public enum SecurityWebFiltersOrder {

@@ -34,8 +34,8 @@ import org.springframework.web.socket.server.HandshakeInterceptor;
  * WebSocket attributes. This is used as the expected CsrfToken when validating connection
  * requests to ensure only the same origin connects.
  *
- * @author Rob Winch
- * @author Steve Riesenberg
+ * Rob Winch Steve Riesenberg
+ *
  * @since 4.0
  */
 public final class CsrfTokenHandshakeInterceptor implements HandshakeInterceptor {

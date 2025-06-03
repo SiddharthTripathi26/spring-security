@@ -71,9 +71,8 @@ import org.springframework.security.crypto.keygen.StringKeyGenerator;
  * String migratedPassword = s + user.getPassword();
  * </pre>
  *
- * @author Ray Krueger
- * @author Luke Taylor
- * @author Rob Winch
+ * Ray Krueger Luke Taylor Rob Winch
+ *
  * @since 5.0
  * @deprecated Digest based password encoding is not considered secure. Instead use an
  * adaptive one way function like BCryptPasswordEncoder, Pbkdf2PasswordEncoder, or

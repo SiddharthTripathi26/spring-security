@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * A result emitted from a SAML 2.0 Response validation attempt
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.4
  */
 public final class Saml2ResponseValidatorResult {

@@ -23,7 +23,7 @@ import org.springframework.security.web.server.authorization.ServerAccessDeniedH
  * A Kotlin DSL to configure [ServerHttpSecurity] exception handling using idiomatic Kotlin
  * code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property authenticationEntryPoint the [ServerAuthenticationEntryPoint] to use when
  * the application request authentication

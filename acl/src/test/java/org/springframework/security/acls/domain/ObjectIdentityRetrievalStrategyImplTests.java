@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link ObjectIdentityRetrievalStrategyImpl}
  *
- * @author Andrei Stefan
+ * Andrei Stefan
  */
 public class ObjectIdentityRetrievalStrategyImplTests {
 

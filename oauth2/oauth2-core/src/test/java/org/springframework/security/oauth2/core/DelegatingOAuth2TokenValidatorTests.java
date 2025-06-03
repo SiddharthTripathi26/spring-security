@@ -32,7 +32,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for verifying {@link DelegatingOAuth2TokenValidator}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class DelegatingOAuth2TokenValidatorTests {
 

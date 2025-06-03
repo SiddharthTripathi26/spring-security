@@ -45,7 +45,8 @@ import org.springframework.web.server.WebHandler;
  * {@link org.springframework.security.web.server.WebFilterChainProxy.WebFilterChainDecorator}
  * that wraps the chain in before and after observations
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public final class ObservationWebFilterChainDecorator implements WebFilterChainProxy.WebFilterChainDecorator {

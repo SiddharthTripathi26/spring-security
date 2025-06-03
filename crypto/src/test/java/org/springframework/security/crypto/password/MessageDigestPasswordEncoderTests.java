@@ -26,10 +26,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalStateException;
  * TestCase for Md5PasswordEncoder.
  * </p>
  *
- * @author colin sampaleanu
- * @author Ben Alex
- * @author Ray Krueger
- * @author Luke Taylor
+ * colin sampaleanu Ben Alex Ray Krueger Luke Taylor
  */
 @SuppressWarnings("deprecation")
 public class MessageDigestPasswordEncoderTests {

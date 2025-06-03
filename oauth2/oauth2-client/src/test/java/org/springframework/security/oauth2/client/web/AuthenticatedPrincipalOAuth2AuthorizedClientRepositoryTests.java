@@ -35,7 +35,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link AuthenticatedPrincipalOAuth2AuthorizedClientRepository}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class AuthenticatedPrincipalOAuth2AuthorizedClientRepositoryTests {
 

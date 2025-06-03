@@ -31,7 +31,7 @@ import static org.assertj.core.api.Assertions.assertThatNoException;
 /**
  * Tests for {@link RoleHierarchyImpl}.
  *
- * @author Michael Mayr
+ * Michael Mayr
  */
 public class RoleHierarchyImplTests {
 

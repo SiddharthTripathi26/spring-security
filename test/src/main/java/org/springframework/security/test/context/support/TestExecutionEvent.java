@@ -22,7 +22,8 @@ import org.springframework.test.context.TestContext;
  * Represents the events on the methods of
  * {@link org.springframework.test.context.TestExecutionListener}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public enum TestExecutionEvent {

@@ -27,8 +27,8 @@ import org.springframework.security.core.Authentication;
  * Facade which isolates Spring Security's requirements for evaluating security
  * expressions from the implementation of the underlying expression objects
  *
- * @author Luke Taylor
- * @author Evgeniy Cheban
+ * Luke Taylor Evgeniy Cheban
+ *
  * @since 3.1
  */
 public interface SecurityExpressionHandler<T> extends AopInfrastructureBean {

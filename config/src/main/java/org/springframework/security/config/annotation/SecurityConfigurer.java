@@ -24,8 +24,7 @@ package org.springframework.security.config.annotation;
  *
  * @param <O> The object being built by the {@link SecurityBuilder} B
  * @param <B> The {@link SecurityBuilder} that builds objects of type O. This is also the
- * {@link SecurityBuilder} that is being configured.
- * @author Rob Winch
+ * {@link SecurityBuilder} that is being configured. Rob Winch
  * @see AbstractConfiguredSecurityBuilder
  */
 public interface SecurityConfigurer<O, B extends SecurityBuilder<O>> {

@@ -36,7 +36,8 @@ import org.springframework.util.StringUtils;
  * Extracts the {@link GrantedAuthority}s from scope attributes typically found in a
  * {@link Jwt}.
  *
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.2
  */
 public final class JwtGrantedAuthoritiesConverter implements Converter<Jwt, Collection<GrantedAuthority>> {

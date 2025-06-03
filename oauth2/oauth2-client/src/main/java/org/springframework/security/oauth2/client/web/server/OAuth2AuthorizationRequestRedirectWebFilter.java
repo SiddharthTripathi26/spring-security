@@ -55,7 +55,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * registration identifier} of the client that is used for initiating the OAuth 2.0
  * Authorization Request.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see OAuth2AuthorizationRequest
  * @see AuthorizationRequestRepository

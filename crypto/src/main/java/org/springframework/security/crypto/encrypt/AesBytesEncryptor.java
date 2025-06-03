@@ -33,8 +33,7 @@ import org.springframework.security.crypto.util.EncodingUtils;
 /**
  * Encryptor that uses AES encryption.
  *
- * @author Keith Donald
- * @author Dave Syer
+ * Keith Donald Dave Syer
  */
 public final class AesBytesEncryptor implements BytesEncryptor {
 

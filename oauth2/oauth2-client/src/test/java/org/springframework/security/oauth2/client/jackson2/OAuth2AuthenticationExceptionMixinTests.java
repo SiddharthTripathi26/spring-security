@@ -32,7 +32,8 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for {@link OAuth2AuthenticationExceptionMixin}.
  *
- * @author Dennis Neufeld
+ * Dennis Neufeld
+ *
  * @since 5.3.4
  */
 public class OAuth2AuthenticationExceptionMixinTests {

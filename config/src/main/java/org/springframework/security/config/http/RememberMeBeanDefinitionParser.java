@@ -38,10 +38,7 @@ import org.springframework.security.web.authentication.rememberme.TokenBasedReme
 import org.springframework.util.StringUtils;
 
 /**
- * @author Luke Taylor
- * @author Ben Alex
- * @author Rob Winch
- * @author Oliver Becker
+ * Luke Taylor Ben Alex Rob Winch Oliver Becker
  */
 class RememberMeBeanDefinitionParser implements BeanDefinitionParser {
 

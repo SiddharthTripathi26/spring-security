@@ -36,7 +36,8 @@ import org.springframework.security.core.Authentication;
  * Authentication object has not been 'authenticated' yet.
  * </p>
  *
- * @author Ray Krueger
+ * Ray Krueger
+ *
  * @see JaasNameCallbackHandler
  * @see JaasPasswordCallbackHandler
  * @see <a href=

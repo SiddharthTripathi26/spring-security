@@ -25,7 +25,8 @@ import org.springframework.web.server.ServerWebExchange;
  * A do nothing implementation of {@link ServerSecurityContextRepository}. Used in
  * stateless applications.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public final class NoOpServerSecurityContextRepository implements ServerSecurityContextRepository {

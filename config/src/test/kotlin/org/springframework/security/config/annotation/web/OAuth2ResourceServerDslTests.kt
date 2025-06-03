@@ -54,7 +54,7 @@ import org.springframework.test.web.servlet.get
 /**
  * Tests for [OAuth2ResourceServerDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class OAuth2ResourceServerDslTests {

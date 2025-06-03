@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * A {@link CsrfTokenRepository} that stores the {@link CsrfToken} in the
  * {@link HttpSession}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class HttpSessionCsrfTokenRepository implements CsrfTokenRepository {

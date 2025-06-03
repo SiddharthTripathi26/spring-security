@@ -25,7 +25,8 @@ import org.springframework.security.config.annotation.authentication.builders.Au
  * Lazily initializes the global authentication with an {@link AuthenticationProvider} if
  * it is not yet configured and there is only a single Bean of that type.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1
  */
 @Order(InitializeAuthenticationProviderBeanManagerConfigurer.DEFAULT_ORDER)

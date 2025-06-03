@@ -28,8 +28,7 @@ import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.security.access.prepost.PreFilter;
 
 /**
- * @author Josh Cummings
- * @author Evgeniy Cheban
+ * Josh Cummings Evgeniy Cheban
  */
 final class AuthorizationMethodPointcuts {
 

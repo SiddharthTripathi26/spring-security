@@ -26,7 +26,8 @@ package org.springframework.security.oauth2.jwt;
  * (JWE) structure. Therefore, implementors are responsible for verifying a JWS and/or
  * decrypting a JWE.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see Jwt
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7519">JSON Web Token

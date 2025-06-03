@@ -23,7 +23,8 @@ import org.springframework.util.Assert;
 /**
  * Generic resolver extracting pre-authenticated JWT identity from a custom header.
  *
- * @author Elena Felder
+ * Elena Felder
+ *
  * @since 5.2
  */
 public class HeaderBearerTokenResolver implements BearerTokenResolver {

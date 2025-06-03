@@ -34,7 +34,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 @ContextConfiguration(locations = { "/multi-sec-annotation-app-context.xml" })
 @ExtendWith(SpringExtension.class)

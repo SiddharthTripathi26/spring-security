@@ -25,7 +25,8 @@ import org.springframework.security.rsocket.api.PayloadInterceptor;
  * change, so users should use the {@link #getOrder()} method to calculate the position
  * dynamically rather than copy values.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public enum PayloadInterceptorOrder implements Ordered {

@@ -47,7 +47,8 @@ import static org.mockito.BDDMockito.mock;
 import static org.mockito.BDDMockito.verify;
 
 /**
- * @author Dan Zheng
+ * Dan Zheng
+ *
  * @since 5.2
  *
  */

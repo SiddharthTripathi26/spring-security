@@ -22,7 +22,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.stereotype.Component;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @Component
 public class HelloMessageService implements MessageService {

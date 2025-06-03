@@ -82,9 +82,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * {@link ServerOAuth2AuthorizedClientRepository}.</li>
  * </ul>
  *
- * @author Rob Winch
- * @author Joe Grandja
- * @author Parikshit Dutta
+ * Rob Winch Joe Grandja Parikshit Dutta
+ *
  * @since 5.1
  * @see OAuth2AuthorizationCodeAuthenticationToken
  * @see org.springframework.security.oauth2.client.authentication.OAuth2AuthorizationCodeReactiveAuthenticationManager

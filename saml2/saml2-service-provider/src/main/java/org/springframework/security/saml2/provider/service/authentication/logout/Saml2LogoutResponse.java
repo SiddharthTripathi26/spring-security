@@ -33,7 +33,8 @@ import org.springframework.web.util.UriUtils;
 /**
  * A class that represents a signed and serialized SAML 2.0 Logout Response
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public final class Saml2LogoutResponse {

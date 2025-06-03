@@ -30,7 +30,7 @@ import org.springframework.security.web.server.util.matcher.ServerWebExchangeMat
  * A Kotlin DSL to configure [ServerHttpSecurity] form login using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property authenticationManager the [ReactiveAuthenticationManager] used to authenticate.
  * @property loginPage the url to redirect to which provides a form to log in (i.e. "/login").

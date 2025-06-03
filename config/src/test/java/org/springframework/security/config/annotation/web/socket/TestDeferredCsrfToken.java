@@ -20,7 +20,7 @@ import org.springframework.security.web.csrf.CsrfToken;
 import org.springframework.security.web.csrf.DeferredCsrfToken;
 
 /**
- * @author Steve Riesenberg
+ * Steve Riesenberg
  */
 final class TestDeferredCsrfToken implements DeferredCsrfToken {
 

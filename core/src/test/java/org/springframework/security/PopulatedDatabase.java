@@ -24,7 +24,7 @@ import org.springframework.jdbc.core.JdbcTemplate;
  * Singleton which provides a populated database connection for all JDBC-related unit
  * tests.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public final class PopulatedDatabase {
 

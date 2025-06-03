@@ -24,7 +24,8 @@ import org.springframework.util.Assert;
  * A context object that contains a {@link MethodInvocation} and the result of that
  * {@link MethodInvocation}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public class MethodInvocationResult {

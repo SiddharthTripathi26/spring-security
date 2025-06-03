@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * The {@code response_type} parameter value may be &quot;code&quot; for requesting an
  * authorization code.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see <a target="_blank" href=
  * "https://tools.ietf.org/html/rfc6749#section-3.1.1">Section 3.1.1 Response Type</a>

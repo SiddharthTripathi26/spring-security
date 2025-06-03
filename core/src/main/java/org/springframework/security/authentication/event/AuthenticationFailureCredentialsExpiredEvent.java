@@ -23,7 +23,7 @@ import org.springframework.security.core.AuthenticationException;
  * Application event which indicates authentication failure due to the user's credentials
  * having expired.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationFailureCredentialsExpiredEvent extends AbstractAuthenticationFailureEvent {
 

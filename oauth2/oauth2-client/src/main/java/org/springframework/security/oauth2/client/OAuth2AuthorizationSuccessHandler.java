@@ -24,7 +24,8 @@ import org.springframework.security.core.Authentication;
  * Handles when an OAuth 2.0 Client has been successfully authorized (or re-authorized)
  * via the Authorization Server.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see OAuth2AuthorizedClient
  * @see OAuth2AuthorizedClientManager

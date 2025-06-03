@@ -24,7 +24,8 @@ import org.springframework.util.StringUtils;
  * A representation of an OAuth 2.0 Authorization Response for the authorization code
  * grant type.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2Error
  * @see <a target="_blank" href=

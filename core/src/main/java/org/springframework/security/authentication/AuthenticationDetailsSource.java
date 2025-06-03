@@ -20,7 +20,7 @@ package org.springframework.security.authentication;
  * Provides a {@link org.springframework.security.core.Authentication#getDetails()} object
  * for a given web request.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AuthenticationDetailsSource<C, T> {
 

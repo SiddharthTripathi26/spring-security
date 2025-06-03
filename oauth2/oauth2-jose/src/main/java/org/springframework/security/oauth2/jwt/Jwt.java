@@ -36,7 +36,8 @@ import org.springframework.util.Assert;
  * also known as the JWT Claims Set, consists of one or more claim name/value pairs. The
  * claim name is a {@code String} and the claim value is an arbitrary JSON object.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AbstractOAuth2Token
  * @see JwtClaimAccessor
@@ -99,8 +100,8 @@ public class Jwt extends AbstractOAuth2Token implements JwtClaimAccessor {
 	/**
 	 * Helps configure a {@link Jwt}
 	 *
-	 * @author Jérôme Wacongne &lt;ch4mp&#64;c4-soft.com&gt;
-	 * @author Josh Cummings
+	 * &lt;ch4mp&#64;c4-soft.com&gt; Josh Cummings
+	 *
 	 * @since 5.2
 	 */
 	public static final class Builder {

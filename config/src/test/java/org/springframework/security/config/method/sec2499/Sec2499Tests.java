@@ -22,7 +22,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.context.support.GenericXmlApplicationContext;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class Sec2499Tests {

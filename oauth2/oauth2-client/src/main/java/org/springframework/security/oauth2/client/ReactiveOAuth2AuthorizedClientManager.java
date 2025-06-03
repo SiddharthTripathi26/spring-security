@@ -35,7 +35,8 @@ import org.springframework.security.oauth2.client.web.server.ServerOAuth2Authori
  * {@link ServerOAuth2AuthorizedClientRepository}.</li>
  * </ol>
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClient
  * @see ReactiveOAuth2AuthorizedClientProvider

@@ -29,7 +29,7 @@ import java.io.Serializable;
  * identities with other security identities and actual security objects.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface Sid extends Serializable {
 

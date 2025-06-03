@@ -43,7 +43,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Resolves the {@link SecurityContext}
  *
- * @author Dan Zheng
+ * Dan Zheng
+ *
  * @since 5.2
  */
 public class CurrentSecurityContextArgumentResolver extends HandlerMethodArgumentResolverSupport {

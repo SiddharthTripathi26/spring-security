@@ -26,7 +26,6 @@ import jakarta.servlet.http.HttpServletResponse;
  * Default implementation of {@link RequestRejectedHandler} that simply rethrows the
  * exception.
  *
- * @author Leonard Brünings
  * @since 5.4
  */
 public class DefaultRequestRejectedHandler implements RequestRejectedHandler {

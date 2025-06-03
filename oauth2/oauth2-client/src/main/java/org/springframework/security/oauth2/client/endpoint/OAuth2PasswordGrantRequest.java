@@ -24,7 +24,8 @@ import org.springframework.util.Assert;
  * An OAuth 2.0 Resource Owner Password Credentials Grant request that holds the resource
  * owner's credentials.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see AbstractOAuth2AuthorizationGrantRequest
  * @see <a target="_blank" href=

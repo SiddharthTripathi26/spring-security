@@ -52,14 +52,9 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link HeadersConfigurer}.
  *
- * @author Rob Winch
- * @author Tim Ysewyn
- * @author Joe Grandja
- * @author Eddú Meléndez
- * @author Vedran Pavic
- * @author Eleftheria Stein
- * @author Marcus Da Coregio
- * @author Daniel Garnier-Moiroux
+ * Rob Winch Tim Ysewyn Joe Grandja
+ *
+ * Vedran Pavic Eleftheria Stein Marcus Da Coregio Daniel Garnier-Moiroux
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class HeadersConfigurerTests {

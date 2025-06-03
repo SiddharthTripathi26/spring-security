@@ -22,7 +22,7 @@ import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class MethodSecurityServiceImpl implements MethodSecurityService {
 

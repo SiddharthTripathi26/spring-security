@@ -50,7 +50,8 @@ import org.springframework.util.xml.DomUtils;
 /**
  * SAML 2.0 Login {@link BeanDefinitionParser}
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
+ *
  * @since 5.7
  */
 final class Saml2LoginBeanDefinitionParser implements BeanDefinitionParser {

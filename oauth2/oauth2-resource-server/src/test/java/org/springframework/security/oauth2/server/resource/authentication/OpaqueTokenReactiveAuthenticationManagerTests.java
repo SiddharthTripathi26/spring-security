@@ -48,7 +48,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for {@link OpaqueTokenReactiveAuthenticationManager}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class OpaqueTokenReactiveAuthenticationManagerTests {
 

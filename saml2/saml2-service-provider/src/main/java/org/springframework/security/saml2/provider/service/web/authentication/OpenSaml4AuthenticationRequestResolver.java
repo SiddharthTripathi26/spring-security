@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * A strategy for resolving a SAML 2.0 Authentication Request from the
  * {@link HttpServletRequest} using OpenSAML.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.7
  */
 public final class OpenSaml4AuthenticationRequestResolver implements Saml2AuthenticationRequestResolver {

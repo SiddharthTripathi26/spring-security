@@ -24,7 +24,8 @@ import org.springframework.context.ApplicationContextAware;
 import org.springframework.security.config.core.GrantedAuthorityDefaults;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.2
  */
 final class GrantedAuthorityDefaultsParserUtils {

@@ -37,7 +37,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Matches based upon the accept headers.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class MediaTypeServerWebExchangeMatcher implements ServerWebExchangeMatcher {

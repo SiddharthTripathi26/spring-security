@@ -48,7 +48,8 @@ import org.springframework.util.Assert;
  * Mainly intended for testing and demonstration purposes, where a full blown persistent
  * system isn't required.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public class InMemoryUserDetailsManager implements UserDetailsManager, UserDetailsPasswordService {

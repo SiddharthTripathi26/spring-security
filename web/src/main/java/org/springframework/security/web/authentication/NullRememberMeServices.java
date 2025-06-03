@@ -27,7 +27,7 @@ import org.springframework.security.core.Authentication;
  * Used as a default by several framework classes.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class NullRememberMeServices implements RememberMeServices {
 

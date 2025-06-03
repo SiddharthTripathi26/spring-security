@@ -43,7 +43,8 @@ import org.springframework.util.StringUtils;
  * A {@link org.springframework.security.web.FilterChainProxy.FilterChainDecorator} that
  * wraps the chain in before and after observations
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public final class ObservationFilterChainDecorator implements FilterChainProxy.FilterChainDecorator {

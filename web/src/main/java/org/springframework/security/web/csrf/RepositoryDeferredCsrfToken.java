@@ -20,8 +20,8 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 /**
- * @author Rob Winch
- * @author Steve Riesenberg
+ * Rob Winch Steve Riesenberg
+ *
  * @since 5.8
  */
 final class RepositoryDeferredCsrfToken implements DeferredCsrfToken {

@@ -42,8 +42,8 @@ import org.springframework.web.reactive.config.WebFluxConfigurer;
 import org.springframework.web.reactive.result.method.annotation.ArgumentResolverConfigurer;
 
 /**
- * @author Rob Winch
- * @author Dan Zheng
+ * Rob Winch Dan Zheng
+ *
  * @since 5.0
  */
 @Configuration(proxyBeanMethods = false)

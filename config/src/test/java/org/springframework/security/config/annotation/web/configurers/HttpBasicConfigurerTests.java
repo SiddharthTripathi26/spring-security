@@ -64,8 +64,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link HttpBasicConfigurer}
  *
- * @author Rob Winch
- * @author Eleftheria Stein
+ * Rob Winch Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class HttpBasicConfigurerTests {

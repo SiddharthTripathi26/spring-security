@@ -34,7 +34,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link CookieServerRequestCache}
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
  */
 public class CookieServerRequestCacheTests {
 

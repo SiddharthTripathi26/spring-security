@@ -24,7 +24,7 @@ import org.springframework.security.web.PortMapper
  * A Kotlin DSL to configure a [PortMapper] for [HttpSecurity] using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property portMapper allows specifying the [PortMapper] instance.
  */

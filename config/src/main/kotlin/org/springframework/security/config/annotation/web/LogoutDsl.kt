@@ -31,7 +31,7 @@ import jakarta.servlet.http.HttpSession
  * A Kotlin DSL to configure [HttpSecurity] logout support
  * using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property clearAuthentication whether the [SecurityContextLogoutHandler] should clear
  * the [Authentication] at the time of logout.

@@ -24,7 +24,7 @@ import org.springframework.security.web.server.authentication.AnonymousAuthentic
  * A Kotlin DSL to configure [ServerHttpSecurity] anonymous authentication using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property key the key to identify tokens created for anonymous authentication
  * @property principal the principal for [Authentication] objects of anonymous users

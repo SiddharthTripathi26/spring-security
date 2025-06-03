@@ -38,7 +38,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * {@link SecurityContextCallableProcessingInterceptor#beforeConcurrentHandling(org.springframework.web.context.request.NativeWebRequest, Callable)}
  * to populate the {@link SecurityContext} on the {@link Callable}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @see SecurityContextCallableProcessingInterceptor
  */
 public final class WebAsyncManagerIntegrationFilter extends OncePerRequestFilter {

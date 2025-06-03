@@ -57,7 +57,8 @@ import org.springframework.web.reactive.function.client.WebClient;
  * therefore will vary. Please consult the provider's API documentation for the set of
  * supported user attribute names.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see ReactiveOAuth2UserService
  * @see OAuth2UserRequest

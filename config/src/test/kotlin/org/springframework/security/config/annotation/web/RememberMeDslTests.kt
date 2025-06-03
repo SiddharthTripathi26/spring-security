@@ -60,7 +60,7 @@ import org.springframework.test.web.servlet.post
 /**
  * Tests for [RememberMeDsl]
  *
- * @author Ivan Pavlov
+ *  Ivan Pavlov
  */
 internal class RememberMeDslTests {
 

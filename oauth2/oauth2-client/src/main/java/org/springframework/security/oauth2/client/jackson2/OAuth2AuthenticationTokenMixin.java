@@ -31,7 +31,8 @@ import org.springframework.security.oauth2.core.user.OAuth2User;
 /**
  * This mixin class is used to serialize/deserialize {@link OAuth2AuthenticationToken}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see OAuth2AuthenticationToken
  * @see OAuth2ClientJackson2Module

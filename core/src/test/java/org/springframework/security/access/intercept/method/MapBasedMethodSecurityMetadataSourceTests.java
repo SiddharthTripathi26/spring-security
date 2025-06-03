@@ -31,7 +31,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link MapBasedMethodSecurityMetadataSource}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0.4
  */
 public class MapBasedMethodSecurityMetadataSourceTests {

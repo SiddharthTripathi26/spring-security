@@ -56,8 +56,8 @@ import org.springframework.web.server.ServerWebExchange;
  * <a href="https://tools.ietf.org/html/rfc6750#section-1.2" target="_blank">Bearer
  * Token</a>.
  *
- * @author Josh Cummings
- * @author Roman Matiushchenko
+ * Josh Cummings Roman Matiushchenko
+ *
  * @since 5.3
  */
 public final class JwtIssuerReactiveAuthenticationManagerResolver

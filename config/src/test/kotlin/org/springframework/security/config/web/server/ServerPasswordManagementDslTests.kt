@@ -33,7 +33,7 @@ import org.springframework.web.reactive.config.EnableWebFlux
 /**
  * Tests for [ServerPasswordManagementDsl].
  *
- * @author Evgeniy Cheban
+ *  Evgeniy Cheban
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerPasswordManagementDslTests {

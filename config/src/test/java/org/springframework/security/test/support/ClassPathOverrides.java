@@ -27,7 +27,8 @@ import org.junit.jupiter.api.extension.ExtendWith;
 /**
  * Annotation used to override entries on the classpath.
  *
- * @author Andy Wilkinson
+ * Andy Wilkinson
+ *
  * @since 1.5.0
  */
 @Retention(RetentionPolicy.RUNTIME)

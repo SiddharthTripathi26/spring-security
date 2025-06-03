@@ -33,7 +33,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link JwtGrantedAuthoritiesConverter}
  *
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.2
  */
 public class JwtGrantedAuthoritiesConverterTests {

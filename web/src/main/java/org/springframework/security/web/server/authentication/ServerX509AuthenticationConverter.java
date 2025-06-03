@@ -33,7 +33,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Converts from a {@link SslInfo} provided by a request to an
  * {@link PreAuthenticatedAuthenticationToken} that can be authenticated.
  *
- * @author Alexey Nesterov
+ * Alexey Nesterov
+ *
  * @since 5.2
  */
 public class ServerX509AuthenticationConverter implements ServerAuthenticationConverter {

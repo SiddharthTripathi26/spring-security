@@ -31,7 +31,7 @@ import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
  * Performs a redirect to the original request URL when an invalid requested session is
  * detected by the {@code SessionManagementFilter}.
  *
- * @author Craig Andrews
+ * Craig Andrews
  */
 public final class RequestedUrlRedirectInvalidSessionStrategy implements InvalidSessionStrategy {
 

@@ -58,11 +58,10 @@ import org.springframework.util.xml.DomUtils;
 /**
  * Parser for the {@code HeadersFilter}.
  *
- * @author Marten Deinum
- * @author Tim Ysewyn
- * @author Eddú Meléndez
- * @author Vedran Pavic
- * @author Rafiullah Hamedy
+ * Marten Deinum Tim Ysewyn
+ *
+ * Vedran Pavic Rafiullah Hamedy
+ *
  * @since 3.2
  */
 public class HeadersBeanDefinitionParser implements BeanDefinitionParser {

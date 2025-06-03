@@ -25,7 +25,7 @@ import org.springframework.security.core.SpringSecurityCoreVersion;
 /**
  * Stores off the values of a cookie in a serializable holder
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class SavedCookie implements Serializable {
 

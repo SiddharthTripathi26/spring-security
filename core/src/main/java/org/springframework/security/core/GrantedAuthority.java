@@ -27,7 +27,7 @@ import org.springframework.security.access.AccessDecisionManager;
  * A <code>GrantedAuthority</code> must either represent itself as a <code>String</code>
  * or be specifically supported by an {@link AccessDecisionManager}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface GrantedAuthority extends Serializable {
 

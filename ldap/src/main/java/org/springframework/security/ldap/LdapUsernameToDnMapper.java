@@ -21,7 +21,7 @@ import org.springframework.ldap.core.DistinguishedName;
 /**
  * Constructs an Ldap Distinguished Name from a username.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface LdapUsernameToDnMapper {
 

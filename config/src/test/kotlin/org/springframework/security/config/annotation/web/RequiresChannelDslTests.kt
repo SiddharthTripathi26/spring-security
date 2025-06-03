@@ -44,7 +44,7 @@ import org.springframework.web.servlet.config.annotation.EnableWebMvc
 /**
  * Tests for [RequiresChannelDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class RequiresChannelDslTests {

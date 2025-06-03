@@ -20,7 +20,7 @@ import org.springframework.ldap.core.DirContextOperations;
 import org.springframework.security.ldap.search.LdapUserSearch;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class MockUserSearch implements LdapUserSearch {
 

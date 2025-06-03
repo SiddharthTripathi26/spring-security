@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * A result emitted from an {@link OAuth2TokenValidator} validation attempt
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public final class OAuth2TokenValidatorResult {

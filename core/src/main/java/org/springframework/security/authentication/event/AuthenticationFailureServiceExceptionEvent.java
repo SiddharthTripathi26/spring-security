@@ -23,7 +23,7 @@ import org.springframework.security.core.AuthenticationException;
  * Application event which indicates authentication failure due to there being a problem
  * internal to the <code>AuthenticationManager</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationFailureServiceExceptionEvent extends AbstractAuthenticationFailureEvent {
 

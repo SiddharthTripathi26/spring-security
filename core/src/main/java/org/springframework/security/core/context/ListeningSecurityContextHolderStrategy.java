@@ -55,7 +55,8 @@ import org.springframework.util.Assert;
  *
  * This will then allow {@code YourListener} and its members to be garbage collected.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public final class ListeningSecurityContextHolderStrategy implements SecurityContextHolderStrategy {

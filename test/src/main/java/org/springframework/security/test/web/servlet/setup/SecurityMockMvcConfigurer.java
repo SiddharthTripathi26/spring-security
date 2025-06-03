@@ -39,7 +39,8 @@ import static org.springframework.security.test.web.servlet.request.SecurityMock
  * {@link org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors#testSecurityContext()}
  * .
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 final class SecurityMockMvcConfigurer extends MockMvcConfigurerAdapter {

@@ -32,7 +32,7 @@ import org.springframework.security.config.BeanIds;
 import org.springframework.util.StringUtils;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public abstract class AbstractUserDetailsServiceBeanDefinitionParser implements BeanDefinitionParser {
 

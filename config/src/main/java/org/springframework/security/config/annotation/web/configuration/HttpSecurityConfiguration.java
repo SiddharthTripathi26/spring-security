@@ -53,7 +53,8 @@ import static org.springframework.security.config.Customizer.withDefaults;
 /**
  * {@link Configuration} that exposes the {@link HttpSecurity} bean.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
+ *
  * @since 5.4
  */
 @Configuration(proxyBeanMethods = false)

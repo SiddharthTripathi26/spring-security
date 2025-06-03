@@ -19,7 +19,7 @@ package org.springframework.security.acls.model;
 /**
  * Thrown if an ACL-related object cannot be found.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class NotFoundException extends AclDataAccessException {
 

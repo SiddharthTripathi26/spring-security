@@ -30,7 +30,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
 /**
  * Eagerly creates {@link HttpSession} if it does not already exist.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.7
  */
 public class ForceEagerSessionCreationFilter extends OncePerRequestFilter {

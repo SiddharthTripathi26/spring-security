@@ -37,7 +37,8 @@ import org.springframework.util.Assert;
  * An implementation of an {@link ReactiveOAuth2AuthorizedClientProvider} for the
  * {@link AuthorizationGrantType#JWT_BEARER jwt-bearer} grant.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.6
  * @see ReactiveOAuth2AuthorizedClientProvider
  * @see WebClientReactiveJwtBearerTokenResponseClient

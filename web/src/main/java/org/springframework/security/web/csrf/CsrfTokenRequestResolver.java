@@ -23,7 +23,8 @@ import jakarta.servlet.http.HttpServletRequest;
  * {@link CsrfToken} from the provided {@code HttpServletRequest}. Used by the
  * {@link CsrfFilter}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  * @see CsrfTokenRequestAttributeHandler
  */

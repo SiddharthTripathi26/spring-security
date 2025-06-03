@@ -27,7 +27,7 @@ import org.springframework.security.web.FilterInvocation;
 /**
  * Decides whether a web channel provides sufficient security.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface ChannelDecisionManager {
 

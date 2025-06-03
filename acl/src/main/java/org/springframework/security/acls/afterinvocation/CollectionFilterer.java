@@ -29,8 +29,7 @@ import org.springframework.core.log.LogMessage;
 /**
  * A filter used to filter Collections.
  *
- * @author Ben Alex
- * @author Paulo Neves
+ * Ben Alex Paulo Neves
  */
 class CollectionFilterer<T> implements Filterer<T> {
 

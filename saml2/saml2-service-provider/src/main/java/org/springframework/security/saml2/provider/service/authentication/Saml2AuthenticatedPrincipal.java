@@ -28,7 +28,8 @@ import org.springframework.util.CollectionUtils;
 /**
  * Saml2 representation of an {@link AuthenticatedPrincipal}.
  *
- * @author Clement Stoquart
+ * Clement Stoquart
+ *
  * @since 5.2.2
  */
 public interface Saml2AuthenticatedPrincipal extends AuthenticatedPrincipal {

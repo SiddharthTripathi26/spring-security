@@ -43,7 +43,8 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 @ExtendWith(MockitoExtension.class)

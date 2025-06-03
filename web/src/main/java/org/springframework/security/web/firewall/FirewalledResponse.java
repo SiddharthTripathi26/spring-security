@@ -25,10 +25,9 @@ import jakarta.servlet.http.HttpServletResponseWrapper;
 import org.springframework.util.Assert;
 
 /**
- * @author Luke Taylor
- * @author Eddú Meléndez
- * @author Gabriel Lavoie
- * @author Luke Butters
+ * Luke Taylor
+ *
+ * Gabriel Lavoie Luke Butters
  */
 class FirewalledResponse extends HttpServletResponseWrapper {
 

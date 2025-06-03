@@ -63,9 +63,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests {@link AbstractAuthenticationProcessingFilter}.
  *
- * @author Ben Alex
- * @author Luke Taylor
- * @author Rob Winch
+ * Ben Alex Luke Taylor Rob Winch
  */
 @SuppressWarnings("deprecation")
 public class AbstractAuthenticationProcessingFilterTests {

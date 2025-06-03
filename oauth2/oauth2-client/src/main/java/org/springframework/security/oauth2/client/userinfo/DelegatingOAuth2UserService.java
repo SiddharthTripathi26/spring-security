@@ -34,8 +34,7 @@ import org.springframework.util.Assert;
  * the first {@code non-null} {@link OAuth2User} being returned.
  *
  * @param <R> The type of OAuth 2.0 User Request
- * @param <U> The type of OAuth 2.0 User
- * @author Joe Grandja
+ * @param <U> The type of OAuth 2.0 User Joe Grandja
  * @since 5.0
  * @see OAuth2UserService
  * @see OAuth2UserRequest

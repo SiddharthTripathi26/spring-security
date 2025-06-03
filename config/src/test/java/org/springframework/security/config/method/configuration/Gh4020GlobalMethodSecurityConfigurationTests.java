@@ -35,7 +35,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration

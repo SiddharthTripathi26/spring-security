@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link OidcUserAuthority}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OidcUserAuthorityTests {
 

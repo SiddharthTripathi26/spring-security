@@ -60,9 +60,7 @@ import java.util.Properties;
  *
  * @see <a href=
  * "https://cwiki.apache.org/confluence/display/MAVENOLD/Versioning">"Versioning" on Maven
- * Wiki</a>
- * @author <a href="mailto:kenney@apache.org">Kenney Westerhof</a>
- * @author <a href="mailto:hboutemy@apache.org">Hervé Boutemy</a>
+ * Wiki</a> <a href="mailto:kenney@apache.org">Kenney Westerhof</a>
  */
 class ComparableVersion implements Comparable<ComparableVersion> {
 

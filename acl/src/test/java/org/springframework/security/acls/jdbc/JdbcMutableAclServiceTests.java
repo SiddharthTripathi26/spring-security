@@ -69,8 +69,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Integration tests the ACL system using an in-memory database.
  *
- * @author Ben Alex
- * @author Andrei Stefan
+ * Ben Alex Andrei Stefan
  */
 @Transactional
 @ExtendWith(SpringExtension.class)

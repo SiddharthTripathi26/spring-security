@@ -26,7 +26,7 @@ import java.util.Set;
  * implementation could be created to map a NT Group Principal to a ROLE_USER role for
  * instance.
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public interface AuthorityGranter {
 

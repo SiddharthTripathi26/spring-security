@@ -43,10 +43,8 @@ import org.springframework.util.Assert;
  * <li>{@link HttpServletRequestWrapper#getRemoteUser()}.</li>
  * </ul>
  *
- * @author Orlando Garcia Carmona
- * @author Ben Alex
- * @author Luke Taylor
- * @author Rob Winch
+ * Orlando Garcia Carmona Ben Alex Luke Taylor Rob Winch
+ *
  * @see SecurityContextHolderAwareRequestFilter
  */
 public class SecurityContextHolderAwareRequestWrapper extends HttpServletRequestWrapper {

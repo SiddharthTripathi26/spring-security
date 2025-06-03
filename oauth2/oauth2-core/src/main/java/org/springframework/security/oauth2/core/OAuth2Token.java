@@ -23,7 +23,8 @@ import org.springframework.lang.Nullable;
 /**
  * Core interface representing an OAuth 2.0 Token.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.5
  * @see AbstractOAuth2Token
  */

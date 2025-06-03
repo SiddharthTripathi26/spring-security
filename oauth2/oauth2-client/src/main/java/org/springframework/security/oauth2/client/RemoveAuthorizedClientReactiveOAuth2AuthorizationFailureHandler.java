@@ -36,7 +36,8 @@ import org.springframework.util.Assert;
  * {@link OAuth2AuthorizedClient} when the {@link OAuth2Error#getErrorCode()} matches one
  * of the configured {@link OAuth2ErrorCodes OAuth 2.0 error codes}.
  *
- * @author Phil Clay
+ * Phil Clay
+ *
  * @since 5.3
  */
 public class RemoveAuthorizedClientReactiveOAuth2AuthorizationFailureHandler

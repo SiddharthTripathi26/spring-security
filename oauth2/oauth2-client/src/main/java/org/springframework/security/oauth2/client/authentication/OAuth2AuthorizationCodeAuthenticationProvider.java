@@ -37,7 +37,8 @@ import org.springframework.util.Assert;
  * Code credential with the Authorization Server's Token Endpoint and if valid, exchanging
  * it for an Access Token credential.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AuthorizationCodeAuthenticationToken
  * @see OAuth2AccessTokenResponseClient

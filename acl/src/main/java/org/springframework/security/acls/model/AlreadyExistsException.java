@@ -19,7 +19,7 @@ package org.springframework.security.acls.model;
 /**
  * Thrown if an <code>Acl</code> entry already exists for the object.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AlreadyExistsException extends AclDataAccessException {
 

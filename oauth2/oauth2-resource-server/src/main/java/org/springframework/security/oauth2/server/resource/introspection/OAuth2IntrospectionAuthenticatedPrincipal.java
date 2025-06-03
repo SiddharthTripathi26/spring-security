@@ -28,7 +28,8 @@ import org.springframework.security.oauth2.core.OAuth2TokenIntrospectionClaimAcc
 /**
  * A domain object that wraps the attributes of OAuth 2.0 Token Introspection.
  *
- * @author David Kovac
+ * David Kovac
+ *
  * @since 5.4
  * @see <a target="_blank" href=
  * "https://tools.ietf.org/html/rfc7662#section-2.2">Introspection Response</a>

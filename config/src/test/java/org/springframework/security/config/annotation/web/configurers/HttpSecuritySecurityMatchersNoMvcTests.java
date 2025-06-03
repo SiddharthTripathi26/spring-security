@@ -47,7 +47,7 @@ import org.springframework.web.context.support.AnnotationConfigWebApplicationCon
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
  *
  */
 @ClassPathExclusions("spring-webmvc-*.jar")

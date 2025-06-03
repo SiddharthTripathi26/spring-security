@@ -32,7 +32,7 @@ import static org.mockito.Mockito.mock;
  * Forward Authentication Failure Handler Tests
  * </p>
  *
- * @author Shazin Sadakath @since4.1
+ * Shazin Sadakath @since4.1
  */
 public class ForwardAuthenticationFailureHandlerTests {
 

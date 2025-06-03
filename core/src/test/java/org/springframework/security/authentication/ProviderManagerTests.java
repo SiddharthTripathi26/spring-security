@@ -42,7 +42,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link ProviderManager}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class ProviderManagerTests {
 

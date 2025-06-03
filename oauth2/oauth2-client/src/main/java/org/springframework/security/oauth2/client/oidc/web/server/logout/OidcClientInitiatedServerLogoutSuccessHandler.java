@@ -41,7 +41,8 @@ import org.springframework.web.util.UriComponentsBuilder;
 /**
  * A reactive logout success handler for initiating OIDC logout through the user agent.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  * @see <a href=
  * "https://openid.net/specs/openid-connect-rpinitiated-1_0.html">RP-Initiated Logout</a>

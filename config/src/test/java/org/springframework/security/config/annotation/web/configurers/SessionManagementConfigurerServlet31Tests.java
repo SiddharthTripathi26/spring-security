@@ -47,7 +47,7 @@ import org.springframework.security.web.csrf.XorCsrfTokenRequestAttributeHandler
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class SessionManagementConfigurerServlet31Tests {
 

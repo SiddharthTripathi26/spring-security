@@ -25,7 +25,8 @@ import org.springframework.web.server.WebSession;
 /**
  * A {@link ServerLogoutHandler} which invalidates the active {@link WebSession}.
  *
- * @author Bogdan Ilchyshyn
+ * Bogdan Ilchyshyn
+ *
  * @since 5.6
  */
 public class WebSessionServerLogoutHandler implements ServerLogoutHandler {

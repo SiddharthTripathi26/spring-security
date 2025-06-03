@@ -27,8 +27,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Rafiullah Hamedy
- * @author Josh Cummings
+ * Rafiullah Hamedy Josh Cummings
+ *
  * @see ClearSiteDataHeaderWriter
  */
 public class ClearSiteDataHeaderWriterTests {

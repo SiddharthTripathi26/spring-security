@@ -40,8 +40,8 @@ import org.springframework.util.CollectionUtils;
  * An {@link OAuth2TokenValidator} responsible for validating the claims in an
  * {@link OidcIdToken ID Token}.
  *
- * @author Rob Winch
- * @author Joe Grandja
+ * Rob Winch Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2TokenValidator
  * @see Jwt

@@ -60,7 +60,8 @@ import org.springframework.security.web.util.matcher.RequestMatcher;
  * {@link #authenticationEntryPoint(AuthenticationEntryPoint)}</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class ExceptionHandlingConfigurer<H extends HttpSecurityBuilder<H>>

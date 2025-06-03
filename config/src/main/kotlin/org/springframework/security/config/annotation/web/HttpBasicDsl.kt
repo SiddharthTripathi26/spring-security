@@ -26,7 +26,7 @@ import jakarta.servlet.http.HttpServletRequest
 /**
  * A Kotlin DSL to configure [HttpSecurity] basic authentication using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property realmName the HTTP Basic realm to use. If [authenticationEntryPoint]
  * has been invoked, invoking this method will result in an error.

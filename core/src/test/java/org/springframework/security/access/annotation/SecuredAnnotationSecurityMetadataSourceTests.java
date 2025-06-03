@@ -42,10 +42,7 @@ import static org.assertj.core.api.Assertions.fail;
  * Tests for
  * {@link org.springframework.security.access.annotation.SecuredAnnotationSecurityMetadataSource}
  *
- * @author Mark St.Godard
- * @author Joe Scalise
- * @author Ben Alex
- * @author Luke Taylor
+ * Mark St.Godard Joe Scalise Ben Alex Luke Taylor
  */
 public class SecuredAnnotationSecurityMetadataSourceTests {
 

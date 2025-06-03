@@ -33,8 +33,8 @@ import org.springframework.security.web.server.util.matcher.ServerWebExchangeMat
 import org.springframework.web.server.ServerWebExchange;
 
 /**
- * @author Rob Winch
- * @author Mathieu Ouellet
+ * Rob Winch Mathieu Ouellet
+ *
  * @since 5.0
  */
 public final class DelegatingReactiveAuthorizationManager implements ReactiveAuthorizationManager<ServerWebExchange> {

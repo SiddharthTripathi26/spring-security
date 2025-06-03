@@ -46,7 +46,8 @@ import org.springframework.security.saml2.provider.service.registration.Saml2Mes
  * A {@link Saml2LogoutRequestValidator} that authenticates a SAML 2.0 Logout Requests
  * received from a SAML 2.0 Asserting Party using OpenSAML.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public final class OpenSamlLogoutRequestValidator implements Saml2LogoutRequestValidator {

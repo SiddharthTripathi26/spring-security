@@ -26,7 +26,8 @@ import org.springframework.security.oauth2.client.registration.ClientRegistratio
 import org.springframework.util.StringUtils;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.4
  */
 final class OAuth2ClientBeanDefinitionParserUtils {

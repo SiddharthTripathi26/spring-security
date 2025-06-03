@@ -22,7 +22,8 @@ import org.springframework.security.oauth2.core.OAuth2Error;
  * This exception is thrown when an OAuth 2.0 Client is required to obtain authorization
  * from the Resource Owner.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AuthorizedClient
  */

@@ -33,7 +33,7 @@ import org.springframework.security.oauth2.server.resource.introspection.OAuth2I
 /**
  * Test values of {@link OAuth2AuthenticatedPrincipal}s
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public final class TestOAuth2AuthenticatedPrincipals {
 

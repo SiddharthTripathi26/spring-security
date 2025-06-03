@@ -53,8 +53,8 @@ import org.springframework.util.Assert;
  * Resolves the SAML 2.0 Relying Party Metadata for a given
  * {@link RelyingPartyRegistration} using the OpenSAML API.
  *
- * @author Jakub Kubrynski
- * @author Josh Cummings
+ * Jakub Kubrynski Josh Cummings
+ *
  * @since 5.4
  */
 public final class OpenSamlMetadataResolver implements Saml2MetadataResolver {

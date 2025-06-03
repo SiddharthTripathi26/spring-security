@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
  * authorization grant credential and is used when initiating a request to the
  * Authorization Server's Token Endpoint.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AuthorizationGrantType
  * @see ClientRegistration

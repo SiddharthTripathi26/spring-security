@@ -27,8 +27,8 @@ import org.gradle.language.base.plugins.LifecycleBasePlugin;
 import org.springframework.util.StringUtils;
 
 /**
- * @author Andy Wilkinson
- * @author Rob Winch
+ *  Andy Wilkinson
+ *  Rob Winch
  */
 public class CheckClasspathForProhibitedDependenciesPlugin implements Plugin<Project> {
 

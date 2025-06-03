@@ -82,8 +82,8 @@ import org.springframework.util.Assert;
  * <li>{@link OAuth2AuthorizedClientRepository}</li>
  * </ul>
  *
- * @author Joe Grandja
- * @author Parikshit Dutta
+ * Joe Grandja Parikshit Dutta
+ *
  * @since 5.1
  * @see OAuth2AuthorizationRequestRedirectFilter
  * @see OAuth2AuthorizationCodeGrantFilter

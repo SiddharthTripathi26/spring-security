@@ -26,8 +26,8 @@ import javax.naming.ldap.Control;
  * "https://tools.ietf.org/draft/draft-behera-ldap-password-policy/draft-behera-ldap-password-policy-09.txt"
  * > internet draft on LDAP password policy</a>
  *
- * @author Stefan Zoerner
- * @author Luke Taylor
+ * Stefan Zoerner Luke Taylor
+ *
  * @see PasswordPolicyResponseControl
  */
 public class PasswordPolicyControl implements Control {

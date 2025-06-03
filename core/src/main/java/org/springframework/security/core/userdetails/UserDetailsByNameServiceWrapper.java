@@ -25,8 +25,8 @@ import org.springframework.util.Assert;
  * Security UserDetailsService implementation, to retrieve a UserDetails object based on
  * the user name contained in an <tt>Authentication</tt> object.
  *
- * @author Ruud Senden
- * @author Scott Battaglia
+ * Ruud Senden Scott Battaglia
+ *
  * @since 2.0
  */
 public class UserDetailsByNameServiceWrapper<T extends Authentication>

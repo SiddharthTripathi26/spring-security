@@ -32,8 +32,8 @@ import org.springframework.web.util.WebUtils;
  * "XSRF-TOKEN" and reads from the header "X-XSRF-TOKEN" following the conventions of
  * AngularJS. When using with AngularJS be sure to use {@link #withHttpOnlyFalse()}.
  *
- * @author Rob Winch
- * @author Steve Riesenberg
+ * Rob Winch Steve Riesenberg
+ *
  * @since 4.1
  */
 public final class CookieCsrfTokenRepository implements CsrfTokenRepository {

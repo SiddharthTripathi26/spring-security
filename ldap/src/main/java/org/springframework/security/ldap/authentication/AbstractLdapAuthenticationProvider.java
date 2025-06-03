@@ -44,7 +44,8 @@ import org.springframework.util.StringUtils;
  * Base class for the standard {@code LdapAuthenticationProvider} and the
  * {@code ActiveDirectoryLdapAuthenticationProvider}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public abstract class AbstractLdapAuthenticationProvider implements AuthenticationProvider, MessageSourceAware {

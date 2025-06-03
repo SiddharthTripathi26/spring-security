@@ -24,7 +24,7 @@ import org.springframework.security.core.Authentication;
 /**
  * TestCallbackHandler
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class TestCallbackHandler implements JaasAuthenticationCallbackHandler {
 

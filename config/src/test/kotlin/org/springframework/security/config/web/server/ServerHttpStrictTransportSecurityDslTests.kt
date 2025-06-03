@@ -36,7 +36,7 @@ import java.time.Duration
 /**
  * Tests for [ServerReferrerPolicyDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerHttpStrictTransportSecurityDslTests {

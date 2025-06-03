@@ -72,9 +72,8 @@ import org.springframework.util.StringUtils;
  * {@link DefaultWebSecurityExpressionHandler}</li>
  * </ul>
  *
- * @param <H> the type of {@link HttpSecurityBuilder} that is being configured
- * @author Rob Winch
- * @author Yanming Zhou
+ * @param <H> the type of {@link HttpSecurityBuilder} that is being configured Rob Winch
+ * Yanming Zhou
  * @since 3.2
  * @see org.springframework.security.config.annotation.web.builders.HttpSecurity#authorizeRequests()
  * @deprecated Use {@link AuthorizeHttpRequestsConfigurer} instead

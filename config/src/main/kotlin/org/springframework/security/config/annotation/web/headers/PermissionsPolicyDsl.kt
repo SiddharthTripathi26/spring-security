@@ -23,7 +23,7 @@ import org.springframework.security.config.annotation.web.configurers.HeadersCon
  * A Kotlin DSL to configure the [HttpSecurity] permissions policy header using
  * idiomatic Kotlin code.
  *
- * @author Christophe Gilles
+ *  Christophe Gilles
  * @since 5.5
  * @property policy the policy to be used in the response header.
  */

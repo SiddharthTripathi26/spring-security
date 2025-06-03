@@ -30,8 +30,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests {@link LdapUserDetailsMapper}.
  *
- * @author Luke Taylor
- * @author Eddú Meléndez
+ * Luke Taylor
+ *
  */
 public class LdapUserDetailsMapperTests {
 

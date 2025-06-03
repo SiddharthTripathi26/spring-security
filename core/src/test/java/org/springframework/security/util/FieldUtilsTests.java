@@ -22,7 +22,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalStateException;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class FieldUtilsTests {
 

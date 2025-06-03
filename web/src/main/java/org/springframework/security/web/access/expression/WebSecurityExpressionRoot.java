@@ -26,8 +26,8 @@ import org.springframework.security.web.FilterInvocation;
 import org.springframework.security.web.util.matcher.IpAddressMatcher;
 
 /**
- * @author Luke Taylor
- * @author Evgeniy Cheban
+ * Luke Taylor Evgeniy Cheban
+ *
  * @since 3.0
  */
 public class WebSecurityExpressionRoot extends SecurityExpressionRoot {

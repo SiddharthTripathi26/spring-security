@@ -26,7 +26,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Matches a request based on IP Address or subnet mask matching against the remote
  * address.
  *
- * @author Guirong Hu
+ * Guirong Hu
+ *
  * @since 5.7
  */
 public final class IpAddressServerWebExchangeMatcher implements ServerWebExchangeMatcher {

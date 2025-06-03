@@ -23,7 +23,8 @@ import org.springframework.test.context.ContextConfiguration;
 import org.springframework.test.context.junit.jupiter.SpringExtension;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 @ExtendWith(SpringExtension.class)

@@ -29,8 +29,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rafiullah Hamedy
- * @author Josh Cummings
+ * Rafiullah Hamedy Josh Cummings
+ *
  * @see HeaderWriterLogoutHandler
  */
 public class HeaderWriterLogoutHandlerTests {

@@ -47,7 +47,7 @@ import org.springframework.util.Assert;
  * and {@link org.springframework.security.acls.domain.AccessControlEntryImpl} to be set,
  * so that the implementation can detect changed parameters easily.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class JdbcAclService implements AclService {
 

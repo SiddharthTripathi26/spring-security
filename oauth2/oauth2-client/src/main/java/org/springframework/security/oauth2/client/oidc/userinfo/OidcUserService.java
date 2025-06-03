@@ -55,7 +55,8 @@ import org.springframework.util.StringUtils;
  * An implementation of an {@link OAuth2UserService} that supports OpenID Connect 1.0
  * Provider's.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2UserService
  * @see OidcUserRequest

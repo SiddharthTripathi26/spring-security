@@ -31,7 +31,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class SubjectDnX509PrincipalExtractorTests {
 

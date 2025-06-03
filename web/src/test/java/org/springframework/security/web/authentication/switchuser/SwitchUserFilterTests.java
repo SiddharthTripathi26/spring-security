@@ -68,8 +68,7 @@ import static org.mockito.Mockito.verify;
  * Tests
  * {@link org.springframework.security.web.authentication.switchuser.SwitchUserFilter}.
  *
- * @author Mark St.Godard
- * @author Luke Taylor
+ * Mark St.Godard Luke Taylor
  */
 public class SwitchUserFilterTests {
 

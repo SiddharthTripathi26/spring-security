@@ -65,8 +65,8 @@ import org.springframework.util.CollectionUtils;
  * 			.build();
  * </pre>
  *
- * @author Filip Hanik
- * @author Josh Cummings
+ * Filip Hanik Josh Cummings
+ *
  * @since 5.2
  */
 public final class RelyingPartyRegistration {

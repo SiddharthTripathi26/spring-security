@@ -34,8 +34,8 @@ import org.springframework.security.access.prepost.PreFilter;
  * the class implements. AspectJ follows Java's rule that annotations on
  * interfaces are <i>not</i> inherited. This will vary from Spring AOP.
  *
- * @author Mike Wiesner
- * @author Luke Taylor
+ *  Mike Wiesner
+ *  Luke Taylor
  * @since 3.1
  * @deprecated Use aspects in {@link org.springframework.security.authorization.method.aspectj} instead
  */

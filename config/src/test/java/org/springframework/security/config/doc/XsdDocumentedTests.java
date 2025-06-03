@@ -42,8 +42,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests to ensure that the xsd is properly documented.
  *
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  */
 public class XsdDocumentedTests {
 

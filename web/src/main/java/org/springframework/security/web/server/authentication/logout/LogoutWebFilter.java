@@ -38,8 +38,8 @@ import org.springframework.web.server.WebFilterChain;
  * If the request matches, logs an authenticated user out by delegating to a
  * {@link ServerLogoutHandler}.
  *
- * @author Rob Winch
- * @author Mathieu Ouellet
+ * Rob Winch Mathieu Ouellet
+ *
  * @since 5.0
  */
 public class LogoutWebFilter implements WebFilter {

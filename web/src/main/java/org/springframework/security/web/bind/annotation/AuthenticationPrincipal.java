@@ -32,7 +32,7 @@ import org.springframework.security.core.Authentication;
  *
  * @deprecated Use
  * {@link org.springframework.security.core.annotation.AuthenticationPrincipal} instead.
- * @author Rob Winch
+ * Rob Winch
  * @since 3.2
  */
 @Target({ ElementType.PARAMETER, ElementType.ANNOTATION_TYPE })

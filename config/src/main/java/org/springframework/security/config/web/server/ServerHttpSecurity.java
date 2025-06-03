@@ -253,14 +253,10 @@ import org.springframework.web.util.pattern.PathPatternParser;
  * }
  * </pre>
  *
- * @author Rob Winch
- * @author Vedran Pavic
- * @author Rafiullah Hamedy
- * @author Eddú Meléndez
- * @author Joe Grandja
- * @author Parikshit Dutta
- * @author Ankur Pathak
- * @author Alexey Nesterov
+ * Rob Winch Vedran Pavic Rafiullah Hamedy
+ *
+ * Joe Grandja Parikshit Dutta Ankur Pathak Alexey Nesterov
+ *
  * @since 5.0
  */
 public class ServerHttpSecurity {
@@ -1602,7 +1598,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures authorization
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.0
 	 * @see #authorizeExchange()
 	 */
@@ -1776,7 +1773,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures HTTPS redirection rules
 	 *
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 5.1
 	 * @see #redirectToHttps()
 	 */
@@ -1848,7 +1846,8 @@ public class ServerHttpSecurity {
 	 * "https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)_Prevention_Cheat_Sheet">CSRF
 	 * Protection</a>
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.0
 	 * @see #csrf()
 	 */
@@ -1945,7 +1944,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures exception handling
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.0
 	 * @see #exceptionHandling()
 	 */
@@ -1991,7 +1991,8 @@ public class ServerHttpSecurity {
 	 * Configures the request cache which is used when a flow is interrupted (i.e. due to
 	 * requesting credentials) so that the request can be replayed after authentication.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.0
 	 * @see #requestCache()
 	 */
@@ -2041,7 +2042,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures HTTP Basic Authentication
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.0
 	 * @see #httpBasic()
 	 */
@@ -2164,7 +2166,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures password management.
 	 *
-	 * @author Evgeniy Cheban
+	 * Evgeniy Cheban
+	 *
 	 * @since 5.6
 	 * @see #passwordManagement()
 	 */
@@ -2211,7 +2214,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures Form Based authentication
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.0
 	 * @see #formLogin()
 	 */
@@ -2431,7 +2435,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures HTTP Response Headers.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.0
 	 * @see #headers()
 	 */
@@ -3182,7 +3187,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures log out
 	 *
-	 * @author Shazin Sadakath
+	 * Shazin Sadakath
+	 *
 	 * @since 5.0
 	 * @see #logout()
 	 */
@@ -3390,7 +3396,8 @@ public class ServerHttpSecurity {
 	/**
 	 * Configures X509 authentication
 	 *
-	 * @author Alexey Nesterov
+	 * Alexey Nesterov
+	 *
 	 * @since 5.2
 	 * @see #x509()
 	 */
@@ -4364,7 +4371,8 @@ public class ServerHttpSecurity {
 		/**
 		 * Configures Opaque Token Resource Server support
 		 *
-		 * @author Josh Cummings
+		 * Josh Cummings
+		 *
 		 * @since 5.2
 		 */
 		public final class OpaqueTokenSpec {

@@ -39,7 +39,8 @@ import java.lang.annotation.Target;
  * The reserved name "filterObject" can be used within the expression to refer to the
  * current object which is being evaluated.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 @Target({ ElementType.METHOD, ElementType.TYPE })

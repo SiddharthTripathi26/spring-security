@@ -118,7 +118,7 @@ import org.springframework.util.StringUtils;
  *  member: uid=scaladude,ou=people,dc=springframework,dc=org *
  * </pre>
  *
- * @author Filip Hanik
+ * Filip Hanik
  */
 
 public class NestedLdapAuthoritiesPopulator extends DefaultLdapAuthoritiesPopulator {

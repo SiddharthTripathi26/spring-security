@@ -24,7 +24,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Performs argument filtering and authorization logic before a method is invoked.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor}

@@ -73,9 +73,8 @@ import org.springframework.security.web.util.matcher.RequestMatcher;
  * </li>
  * </ul>
  *
- * @param <H> the type of {@link HttpSecurityBuilder} that is being configured
- * @author Rob Winch
- * @author Onur Kagan Ozcan
+ * @param <H> the type of {@link HttpSecurityBuilder} that is being configured Rob Winch
+ * Onur Kagan Ozcan
  * @since 3.2
  */
 public final class ChannelSecurityConfigurer<H extends HttpSecurityBuilder<H>>

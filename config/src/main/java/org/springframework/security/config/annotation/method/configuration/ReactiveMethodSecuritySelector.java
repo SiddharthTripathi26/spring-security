@@ -28,8 +28,8 @@ import org.springframework.core.type.AnnotationMetadata;
 import org.springframework.lang.NonNull;
 
 /**
- * @author Rob Winch
- * @author Evgeniy Cheban
+ * Rob Winch Evgeniy Cheban
+ *
  * @since 5.0
  */
 class ReactiveMethodSecuritySelector implements ImportSelector {

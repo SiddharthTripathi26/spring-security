@@ -29,7 +29,8 @@ import org.springframework.util.StringUtils;
  *
  * Can also be configured to match a specific HTTP method.
  *
- * @author Nick McKinney
+ * Nick McKinney
+ *
  * @since 5.5
  */
 public class DispatcherTypeRequestMatcher implements RequestMatcher {

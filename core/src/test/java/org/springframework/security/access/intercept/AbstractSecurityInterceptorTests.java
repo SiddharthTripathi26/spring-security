@@ -30,7 +30,7 @@ import static org.mockito.Mockito.mock;
  * Tests some {@link AbstractSecurityInterceptor} methods. Most of the testing for this
  * class is found in the {@code MethodSecurityInterceptorTests} class.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AbstractSecurityInterceptorTests {
 

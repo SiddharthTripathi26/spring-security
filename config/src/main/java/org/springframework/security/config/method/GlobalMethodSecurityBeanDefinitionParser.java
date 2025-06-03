@@ -85,9 +85,8 @@ import org.springframework.util.xml.DomUtils;
 /**
  * Processes the top-level "global-method-security" element.
  *
- * @author Ben Alex
- * @author Luke Taylor
- * @author Rob Winch
+ * Ben Alex Luke Taylor Rob Winch
+ *
  * @since 2.0
  * @deprecated Use {@link MethodSecurityBeanDefinitionParser} instead
  */
@@ -410,7 +409,8 @@ public class GlobalMethodSecurityBeanDefinitionParser implements BeanDefinitionP
 	 * Delays the lookup of the AuthenticationManager within MethodSecurityInterceptor, to
 	 * prevent issues like SEC-933.
 	 *
-	 * @author Luke Taylor
+	 * Luke Taylor
+	 *
 	 * @since 3.0
 	 */
 	static final class AuthenticationManagerDelegator implements AuthenticationManager, BeanFactoryAware {
@@ -498,7 +498,8 @@ public class GlobalMethodSecurityBeanDefinitionParser implements BeanDefinitionP
 	 * Delays setting a bean of a given name to be lazyily initialized until after all the
 	 * beans are registered.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	private static final class LazyInitBeanDefinitionRegistryPostProcessor

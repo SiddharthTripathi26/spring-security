@@ -30,9 +30,9 @@ import org.springframework.security.access.prepost.PostAuthorize;
  * the class implements. AspectJ follows Java's rule that annotations on
  * interfaces are <i>not</i> inherited. This will vary from Spring AOP.
  *
- * @author Mike Wiesner
- * @author Luke Taylor
- * @author Josh Cummings
+ *  Mike Wiesner
+ *  Luke Taylor
+ *  Josh Cummings
  * @since 5.8
  */
 public aspect PostAuthorizeAspect extends AbstractMethodInterceptorAspect {

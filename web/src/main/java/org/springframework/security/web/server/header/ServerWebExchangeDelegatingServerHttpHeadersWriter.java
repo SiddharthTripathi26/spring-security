@@ -27,7 +27,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Delegates to a provided {@link ServerHttpHeadersWriter} if
  * {@link ServerWebExchangeMatcher#matches(ServerWebExchange)} returns a match.
  *
- * @author David Herberth
+ * David Herberth
+ *
  * @since 5.8
  */
 public final class ServerWebExchangeDelegatingServerHttpHeadersWriter implements ServerHttpHeadersWriter {

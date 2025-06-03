@@ -35,7 +35,7 @@ import static org.assertj.core.api.Assertions.assertThatObject;
 /**
  * Tests for {@link ClaimAccessor}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class ClaimAccessorTests {
 

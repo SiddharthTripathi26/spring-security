@@ -37,7 +37,7 @@ import org.springframework.util.xml.DomUtils;
 /**
  * Sets the filter chain Map for a FilterChainProxy bean declaration.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class FilterChainMapBeanDefinitionDecorator implements BeanDefinitionDecorator {
 

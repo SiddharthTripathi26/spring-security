@@ -42,7 +42,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link PostAuthorizeAuthorizationManager}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 public class PostAuthorizeAuthorizationManagerTests {
 

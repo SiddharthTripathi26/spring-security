@@ -57,9 +57,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * {@link ReactiveClientRegistrationRepository} is then used to resolve the
  * {@link ClientRegistration} and create the {@link OAuth2AuthorizationRequest}.
  *
- * @author Rob Winch
- * @author Mark Heckler
- * @author Joe Grandja
+ * Rob Winch Mark Heckler Joe Grandja
+ *
  * @since 5.1
  */
 public class DefaultServerOAuth2AuthorizationRequestResolver implements ServerOAuth2AuthorizationRequestResolver {

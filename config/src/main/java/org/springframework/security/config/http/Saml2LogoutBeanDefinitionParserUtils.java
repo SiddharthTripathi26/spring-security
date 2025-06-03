@@ -28,7 +28,8 @@ import org.springframework.security.saml2.provider.service.web.authentication.lo
 import org.springframework.util.StringUtils;
 
 /**
- * @author Marcus da Coregio
+ * Marcus da Coregio
+ *
  * @since 5.7
  */
 final class Saml2LogoutBeanDefinitionParserUtils {

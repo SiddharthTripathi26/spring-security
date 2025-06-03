@@ -84,8 +84,8 @@ import org.springframework.util.Assert;
  * This works because the principal in this instance is a User which has an id field on
  * it.
  *
- * @author Rob Winch
- * @author Evgeniy Cheban
+ * Rob Winch Evgeniy Cheban
+ *
  * @since 4.0
  */
 public class SecurityEvaluationContextExtension implements EvaluationContextExtension {

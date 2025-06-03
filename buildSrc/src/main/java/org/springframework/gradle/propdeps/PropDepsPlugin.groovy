@@ -37,9 +37,9 @@ import org.gradle.api.tasks.javadoc.Javadoc
  * <li>all dependencies are excluded from the default configuration</li>
  * </ul>
  *
- * @author Phillip Webb
- * @author Brian Clozel
- * @author Rob Winch
+ *  Phillip Webb
+ *  Brian Clozel
+ *  Rob Winch
  *
  * @see <a href="https://www.gradle.org/docs/current/userguide/java_plugin.html#N121CF">Maven documentation</a>
  * @see <a href="https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Scope">Gradle configurations</a>

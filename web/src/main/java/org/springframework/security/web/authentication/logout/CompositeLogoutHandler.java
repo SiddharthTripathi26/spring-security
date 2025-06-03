@@ -31,7 +31,6 @@ import org.springframework.util.Assert;
  * {@link #logout(HttpServletRequest, HttpServletResponse, Authentication)}, no additional
  * LogoutHandler are invoked.
  *
- * @author Eddú Meléndez
  * @since 4.2.0
  */
 public final class CompositeLogoutHandler implements LogoutHandler {

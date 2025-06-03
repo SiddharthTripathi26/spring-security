@@ -19,7 +19,7 @@ package org.springframework.security.integration.multiannotation;
 import org.springframework.security.access.prepost.PreAuthorize;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface PreAuthorizeService {
 

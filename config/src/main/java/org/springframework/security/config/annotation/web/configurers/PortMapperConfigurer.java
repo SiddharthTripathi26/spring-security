@@ -29,7 +29,8 @@ import org.springframework.security.web.PortMapperImpl;
  * when redirecting between HTTP and HTTPS. The {@link PortMapper} can be obtained from
  * {@link HttpSecurity#getSharedObject(Class)}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class PortMapperConfigurer<H extends HttpSecurityBuilder<H>>
@@ -88,7 +89,8 @@ public final class PortMapperConfigurer<H extends HttpSecurityBuilder<H>>
 	 * Allows specifying the HTTPS port for a given HTTP port when redirecting between
 	 * HTTP and HTTPS.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	public final class HttpPortMapping {

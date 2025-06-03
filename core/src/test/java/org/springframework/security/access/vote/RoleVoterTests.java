@@ -26,7 +26,7 @@ import org.springframework.security.core.Authentication;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class RoleVoterTests {
 

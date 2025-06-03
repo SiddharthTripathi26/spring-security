@@ -27,7 +27,8 @@ import org.springframework.security.authorization.AuthorizationManager;
  * Interface for <code>SecurityMetadataSource</code> implementations that are designed to
  * perform lookups keyed on <code>Method</code>s.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @see org.springframework.security.authorization.method.PreAuthorizeAuthorizationManager
  * @see org.springframework.security.authorization.method.PostAuthorizeAuthorizationManager
  * @deprecated Use the {@code use-authorization-manager} attribute for

@@ -20,7 +20,7 @@ package org.springframework.security.crypto.password;
  * Implementation of the MD4 message digest derived from the RSA Data Security, Inc, MD4
  * Message-Digest Algorithm.
  *
- * @author Alan Stewart
+ * Alan Stewart
  */
 class Md4 {
 

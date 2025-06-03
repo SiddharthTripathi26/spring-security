@@ -52,8 +52,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
  * Don't Recommend Scrypt</a> (for password storage)</li>
  * </ul>
  *
- * @author Shazin Sadakath
- * @author Rob Winch
+ * Shazin Sadakath Rob Winch
  *
  */
 public class SCryptPasswordEncoder implements PasswordEncoder {

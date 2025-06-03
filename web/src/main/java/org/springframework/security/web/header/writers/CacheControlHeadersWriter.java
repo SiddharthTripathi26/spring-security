@@ -35,7 +35,8 @@ import org.springframework.security.web.header.HeaderWriter;
  * <li>Expires: 0</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class CacheControlHeadersWriter implements HeaderWriter {

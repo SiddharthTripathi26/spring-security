@@ -31,7 +31,8 @@ import org.springframework.security.oauth2.core.user.DefaultOAuth2User;
 /**
  * This mixin class is used to serialize/deserialize {@link DefaultOAuth2User}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see DefaultOAuth2User
  * @see OAuth2ClientJackson2Module

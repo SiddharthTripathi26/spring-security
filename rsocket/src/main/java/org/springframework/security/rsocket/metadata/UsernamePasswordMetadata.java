@@ -25,7 +25,8 @@ import org.springframework.util.MimeType;
  * Represents a username and password that have been encoded into a
  * {@link Payload#metadata()}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public final class UsernamePasswordMetadata {

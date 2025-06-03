@@ -39,8 +39,8 @@ import org.springframework.web.server.WebFilterChain;
  * Detects if there is no {@code Authentication} object in the
  * {@code ReactiveSecurityContextHolder}, and populates it with one if needed.
  *
- * @author Ankur Pathak
- * @author Mathieu Ouellet
+ * Ankur Pathak Mathieu Ouellet
+ *
  * @since 5.2.0
  */
 public class AnonymousAuthenticationWebFilter implements WebFilter {

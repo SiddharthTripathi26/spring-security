@@ -26,7 +26,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Writes the {@code Permissions-Policy} response header with configured policy
  * directives.
  *
- * @author Christophe Gilles
+ * Christophe Gilles
+ *
  * @since 5.5
  */
 public final class PermissionsPolicyServerHttpHeadersWriter implements ServerHttpHeadersWriter {

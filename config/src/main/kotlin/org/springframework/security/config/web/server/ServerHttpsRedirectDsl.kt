@@ -24,7 +24,7 @@ import org.springframework.web.server.ServerWebExchange
  * A Kotlin DSL to configure [ServerHttpSecurity] HTTPS redirection rules using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property portMapper the [PortMapper] that specifies a custom HTTPS port to redirect to.
  */

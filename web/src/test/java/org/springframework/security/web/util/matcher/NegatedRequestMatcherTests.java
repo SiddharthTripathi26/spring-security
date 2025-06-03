@@ -27,7 +27,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 import static org.mockito.BDDMockito.given;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @ExtendWith(MockitoExtension.class)

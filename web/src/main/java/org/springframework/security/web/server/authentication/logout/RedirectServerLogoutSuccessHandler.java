@@ -29,7 +29,8 @@ import org.springframework.util.Assert;
 /**
  * Performs a redirect on log out success.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class RedirectServerLogoutSuccessHandler implements ServerLogoutSuccessHandler {

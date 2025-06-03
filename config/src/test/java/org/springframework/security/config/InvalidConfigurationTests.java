@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
  * particular invalid top-level elements. These are likely to fail after the namespace has
  * been updated using trang, but the spring-security.xsl transform has not been applied.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class InvalidConfigurationTests {
 

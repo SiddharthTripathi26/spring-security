@@ -29,7 +29,7 @@ import org.springframework.context.support.ResourceBundleMessageSource;
  * message source.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SpringSecurityMessageSource extends ResourceBundleMessageSource {
 

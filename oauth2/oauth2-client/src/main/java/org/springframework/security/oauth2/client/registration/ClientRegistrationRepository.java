@@ -25,7 +25,8 @@ package org.springframework.security.oauth2.client.registration;
  * store a sub-set copy of the <i>primary</i> client registration information externally
  * from the Authorization Server.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see ClientRegistration
  */

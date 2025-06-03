@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * the {@link #call()} method is invoked.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class DelegatingSecurityContextCallable<V> implements Callable<V> {

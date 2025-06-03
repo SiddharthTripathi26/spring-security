@@ -22,7 +22,7 @@ import java.util.Map;
 /**
  * Provides retrieval of {@link Acl} instances.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AclService {
 

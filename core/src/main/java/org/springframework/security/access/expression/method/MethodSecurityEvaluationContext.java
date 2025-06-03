@@ -32,9 +32,8 @@ import org.springframework.security.core.parameters.DefaultSecurityParameterName
  * method parameter values as variables (with the corresponding parameter names) if and
  * when they are required.
  *
- * @author Luke Taylor
- * @author Daniel Bustamante
- * @author Evgeniy Cheban
+ * Luke Taylor Daniel Bustamante Evgeniy Cheban
+ *
  * @since 3.0
  */
 class MethodSecurityEvaluationContext extends MethodBasedEvaluationContext {

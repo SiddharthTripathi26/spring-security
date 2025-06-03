@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * An implementation of {@link TaskScheduler} invoking it whenever the trigger indicates a
  * next execution time.
  *
- * @author Richard Valdivieso
+ * Richard Valdivieso
+ *
  * @since 5.1
  */
 public class DelegatingSecurityContextTaskScheduler implements TaskScheduler {

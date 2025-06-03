@@ -74,7 +74,8 @@ import org.springframework.web.accept.HeaderContentNegotiationStrategy;
  * <li>{@link RememberMeServices}</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class HttpBasicConfigurer<B extends HttpSecurityBuilder<B>>

@@ -24,7 +24,7 @@ import org.springframework.security.config.Elements;
 import org.springframework.util.StringUtils;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class JdbcUserServiceBeanDefinitionParser extends AbstractUserDetailsServiceBeanDefinitionParser {
 

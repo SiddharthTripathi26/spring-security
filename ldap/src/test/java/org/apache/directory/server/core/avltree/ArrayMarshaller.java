@@ -30,7 +30,8 @@ import org.slf4j.LoggerFactory;
 /**
  * Class to serialize the Array data.
  *
- * @author <a href="mailto:dev@directory.apache.org">Apache Directory Project</a>
+ * <a href="mailto:dev@directory.apache.org">Apache Directory Project</a>
+ *
  * @version $Rev$, $Date$
  */
 @SuppressWarnings("unchecked")

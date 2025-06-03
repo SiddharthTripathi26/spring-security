@@ -31,7 +31,8 @@ import org.springframework.web.reactive.function.client.WebClient;
  * uses {@link WebClient} when requesting an access token credential at the Authorization
  * Server's Token Endpoint.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.6
  * @see ReactiveOAuth2AccessTokenResponseClient
  * @see JwtBearerGrantRequest

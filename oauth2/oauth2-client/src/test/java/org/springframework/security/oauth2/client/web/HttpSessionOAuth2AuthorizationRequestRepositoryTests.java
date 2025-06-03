@@ -33,8 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link HttpSessionOAuth2AuthorizationRequestRepository}.
  *
- * @author Joe Grandja
- * @author Craig Andrews
+ * Joe Grandja Craig Andrews
  */
 public class HttpSessionOAuth2AuthorizationRequestRepositoryTests {
 

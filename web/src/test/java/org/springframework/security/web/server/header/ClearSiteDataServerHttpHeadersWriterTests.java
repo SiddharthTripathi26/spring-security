@@ -33,7 +33,8 @@ import org.springframework.web.server.ServerWebExchange;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author MD Sayem Ahmed
+ * MD Sayem Ahmed
+ *
  * @since 5.2
  */
 public class ClearSiteDataServerHttpHeadersWriterTests {

@@ -28,7 +28,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 public class HttpStatusServerEntryPointTests {

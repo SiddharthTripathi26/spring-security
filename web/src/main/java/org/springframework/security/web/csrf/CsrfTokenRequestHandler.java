@@ -29,7 +29,8 @@ import org.springframework.util.Assert;
  * interface may choose to perform additional tasks or customize how the token is made
  * available to the application through request attributes.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  * @see CsrfTokenRequestAttributeHandler
  */

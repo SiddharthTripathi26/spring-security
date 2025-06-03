@@ -53,7 +53,7 @@ import org.springframework.test.web.servlet.get
 /**
  * Tests for [RedirectionEndpointDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class RedirectionEndpointDslTests {

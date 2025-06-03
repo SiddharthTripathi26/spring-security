@@ -38,7 +38,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests {@link AffirmativeBased}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AffirmativeBasedTests {
 

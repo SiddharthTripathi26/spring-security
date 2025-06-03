@@ -28,8 +28,7 @@ import org.springframework.ldap.BadLdapGrammarException;
  * supported without reflection.
  * </p>
  *
- * @author Adam Skogman
- * @author Mattias Hellborg Arthursson
+ * Adam Skogman Mattias Hellborg Arthursson
  */
 final class LdapEncoder {
 

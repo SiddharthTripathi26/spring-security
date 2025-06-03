@@ -22,7 +22,8 @@ import jakarta.servlet.http.HttpServletRequest;
  * Thrown when an expected {@link CsrfToken} exists, but it does not match the value
  * present on the {@link HttpServletRequest}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 @SuppressWarnings("serial")

@@ -57,7 +57,7 @@ import static org.mockito.Mockito.spy;
 import static org.springframework.security.config.Customizer.withDefaults;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class AuthorizeRequestsTests {

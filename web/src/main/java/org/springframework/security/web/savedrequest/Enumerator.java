@@ -36,8 +36,7 @@ import java.util.NoSuchElementException;
  * This class is based on code in Apache Tomcat.
  * </p>
  *
- * @author Craig McClanahan
- * @author Andrey Grebnev
+ * Craig McClanahan Andrey Grebnev
  */
 public class Enumerator<T> implements Enumeration<T> {
 

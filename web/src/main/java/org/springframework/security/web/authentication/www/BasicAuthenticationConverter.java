@@ -36,7 +36,8 @@ import org.springframework.util.StringUtils;
  * can be authenticated. Null authentication possible if there was no Authorization header
  * with Basic authentication scheme.
  *
- * @author Sergey Bespalov
+ * Sergey Bespalov
+ *
  * @since 5.2.0
  */
 public class BasicAuthenticationConverter implements AuthenticationConverter {

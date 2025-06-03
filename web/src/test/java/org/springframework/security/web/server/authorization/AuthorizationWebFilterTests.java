@@ -36,7 +36,8 @@ import org.springframework.web.server.WebFilterChain;
 import static org.mockito.BDDMockito.given;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 @ExtendWith(MockitoExtension.class)

@@ -36,7 +36,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link AfterInvocationProviderManager}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 @SuppressWarnings("unchecked")
 public class AfterInvocationProviderManagerTests {

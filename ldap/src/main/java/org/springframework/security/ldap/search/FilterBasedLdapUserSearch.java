@@ -33,8 +33,8 @@ import org.springframework.util.Assert;
 /**
  * LdapUserSearch implementation which uses an Ldap filter to locate the user.
  *
- * @author Robert Sanders
- * @author Luke Taylor
+ * Robert Sanders Luke Taylor
+ *
  * @see SearchControls
  */
 public class FilterBasedLdapUserSearch implements LdapUserSearch {

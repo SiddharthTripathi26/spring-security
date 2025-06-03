@@ -37,7 +37,7 @@ import static org.assertj.core.api.Assertions.assertThatNoException;
  * Test class for {@link AclAuthorizationStrategyImpl} and {@link AclImpl} security
  * checks.
  *
- * @author Andrei Stefan
+ * Andrei Stefan
  */
 public class AclImplementationSecurityCheckTests {
 

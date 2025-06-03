@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatNoException;
 /**
  * Tests for {@link ObjectIdentityImpl}.
  *
- * @author Andrei Stefan
+ * Andrei Stefan
  */
 @SuppressWarnings("unused")
 public class ObjectIdentityImplTests {

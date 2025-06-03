@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for {@link JwsHeader}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class JwsHeaderTests {
 

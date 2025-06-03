@@ -30,7 +30,7 @@ import java.io.Serializable;
  * <tt>identity1==identity2</tt>.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface ObjectIdentity extends Serializable {
 

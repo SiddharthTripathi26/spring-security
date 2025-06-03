@@ -26,7 +26,7 @@ import org.springframework.security.core.authority.AuthorityUtils;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class RoleHierarchyAuthoritiesMapperTests {
 

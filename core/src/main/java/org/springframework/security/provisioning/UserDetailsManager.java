@@ -23,7 +23,8 @@ import org.springframework.security.core.userdetails.UserDetailsService;
  * An extension of the {@link UserDetailsService} which provides the ability to create new
  * users and update existing ones.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public interface UserDetailsManager extends UserDetailsService {

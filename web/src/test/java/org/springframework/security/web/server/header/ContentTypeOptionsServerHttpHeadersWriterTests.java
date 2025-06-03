@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link ContentTypeOptionsServerHttpHeadersWriter}
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
  */
 class ContentTypeOptionsServerHttpHeadersWriterTests {
 

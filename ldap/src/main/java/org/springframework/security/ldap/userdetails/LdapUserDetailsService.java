@@ -33,7 +33,7 @@ import org.springframework.util.Assert;
  * <tt>loadUserByUsername</tt> is created by the configured
  * <tt>UserDetailsContextMapper</tt>.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class LdapUserDetailsService implements UserDetailsService {
 

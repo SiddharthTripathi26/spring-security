@@ -26,9 +26,8 @@ import org.springframework.util.Assert;
  * {@code HeaderWriter} implementation for the X-Frame-Options headers. When using the
  * ALLOW-FROM directive the actual value is determined by a {@code AllowFromStrategy}.
  *
- * @author Marten Deinum
- * @author Rob Winch
- * @author Ankur Pathak
+ * Marten Deinum Rob Winch Ankur Pathak
+ *
  * @since 3.2
  * @see AllowFromStrategy
  */
@@ -107,7 +106,8 @@ public final class XFrameOptionsHeaderWriter implements HeaderWriter {
 	/**
 	 * The possible values for the X-Frame-Options header.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	public enum XFrameOptionsMode {

@@ -31,7 +31,7 @@ package org.springframework.security;
  * class or classes).
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class OtherTargetObject extends TargetObject implements ITargetObject {
 

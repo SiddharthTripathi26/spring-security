@@ -41,7 +41,8 @@ import org.springframework.security.core.Authentication;
  * transaction.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @see org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor
  * @see org.springframework.security.authorization.method.AuthorizationManagerAfterMethodInterceptor
  * @deprecated Use delegation with {@link AuthorizationManager}

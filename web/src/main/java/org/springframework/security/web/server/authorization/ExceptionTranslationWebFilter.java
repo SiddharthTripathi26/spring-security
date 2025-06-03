@@ -34,8 +34,8 @@ import org.springframework.web.server.WebFilter;
 import org.springframework.web.server.WebFilterChain;
 
 /**
- * @author Rob Winch
- * @author César Revert
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class ExceptionTranslationWebFilter implements WebFilter {

@@ -9,7 +9,7 @@ import org.gradle.api.tasks.TaskAction;
 import java.util.function.Consumer;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  */
 public class GlobalLockTask extends DefaultTask {
 	@TaskAction

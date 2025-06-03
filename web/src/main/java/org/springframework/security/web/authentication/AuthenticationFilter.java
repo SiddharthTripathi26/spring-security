@@ -63,7 +63,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * {@link AuthenticationFailureHandler} is invoked</li>
  * </ul>
  *
- * @author Sergey Bespalov
+ * Sergey Bespalov
+ *
  * @since 5.2.0
  */
 public class AuthenticationFilter extends OncePerRequestFilter {

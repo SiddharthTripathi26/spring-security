@@ -32,7 +32,8 @@ import org.springframework.security.rsocket.metadata.BearerTokenMetadata;
  * by extracting {@link BearerTokenMetadata#BEARER_AUTHENTICATION_MIME_TYPE} from the
  * metadata.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class BearerPayloadExchangeConverter implements PayloadExchangeAuthenticationConverter {

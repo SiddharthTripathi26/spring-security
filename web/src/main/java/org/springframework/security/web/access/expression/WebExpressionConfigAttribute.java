@@ -24,7 +24,8 @@ import org.springframework.security.web.FilterInvocation;
 /**
  * Simple expression configuration attribute for use in web request authorizations.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 class WebExpressionConfigAttribute implements ConfigAttribute, EvaluationContextPostProcessor<FilterInvocation> {

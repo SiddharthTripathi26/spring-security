@@ -26,7 +26,7 @@ import org.springframework.security.acls.model.Permission;
  * Methods return <code>this</code>, in order to facilitate method chaining.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class CumulativePermission extends AbstractPermission {
 

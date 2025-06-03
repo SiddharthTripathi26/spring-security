@@ -57,8 +57,7 @@ import org.springframework.util.Assert;
  * in-memory and reusing them. If so, make sure you return a copy from your
  * {@code UserDetailsService} each time it is invoked.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public class User implements UserDetails, CredentialsContainer {
 

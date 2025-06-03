@@ -29,8 +29,7 @@ import org.springframework.security.config.BeanIds;
 import org.springframework.security.web.debug.DebugFilter;
 
 /**
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
  */
 public class SecurityDebugBeanFactoryPostProcessor implements BeanDefinitionRegistryPostProcessor {
 

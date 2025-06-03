@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
 /**
  * Provides authorization of the {@link PayloadExchange}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class AuthorizationPayloadInterceptor implements PayloadInterceptor, Ordered {

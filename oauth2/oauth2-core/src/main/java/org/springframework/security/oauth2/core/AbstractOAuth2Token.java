@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * Base class for OAuth 2.0 Token implementations.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2Token
  * @see OAuth2AccessToken

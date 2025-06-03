@@ -33,7 +33,8 @@ import org.springframework.util.CollectionUtils;
  * {@link OAuth2AuthorizedClientProvider} when attempting to authorize (or re-authorize)
  * an OAuth 2.0 Client.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClientProvider
  */

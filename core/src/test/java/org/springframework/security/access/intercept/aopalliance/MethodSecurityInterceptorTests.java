@@ -62,8 +62,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link MethodSecurityInterceptor}.
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
  */
 @SuppressWarnings("unchecked")
 public class MethodSecurityInterceptorTests {

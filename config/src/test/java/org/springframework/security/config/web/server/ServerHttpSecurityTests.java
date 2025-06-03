@@ -98,8 +98,8 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 import static org.springframework.security.config.Customizer.withDefaults;
 
 /**
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 5.0
  */
 @ExtendWith(MockitoExtension.class)

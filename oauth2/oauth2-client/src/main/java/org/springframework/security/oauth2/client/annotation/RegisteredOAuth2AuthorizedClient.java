@@ -41,7 +41,8 @@ import org.springframework.security.oauth2.client.web.method.annotation.OAuth2Au
  * }
  * </pre>
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AuthorizedClientArgumentResolver
  */

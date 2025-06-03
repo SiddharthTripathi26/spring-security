@@ -19,7 +19,8 @@ package org.springframework.security.saml2.provider.service.authentication.logou
 /**
  * Validates SAML 2.0 Logout Responses
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public interface Saml2LogoutResponseValidator {

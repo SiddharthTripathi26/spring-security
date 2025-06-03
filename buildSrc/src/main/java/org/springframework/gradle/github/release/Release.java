@@ -19,7 +19,7 @@ package org.springframework.gradle.github.release;
 import com.google.gson.annotations.SerializedName;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class Release {
 	@SerializedName("tag_name")

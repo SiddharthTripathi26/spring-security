@@ -39,7 +39,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests scenarios with multiple &lt;http&gt; elements.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class MultiHttpBlockConfigTests {

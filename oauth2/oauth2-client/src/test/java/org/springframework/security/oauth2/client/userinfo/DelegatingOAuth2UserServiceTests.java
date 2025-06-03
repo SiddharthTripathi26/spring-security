@@ -32,7 +32,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link DelegatingOAuth2UserService}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class DelegatingOAuth2UserServiceTests {
 

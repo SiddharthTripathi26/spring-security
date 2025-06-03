@@ -25,7 +25,7 @@ import org.springframework.security.ldap.userdetails.LdapAuthoritiesPopulator;
 import org.springframework.security.ldap.userdetails.PersonContextMapper;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class NamespaceLdapAuthenticationProviderTestsConfigs {

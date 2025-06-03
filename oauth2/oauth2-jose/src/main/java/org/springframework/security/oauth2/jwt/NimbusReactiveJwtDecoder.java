@@ -77,8 +77,8 @@ import org.springframework.web.reactive.function.client.WebClient;
  * <p>
  * <b>NOTE:</b> This implementation uses the Nimbus JOSE + JWT SDK internally.
  *
- * @author Rob Winch
- * @author Joe Grandja
+ * Rob Winch Joe Grandja
+ *
  * @since 5.1
  * @see ReactiveJwtDecoder
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7519">JSON Web Token

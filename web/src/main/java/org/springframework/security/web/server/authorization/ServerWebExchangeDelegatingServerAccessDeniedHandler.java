@@ -32,7 +32,8 @@ import org.springframework.web.server.ServerWebExchange;
  * A {@link ServerAccessDeniedHandler} which delegates to multiple
  * {@link ServerAccessDeniedHandler}s based on a {@link ServerWebExchangeMatcher}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public class ServerWebExchangeDelegatingServerAccessDeniedHandler implements ServerAccessDeniedHandler {

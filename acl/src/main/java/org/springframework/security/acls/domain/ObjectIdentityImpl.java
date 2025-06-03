@@ -29,7 +29,7 @@ import org.springframework.util.ClassUtils;
  * Uses <code>String</code>s to store the identity of the domain object instance. Also
  * offers a constructor that uses reflection to build the identity information.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class ObjectIdentityImpl implements ObjectIdentity {
 

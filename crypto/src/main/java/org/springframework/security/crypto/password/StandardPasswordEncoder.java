@@ -39,8 +39,8 @@ import org.springframework.security.crypto.util.EncodingUtils;
  * {@link org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder} is a better
  * choice both in terms of security and interoperability with other languages.
  *
- * @author Keith Donald
- * @author Luke Taylor
+ * Keith Donald Luke Taylor
+ *
  * @deprecated Digest based password encoding is not considered secure. Instead use an
  * adaptive one way function like BCryptPasswordEncoder, Pbkdf2PasswordEncoder, or
  * SCryptPasswordEncoder. Even better use {@link DelegatingPasswordEncoder} which supports

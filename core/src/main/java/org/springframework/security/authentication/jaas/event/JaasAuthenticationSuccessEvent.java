@@ -24,7 +24,7 @@ import org.springframework.security.core.Authentication;
  * JaasAuthenticationProvider} after successfully logging the user into the LoginContext,
  * handling all callbacks, and calling all AuthorityGranters.
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class JaasAuthenticationSuccessEvent extends JaasAuthenticationEvent {
 

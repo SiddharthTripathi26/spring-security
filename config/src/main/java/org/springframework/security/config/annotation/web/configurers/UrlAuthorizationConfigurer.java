@@ -81,8 +81,7 @@ import org.springframework.util.Assert;
  * <li>AuthenticationManager</li>
  * </ul>
  *
- * @param <H> the type of {@link HttpSecurityBuilder} that is being configured
- * @author Rob Winch
+ * @param <H> the type of {@link HttpSecurityBuilder} that is being configured Rob Winch
  * @since 3.2
  * @see ExpressionUrlAuthorizationConfigurer
  * @deprecated Use {@link AuthorizeHttpRequestsConfigurer} instead
@@ -248,7 +247,8 @@ public final class UrlAuthorizationConfigurer<H extends HttpSecurityBuilder<H>>
 	 * Maps the specified {@link RequestMatcher} instances to {@link ConfigAttribute}
 	 * instances.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	public class AuthorizedUrl {

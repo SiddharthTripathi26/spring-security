@@ -30,8 +30,8 @@ import org.springframework.security.access.intercept.aopalliance.MethodSecurityI
  * your aspect. Alternatively you can use one of the pre-defined aspects from the aspects
  * module.
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
+ *
  * @since 3.0.3
  * @deprecated This class will be removed from the public API. Please either use
  * `spring-security-aspects`, Spring Security's method security support or create your own

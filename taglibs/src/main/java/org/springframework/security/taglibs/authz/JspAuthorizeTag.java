@@ -43,7 +43,8 @@ import org.springframework.security.web.FilterInvocation;
 /**
  * A JSP {@link Tag} implementation of {@link AbstractAuthorizeTag}.
  *
- * @author Rossen Stoyanchev
+ * Rossen Stoyanchev
+ *
  * @since 3.1.0
  * @see AbstractAuthorizeTag
  */

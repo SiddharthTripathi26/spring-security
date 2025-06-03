@@ -23,7 +23,8 @@ import org.springframework.context.ApplicationEvent;
 /**
  * An event that represents a change in {@link SecurityContext}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public class SecurityContextChangedEvent extends ApplicationEvent {

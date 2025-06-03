@@ -30,7 +30,8 @@ import org.springframework.security.crypto.password.PasswordEncoder;
  * not yet configured and there is only a single Bean of that type. Optionally, if a
  * {@link PasswordEncoder} is defined will wire this up too.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1
  */
 @Order(InitializeUserDetailsBeanManagerConfigurer.DEFAULT_ORDER)

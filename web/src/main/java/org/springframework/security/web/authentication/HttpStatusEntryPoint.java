@@ -29,7 +29,8 @@ import org.springframework.util.Assert;
  * response. Useful for JavaScript clients which cannot use Basic authentication since the
  * browser intercepts the response.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class HttpStatusEntryPoint implements AuthenticationEntryPoint {

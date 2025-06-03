@@ -40,7 +40,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  *
  * Can also be configured for custom ports using {@link PortMapper}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public final class HttpsRedirectWebFilter implements WebFilter {

@@ -37,7 +37,8 @@ import org.springframework.web.context.request.async.CallableProcessingIntercept
  * in the {@link #postProcess(NativeWebRequest, Callable, Object)} method.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class SecurityContextCallableProcessingInterceptor implements CallableProcessingInterceptor {

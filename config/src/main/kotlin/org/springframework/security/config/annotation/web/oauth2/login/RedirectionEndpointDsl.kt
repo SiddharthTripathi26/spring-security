@@ -23,7 +23,7 @@ import org.springframework.security.config.annotation.web.configurers.oauth2.cli
  * A Kotlin DSL to configure the Authorization Server's Redirection Endpoint using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property baseUri the URI where the authorization response will be processed.
  */

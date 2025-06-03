@@ -81,7 +81,8 @@ import org.springframework.util.Assert;
  * &lt;/bean&gt;
  * </pre>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @see AbstractJaasAuthenticationProvider
  * @see InMemoryConfiguration
  */

@@ -25,7 +25,8 @@ import org.springframework.security.web.server.WebFilterExchange;
  * Strategy for when log out was successfully performed (typically after
  * {@link ServerLogoutHandler} is invoked).
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  * @see ServerLogoutHandler
  */

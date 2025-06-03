@@ -30,7 +30,8 @@ import org.springframework.web.server.WebFilter;
  * Provides a convenient mechanism for running {@link WebTestClient} against
  * {@link WebFilter}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  *
  */

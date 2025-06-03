@@ -48,7 +48,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link PostFilterAuthorizationMethodInterceptor}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 public class PostFilterAuthorizationMethodInterceptorTests {
 

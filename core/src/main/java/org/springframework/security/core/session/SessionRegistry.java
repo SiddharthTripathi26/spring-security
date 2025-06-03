@@ -21,7 +21,7 @@ import java.util.List;
 /**
  * Maintains a registry of <code>SessionInformation</code> instances.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface SessionRegistry {
 

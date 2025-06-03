@@ -31,8 +31,8 @@ import org.springframework.util.Assert;
  * A Reactive {@link ClientRegistrationRepository} that stores
  * {@link ClientRegistration}(s) in-memory.
  *
- * @author Rob Winch
- * @author Ebert Toribio
+ * Rob Winch Ebert Toribio
+ *
  * @since 5.1
  * @see ClientRegistrationRepository
  * @see ClientRegistration

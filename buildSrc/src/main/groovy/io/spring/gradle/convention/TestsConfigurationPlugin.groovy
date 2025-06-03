@@ -27,7 +27,7 @@ import org.gradle.jvm.tasks.Jar
  * testCompile project(path: ':foo', configuration: 'tests')
  * </code>
  *
- * @author Rob Winch
+ *  Rob Winch
  */
 public class TestsConfigurationPlugin implements Plugin<Project> {
 	@Override

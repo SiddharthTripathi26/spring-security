@@ -28,7 +28,8 @@ import reactor.core.publisher.Mono;
  * (JWE) structure. Therefore, implementors are responsible for verifying a JWS and/or
  * decrypting a JWE.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see Jwt
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7519">JSON Web Token

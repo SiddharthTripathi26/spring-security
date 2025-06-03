@@ -32,7 +32,8 @@ import com.fasterxml.jackson.databind.node.ArrayNode;
 /**
  * Custom deserializer for {@link UnmodifiableListDeserializer}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0.2
  * @see UnmodifiableListMixin
  */

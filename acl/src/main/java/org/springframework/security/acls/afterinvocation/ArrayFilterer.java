@@ -30,8 +30,7 @@ import org.springframework.core.log.LogMessage;
 /**
  * A filter used to filter arrays.
  *
- * @author Ben Alex
- * @author Paulo Neves
+ * Ben Alex Paulo Neves
  */
 class ArrayFilterer<T> implements Filterer<T> {
 

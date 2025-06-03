@@ -24,7 +24,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Inserts Cross-Origin-Resource-Policy headers.
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 5.7
  * @see <a href=
  * "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cross-Origin-Resource-Policy">

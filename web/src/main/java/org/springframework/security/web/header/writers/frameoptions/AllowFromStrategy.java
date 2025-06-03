@@ -22,7 +22,8 @@ import jakarta.servlet.http.HttpServletRequest;
  * Strategy interfaces used by the {@code FrameOptionsHeaderWriter} to determine the
  * actual value to use for the X-Frame-Options header when using the ALLOW-FROM directive.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 3.2
  * @deprecated ALLOW-FROM is an obsolete directive that no longer works in modern
  * browsers. Instead use Content-Security-Policy with the <a href=

@@ -24,8 +24,8 @@ import jakarta.servlet.ServletException;
  * Determines the behaviour of the {@code ConcurrentSessionFilter} when an expired session
  * is detected in the {@code ConcurrentSessionFilter}.
  *
- * @author Marten Deinum
- * @author Rob Winch
+ * Marten Deinum Rob Winch
+ *
  * @since 4.2.0
  */
 public interface SessionInformationExpiredStrategy {

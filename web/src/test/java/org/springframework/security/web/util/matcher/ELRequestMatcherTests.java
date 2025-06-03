@@ -23,7 +23,8 @@ import org.springframework.mock.web.MockHttpServletRequest;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Mike Wiesner
+ * Mike Wiesner
+ *
  * @since 3.0.2
  */
 public class ELRequestMatcherTests {

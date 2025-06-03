@@ -30,7 +30,8 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link WebSecurityExpressionRoot}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class WebSecurityExpressionRootTests {

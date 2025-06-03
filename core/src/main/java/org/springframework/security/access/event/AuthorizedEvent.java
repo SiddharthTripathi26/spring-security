@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * Published just before the secure object attempts to proceed.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Use
  * {@link org.springframework.security.authorization.event.AuthorizationGrantedEvent}
  * instead

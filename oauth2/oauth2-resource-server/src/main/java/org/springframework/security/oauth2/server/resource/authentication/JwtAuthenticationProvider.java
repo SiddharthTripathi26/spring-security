@@ -54,8 +54,8 @@ import org.springframework.util.Assert;
  * {@link Collection} of {@link String}s and prepend the "SCOPE_" keyword, adding as
  * {@link GrantedAuthority}s.
  *
- * @author Josh Cummings
- * @author Joe Grandja
+ * Josh Cummings Joe Grandja
+ *
  * @since 5.1
  * @see AuthenticationProvider
  * @see JwtDecoder

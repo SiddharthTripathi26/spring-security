@@ -23,7 +23,8 @@ import org.springframework.core.convert.TypeDescriptor;
 import org.springframework.core.convert.converter.GenericConverter;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  */
 final class ObjectToBooleanConverter implements GenericConverter {

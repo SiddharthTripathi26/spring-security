@@ -41,8 +41,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * efficiency and provides better flexibility by allowing different authentication
  * mechanisms to choose individually if authentication should be persisted.
  *
- * @author Rob Winch
- * @author Marcus da Coregio
+ * Rob Winch Marcus da Coregio
+ *
  * @since 5.7
  */
 public class SecurityContextHolderFilter extends GenericFilterBean {

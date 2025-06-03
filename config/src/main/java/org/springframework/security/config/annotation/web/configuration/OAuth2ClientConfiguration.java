@@ -44,7 +44,8 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
  * This {@code Configuration} is conditionally imported by {@link OAuth2ImportSelector}
  * when the {@code spring-security-oauth2-client} module is present on the classpath.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2ImportSelector
  */

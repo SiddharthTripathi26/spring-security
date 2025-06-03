@@ -42,7 +42,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link OpenSamlLogoutRequestValidator}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class OpenSamlLogoutRequestValidatorTests {
 

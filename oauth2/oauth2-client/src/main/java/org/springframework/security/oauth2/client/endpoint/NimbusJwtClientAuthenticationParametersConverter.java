@@ -61,9 +61,8 @@ import org.springframework.util.MultiValueMap;
  * <p>
  * <b>NOTE:</b> This implementation uses the Nimbus JOSE + JWT SDK.
  *
- * @param <T> the type of {@link AbstractOAuth2AuthorizationGrantRequest}
- * @author Joe Grandja
- * @author Steve Riesenberg
+ * @param <T> the type of {@link AbstractOAuth2AuthorizationGrantRequest} Joe Grandja
+ * Steve Riesenberg
  * @since 5.5
  * @see Converter
  * @see com.nimbusds.jose.jwk.JWK

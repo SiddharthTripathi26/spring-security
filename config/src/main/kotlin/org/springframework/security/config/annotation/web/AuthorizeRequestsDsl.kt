@@ -28,7 +28,7 @@ import org.springframework.web.servlet.handler.HandlerMappingIntrospector
 /**
  * A Kotlin DSL to configure [HttpSecurity] request authorization using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  */
 class AuthorizeRequestsDsl : AbstractRequestMatcherDsl() {

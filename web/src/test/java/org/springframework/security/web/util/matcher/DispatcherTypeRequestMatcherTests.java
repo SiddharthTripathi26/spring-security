@@ -26,7 +26,7 @@ import org.springframework.mock.web.MockHttpServletRequest;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Nick McKinney
+ * Nick McKinney
  */
 public class DispatcherTypeRequestMatcherTests {
 

@@ -36,8 +36,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  *
  * The {@link DefaultSavedRequest} class is used as the implementation.
  *
- * @author Luke Taylor
- * @author Eddú Meléndez
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class HttpSessionRequestCache implements RequestCache {

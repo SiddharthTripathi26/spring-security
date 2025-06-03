@@ -48,7 +48,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OpenSamlLogoutRequestResolver}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class OpenSamlLogoutRequestResolverTests {
 

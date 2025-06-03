@@ -30,7 +30,8 @@ import org.springframework.web.context.ServletContextAware;
  * An implementation of {@link WebInvocationPrivilegeEvaluator} which delegates the checks
  * to an instance of {@link AuthorizationManager}
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 5.5.5
  */
 public final class AuthorizationManagerWebInvocationPrivilegeEvaluator

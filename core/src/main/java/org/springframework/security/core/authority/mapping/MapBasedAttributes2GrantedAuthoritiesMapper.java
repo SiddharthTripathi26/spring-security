@@ -37,7 +37,7 @@ import org.springframework.util.StringUtils;
  * one-to-one and one-to-many mappings. The granted authorities to map to can be supplied
  * either as a String or as a GrantedAuthority object.
  *
- * @author Ruud Senden
+ * Ruud Senden
  */
 public class MapBasedAttributes2GrantedAuthoritiesMapper
 		implements Attributes2GrantedAuthoritiesMapper, MappableAttributesRetriever, InitializingBean {

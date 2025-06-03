@@ -36,8 +36,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * DelegatingLogoutSuccessHandlerTests Tests
  *
- * @author Shazin Sadakath
- * @author Rob Winch
+ * Shazin Sadakath Rob Winch
  */
 @ExtendWith(MockitoExtension.class)
 public class DelegatingLogoutSuccessHandlerTests {

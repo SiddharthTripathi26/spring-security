@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * An {@link AbstractAuthenticationToken} for OAuth 2.0 Login, which leverages the OAuth
  * 2.0 Authorization Code Grant Flow.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AbstractAuthenticationToken
  * @see OAuth2User

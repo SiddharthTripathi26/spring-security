@@ -27,8 +27,8 @@ import org.springframework.security.access.prepost.PrePostInvocationAttributeFac
  * {@link PrePostInvocationAttributeFactory} which interprets the annotation value as an
  * expression to be evaluated at runtime.
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
+ *
  * @since 3.0
  * @deprecated Use {@link org.springframework.security.authorization.AuthorizationManager}
  * interceptors instead

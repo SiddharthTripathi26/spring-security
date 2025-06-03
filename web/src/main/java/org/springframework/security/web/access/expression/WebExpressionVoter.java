@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
 /**
  * Voter which handles web authorisation decisions.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use {@link WebExpressionAuthorizationManager} instead
  */

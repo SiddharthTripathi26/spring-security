@@ -51,7 +51,8 @@ import org.springframework.util.StringUtils;
 /**
  * SAML 2.0 Single Logout {@link BeanDefinitionParser}
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
+ *
  * @since 5.7
  */
 final class Saml2LogoutBeanDefinitionParser implements BeanDefinitionParser {

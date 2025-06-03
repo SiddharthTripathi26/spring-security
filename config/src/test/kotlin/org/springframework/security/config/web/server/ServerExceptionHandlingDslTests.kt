@@ -39,7 +39,7 @@ import java.util.*
 /**
  * Tests for [ServerExceptionHandlingDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerExceptionHandlingDslTests {

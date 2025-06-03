@@ -28,7 +28,7 @@ import org.springframework.security.core.authority.AuthorityUtils;
  * account status: valid, locked, disabled, credentialsExpired, expired. All passwords are
  * "".
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class MockUserDetailsService implements UserDetailsService {
 

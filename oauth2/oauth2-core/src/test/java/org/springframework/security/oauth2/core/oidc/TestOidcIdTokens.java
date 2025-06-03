@@ -21,7 +21,7 @@ import java.time.Instant;
 /**
  * Test {@link OidcIdToken}s
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public final class TestOidcIdTokens {
 

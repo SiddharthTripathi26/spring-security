@@ -19,7 +19,8 @@ package org.springframework.security.ldap.server;
 /**
  * Provides lifecycle services for an embedded LDAP server.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
+ *
  * @since 5.7
  */
 public interface EmbeddedLdapServerContainer {

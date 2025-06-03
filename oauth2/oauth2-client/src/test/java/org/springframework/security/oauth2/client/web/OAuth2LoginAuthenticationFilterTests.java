@@ -73,7 +73,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for {@link OAuth2LoginAuthenticationFilter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2LoginAuthenticationFilterTests {
 

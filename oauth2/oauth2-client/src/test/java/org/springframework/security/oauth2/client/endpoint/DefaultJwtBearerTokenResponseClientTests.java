@@ -46,8 +46,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link DefaultJwtBearerTokenResponseClient}.
  *
- * @author Hassene Laaribi
- * @author Joe Grandja
+ * Hassene Laaribi Joe Grandja
  */
 public class DefaultJwtBearerTokenResponseClientTests {
 

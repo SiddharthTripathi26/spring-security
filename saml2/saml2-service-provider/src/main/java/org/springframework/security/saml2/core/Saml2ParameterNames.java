@@ -21,7 +21,8 @@ package org.springframework.security.saml2.core;
  * Authentication Request, Assertion Consumer Response, Logout Request, and Logout
  * Response endpoints.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see <a target="_blank" href=
  * "https://docs.oasis-open.org/security/saml/v2.0/saml-bindings-2.0-os.pdf">SAML 2.0

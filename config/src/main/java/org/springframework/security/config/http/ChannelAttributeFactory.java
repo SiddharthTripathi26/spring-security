@@ -27,7 +27,8 @@ import org.springframework.security.web.access.channel.ChannelDecisionManagerImp
  * Used as a factory bean to create config attribute values for the
  * <tt>requires-channel</tt> attribute.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public final class ChannelAttributeFactory {

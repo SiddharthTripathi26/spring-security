@@ -69,7 +69,8 @@ import org.springframework.util.CollectionUtils;
  * {@link Runnable}.</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @see SecurityContextHolderAwareRequestFilter
  * @see Servlet3SecurityContextHolderAwareRequestWrapper
  * @see SecurityContextAsyncContext

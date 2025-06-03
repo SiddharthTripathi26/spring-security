@@ -35,7 +35,7 @@ import org.springframework.security.messaging.handler.invocation.ResolvableMetho
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class CurrentSecurityContextArgumentResolverTests {
 

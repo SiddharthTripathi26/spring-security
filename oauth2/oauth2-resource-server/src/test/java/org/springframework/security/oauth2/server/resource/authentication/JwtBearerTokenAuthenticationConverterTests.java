@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link JwtBearerTokenAuthenticationConverter}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class JwtBearerTokenAuthenticationConverterTests {
 

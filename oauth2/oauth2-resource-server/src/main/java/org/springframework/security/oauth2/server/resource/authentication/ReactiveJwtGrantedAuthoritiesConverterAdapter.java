@@ -33,7 +33,8 @@ import org.springframework.util.Assert;
  * Collection&lt;GrantedAuthority&gt;&gt;} being adapted is non-blocking.
  * </p>
  *
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.2
  * @see JwtGrantedAuthoritiesConverter
  */

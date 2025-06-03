@@ -84,8 +84,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  * {@link OAuth2AuthorizedClientRepository}.</li>
  * </ul>
  *
- * @author Joe Grandja
- * @author Parikshit Dutta
+ * Joe Grandja Parikshit Dutta
+ *
  * @since 5.1
  * @see OAuth2AuthorizationCodeAuthenticationToken
  * @see OAuth2AuthorizationCodeAuthenticationProvider

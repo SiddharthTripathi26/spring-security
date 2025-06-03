@@ -28,8 +28,7 @@ import org.springframework.util.Assert;
  * By default the implementation will assume 80:443 and 8080:8443 are HTTP:HTTPS pairs
  * respectively. If different pairs are required, use {@link #setPortMappings(Map)}.
  *
- * @author Ben Alex
- * @author colin sampaleanu
+ * Ben Alex colin sampaleanu
  */
 public class PortMapperImpl implements PortMapper {
 

@@ -42,7 +42,7 @@ import jakarta.servlet.http.HttpServletRequest;
  * make sure they are always removed, to avoid the risk of URL matching rules being
  * bypassed by the malicious addition of parameters to the path component.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 final class RequestWrapper extends FirewalledRequest {
 
@@ -128,7 +128,7 @@ final class RequestWrapper extends FirewalledRequest {
 	 * It then delegates work to the {@link RequestDispatcher} from the original
 	 * {@link HttpServletRequest}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
 	 */
 	private class FirewalledRequestAwareRequestDispatcher implements RequestDispatcher {
 

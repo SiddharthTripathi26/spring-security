@@ -31,8 +31,8 @@ import org.springframework.util.Assert;
  * The {@link Jwt JWT} Claims Set is a JSON object representing the claims conveyed by a
  * JSON Web Token.
  *
- * @author Anoop Garlapati
- * @author Joe Grandja
+ * Anoop Garlapati Joe Grandja
+ *
  * @since 5.6
  * @see Jwt
  * @see JwtClaimAccessor

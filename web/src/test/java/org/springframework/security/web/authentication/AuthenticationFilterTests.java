@@ -56,7 +56,8 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Sergey Bespalov
+ * Sergey Bespalov
+ *
  * @since 5.2.0
  */
 @ExtendWith(MockitoExtension.class)

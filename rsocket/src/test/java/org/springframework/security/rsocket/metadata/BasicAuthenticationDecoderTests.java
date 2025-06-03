@@ -29,7 +29,7 @@ import org.springframework.util.MimeType;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class BasicAuthenticationDecoderTests {
 

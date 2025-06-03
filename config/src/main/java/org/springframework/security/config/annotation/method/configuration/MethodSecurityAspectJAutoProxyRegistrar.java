@@ -34,7 +34,8 @@ import org.springframework.core.type.AnnotationMetadata;
  * EnableAspectJAutoProxy.
  * </p>
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.8
  */
 class MethodSecurityAspectJAutoProxyRegistrar implements ImportBeanDefinitionRegistrar {

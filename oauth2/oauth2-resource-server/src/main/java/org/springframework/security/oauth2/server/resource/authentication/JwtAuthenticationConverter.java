@@ -26,10 +26,8 @@ import org.springframework.security.oauth2.jwt.JwtClaimNames;
 import org.springframework.util.Assert;
 
 /**
- * @author Rob Winch
- * @author Josh Cummings
- * @author Evgeniy Cheban
- * @author Olivier Antoine
+ * Rob Winch Josh Cummings Evgeniy Cheban Olivier Antoine
+ *
  * @since 5.1
  */
 public class JwtAuthenticationConverter implements Converter<Jwt, AbstractAuthenticationToken> {

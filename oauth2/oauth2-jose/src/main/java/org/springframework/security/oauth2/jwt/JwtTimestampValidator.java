@@ -39,7 +39,8 @@ import org.springframework.util.Assert;
  * destination, say the Resource Server, there is a default clock leeway exercised when
  * deciding if the current time is within the Jwt's specified operating window
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  * @see Jwt
  * @see OAuth2TokenValidator

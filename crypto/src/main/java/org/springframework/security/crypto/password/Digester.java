@@ -25,8 +25,7 @@ import java.security.NoSuchAlgorithmException;
  * Performs the configured number of iterations of the hashing algorithm per digest to aid
  * in protecting against brute force attacks.
  *
- * @author Keith Donald
- * @author Luke Taylor
+ * Keith Donald Luke Taylor
  */
 final class Digester {
 

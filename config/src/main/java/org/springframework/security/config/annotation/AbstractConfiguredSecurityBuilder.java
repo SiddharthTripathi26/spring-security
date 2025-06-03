@@ -46,8 +46,7 @@ import org.springframework.web.filter.DelegatingFilterProxy;
  * </p>
  *
  * @param <O> The object that this builder returns
- * @param <B> The type of this builder (that is returned by the base class)
- * @author Rob Winch
+ * @param <B> The type of this builder (that is returned by the base class) Rob Winch
  * @see WebSecurity
  */
 public abstract class AbstractConfiguredSecurityBuilder<O, B extends SecurityBuilder<O>>
@@ -377,7 +376,8 @@ public abstract class AbstractConfiguredSecurityBuilder<O, B extends SecurityBui
 	/**
 	 * The build state for the application
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	private enum BuildState {

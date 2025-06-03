@@ -55,7 +55,8 @@ import org.springframework.web.filter.CorsFilter;
  * An internal use only {@link Comparator} that sorts the Security {@link Filter}
  * instances to ensure they are in the correct order.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 

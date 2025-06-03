@@ -23,7 +23,7 @@ import org.springframework.security.core.AuthenticationException;
  * Application event which indicates authentication failure due to there being no
  * registered <code>AuthenticationProvider</code> that can process the request.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationFailureProviderNotFoundEvent extends AbstractAuthenticationFailureEvent {
 

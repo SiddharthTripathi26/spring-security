@@ -20,7 +20,7 @@ import org.springframework.context.ApplicationListener;
 import org.springframework.security.core.session.SessionCreationEvent;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class TestBusinessBeanImpl implements TestBusinessBean, ApplicationListener<SessionCreationEvent> {
 

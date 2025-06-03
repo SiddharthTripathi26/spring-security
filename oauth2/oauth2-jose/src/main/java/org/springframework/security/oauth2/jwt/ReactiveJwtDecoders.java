@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * <a href="https://tools.ietf.org/html/rfc8414#section-3.1">Authorization Server Metadata
  * Request</a> based on provided issuer and method invoked.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  */
 public final class ReactiveJwtDecoders {

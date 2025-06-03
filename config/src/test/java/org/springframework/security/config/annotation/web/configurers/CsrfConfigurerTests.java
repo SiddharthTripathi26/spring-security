@@ -99,11 +99,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link CsrfConfigurer}
  *
- * @author Rob Winch
- * @author Eleftheria Stein
- * @author Michael Vitz
- * @author Sam Simmons
- * @author Steve Riesenberg
+ * Rob Winch Eleftheria Stein Michael Vitz Sam Simmons Steve Riesenberg
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class CsrfConfigurerTests {

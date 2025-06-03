@@ -27,7 +27,7 @@ import org.springframework.util.Assert;
  * Stores a {@code String} representation of an authority granted to the
  * {@link org.springframework.security.core.Authentication Authentication} object.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public final class SimpleGrantedAuthority implements GrantedAuthority {
 

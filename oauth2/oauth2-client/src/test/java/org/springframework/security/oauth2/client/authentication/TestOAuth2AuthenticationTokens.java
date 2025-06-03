@@ -22,7 +22,8 @@ import org.springframework.security.oauth2.core.user.DefaultOAuth2User;
 import org.springframework.security.oauth2.core.user.TestOAuth2Users;
 
 /**
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 public final class TestOAuth2AuthenticationTokens {

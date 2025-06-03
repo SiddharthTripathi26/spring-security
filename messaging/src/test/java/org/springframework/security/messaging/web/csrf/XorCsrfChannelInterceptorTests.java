@@ -37,7 +37,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link XorCsrfChannelInterceptor}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
  */
 public class XorCsrfChannelInterceptorTests {
 

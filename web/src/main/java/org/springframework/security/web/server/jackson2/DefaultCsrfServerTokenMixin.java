@@ -31,7 +31,8 @@ import com.fasterxml.jackson.annotation.JsonTypeInfo;
  * 		mapper.registerModule(new WebServerJackson2Module());
  * </pre>
  *
- * @author Boris Finkelshteyn
+ * Boris Finkelshteyn
+ *
  * @since 5.1
  * @see WebServerJackson2Module
  */

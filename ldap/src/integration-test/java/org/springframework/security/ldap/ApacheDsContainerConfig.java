@@ -23,7 +23,7 @@ import org.springframework.ldap.core.ContextSource;
 import org.springframework.security.ldap.server.ApacheDSContainer;
 
 /**
- * @author Eddú Meléndez
+ *
  */
 @Configuration
 public class ApacheDsContainerConfig implements DisposableBean {

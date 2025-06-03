@@ -41,8 +41,8 @@ import org.springframework.util.StringUtils;
 import org.springframework.util.xml.DomUtils;
 
 /**
- * @author Ruby Hartono
- * @author Evgeniy Cheban
+ * Ruby Hartono Evgeniy Cheban
+ *
  * @since 5.3
  */
 public final class ClientRegistrationsBeanDefinitionParser implements BeanDefinitionParser {

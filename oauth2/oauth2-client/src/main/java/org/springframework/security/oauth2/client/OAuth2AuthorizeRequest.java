@@ -35,7 +35,8 @@ import org.springframework.util.CollectionUtils;
  * re-authorize) the {@link ClientRegistration client} identified by the provided
  * {@link #getClientRegistrationId() clientRegistrationId}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClientManager
  */

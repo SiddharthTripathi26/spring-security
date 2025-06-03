@@ -54,7 +54,7 @@ import org.springframework.web.servlet.handler.HandlerMappingIntrospector;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class WebSecurityTests {
 

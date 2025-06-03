@@ -24,7 +24,8 @@ import org.springframework.security.ldap.authentication.BindAuthenticator;
  * Creates an {@link AuthenticationManager} that can perform LDAP authentication using
  * bind authentication.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
+ *
  * @since 5.7
  */
 public class LdapBindAuthenticationManagerFactory extends AbstractLdapAuthenticationManagerFactory<BindAuthenticator> {

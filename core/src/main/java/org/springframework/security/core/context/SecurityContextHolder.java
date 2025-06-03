@@ -46,8 +46,7 @@ import org.springframework.util.StringUtils;
  * compatible, has fewer JVM incompatibilities and is appropriate on servers (whereas
  * {@link #MODE_GLOBAL} is definitely inappropriate for server use).
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
  *
  */
 public class SecurityContextHolder {

@@ -33,7 +33,7 @@ import static org.mockito.Mockito.verifyNoInteractions;
 /**
  * Tests for {@link RequestMatcherRedirectFilter}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 public class RequestMatcherRedirectFilterTests {
 

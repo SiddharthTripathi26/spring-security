@@ -28,8 +28,7 @@ import org.springframework.security.web.debug.DebugFilter;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class SecurityDebugBeanFactoryPostProcessorTests {

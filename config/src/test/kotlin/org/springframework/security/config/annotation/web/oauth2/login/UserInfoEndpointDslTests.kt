@@ -52,7 +52,7 @@ import org.springframework.test.web.servlet.get
 /**
  * Tests for [UserInfoEndpointDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class UserInfoEndpointDslTests {

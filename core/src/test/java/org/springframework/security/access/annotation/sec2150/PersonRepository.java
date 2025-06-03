@@ -23,7 +23,7 @@ import org.springframework.security.access.prepost.PreAuthorize;
  * Note that JSR-256 states that annotations have no impact when placed on interfaces, so
  * SEC-2150 is not impacted by JSR-256 support.
  *
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @Secured("ROLE_PERSON")

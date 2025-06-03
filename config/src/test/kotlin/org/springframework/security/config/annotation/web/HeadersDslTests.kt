@@ -39,7 +39,7 @@ import org.springframework.test.web.servlet.get
 /**
  * Tests for [HeadersDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class HeadersDslTests {

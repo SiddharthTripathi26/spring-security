@@ -26,7 +26,7 @@ import org.springframework.security.web.authentication.rememberme.PersistentToke
 /**
  * A Kotlin DSL to configure [HttpSecurity] Remember me using idiomatic Kotlin code.
  *
- * @author Ivan Pavlov
+ *  Ivan Pavlov
  * @property authenticationSuccessHandler the [AuthenticationSuccessHandler] used after
  * authentication success
  * @property key the key to identify tokens

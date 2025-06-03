@@ -29,7 +29,8 @@ import org.springframework.util.CollectionUtils;
  * Represents a request the {@link OAuth2UserService} uses when initiating a request to
  * the UserInfo Endpoint.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see ClientRegistration
  * @see OAuth2AccessToken

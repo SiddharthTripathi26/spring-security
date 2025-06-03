@@ -57,7 +57,8 @@ import org.springframework.util.Assert;
  * <a href="https://tools.ietf.org/html/rfc6750#section-1.2" target="_blank">Bearer
  * Token</a>.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.3
  */
 public final class JwtIssuerAuthenticationManagerResolver implements AuthenticationManagerResolver<HttpServletRequest> {

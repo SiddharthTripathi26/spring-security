@@ -23,7 +23,8 @@ import org.springframework.http.HttpStatus;
  * registered <a href="https://tools.ietf.org/html/rfc6750#section-3.1">Bearer Token Error
  * Codes</a>.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.3
  */
 public final class BearerTokenErrors {

@@ -49,8 +49,8 @@ import org.springframework.util.CollectionUtils;
  * <p>
  * Based on Spring's TransactionAttributeSourceAdvisor.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
+ *
  * @deprecated Use {@link EnableMethodSecurity} or publish interceptors directly
  */
 @Deprecated

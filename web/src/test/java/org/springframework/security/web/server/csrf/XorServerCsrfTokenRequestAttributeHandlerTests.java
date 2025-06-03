@@ -41,7 +41,8 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link XorServerCsrfTokenRequestAttributeHandler}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public class XorServerCsrfTokenRequestAttributeHandlerTests {

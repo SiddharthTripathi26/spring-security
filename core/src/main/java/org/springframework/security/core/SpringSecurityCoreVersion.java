@@ -28,8 +28,7 @@ import org.springframework.core.SpringVersion;
 /**
  * Internal class used for checking version compatibility in a deployed application.
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
  */
 public final class SpringSecurityCoreVersion {
 

@@ -37,7 +37,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link RelyingPartyRegistrationsBeanDefinitionParser}.
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class RelyingPartyRegistrationsBeanDefinitionParserTests {

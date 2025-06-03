@@ -29,8 +29,7 @@ import org.springframework.security.core.parameters.AnnotationParameterNameDisco
  * specify parameter names. This is useful for interfaces prior to JDK 8 which cannot
  * contain the parameter names.
  *
- * @see AnnotationParameterNameDiscoverer
- * @author Rob Winch
+ * @see AnnotationParameterNameDiscoverer Rob Winch
  * @since 3.2
  * @deprecated use @{code org.springframework.security.core.parameters.P}
  */

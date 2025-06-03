@@ -25,7 +25,7 @@ import org.springframework.security.oauth2.client.endpoint.OAuth2AuthorizationCo
  * A Kotlin DSL to configure the Authorization Server's Token Endpoint using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property accessTokenResponseClient the client used for requesting the access token credential
  * from the Token Endpoint.

@@ -39,8 +39,8 @@ import org.springframework.security.web.FilterInvocation;
  * Refer to {@link AbstractSecurityInterceptor} for details on the workflow.
  * </p>
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
+ *
  * @deprecated Use {@link AuthorizationFilter} instead
  */
 @Deprecated

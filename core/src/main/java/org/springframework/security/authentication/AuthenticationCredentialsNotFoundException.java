@@ -24,7 +24,7 @@ import org.springframework.security.core.AuthenticationException;
  * {@link Authentication} object in the
  * {@link org.springframework.security.core.context.SecurityContext SecurityContext}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AuthenticationCredentialsNotFoundException extends AuthenticationException {
 

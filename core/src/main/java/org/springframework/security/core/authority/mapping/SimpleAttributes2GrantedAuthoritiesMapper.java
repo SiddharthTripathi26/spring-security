@@ -35,7 +35,8 @@ import org.springframework.util.Assert;
  * By default, the attribute is prefixed with "ROLE_" unless it already starts with
  * "ROLE_", and no case conversion is done.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public class SimpleAttributes2GrantedAuthoritiesMapper

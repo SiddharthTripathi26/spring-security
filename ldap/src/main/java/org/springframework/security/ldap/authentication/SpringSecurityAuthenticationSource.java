@@ -34,8 +34,8 @@ import org.springframework.util.Assert;
  * This is a copy of Spring LDAP's AcegiAuthenticationSource, updated for use with Spring
  * Security 2.0.
  *
- * @author Mattias Arthursson
- * @author Luke Taylor
+ * Mattias Arthursson Luke Taylor
+ *
  * @since 2.0
  */
 public class SpringSecurityAuthenticationSource implements AuthenticationSource {

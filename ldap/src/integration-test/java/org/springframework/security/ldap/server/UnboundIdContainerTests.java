@@ -28,7 +28,7 @@ import org.springframework.context.support.GenericApplicationContext;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Eddú Meléndez
+ *
  */
 public class UnboundIdContainerTests {
 

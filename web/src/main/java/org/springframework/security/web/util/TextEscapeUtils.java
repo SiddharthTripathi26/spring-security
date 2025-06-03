@@ -19,7 +19,7 @@ package org.springframework.security.web.util;
 /**
  * Internal utility for escaping characters in HTML strings.
  *
- * @author Luke Taylor
+ * Luke Taylor
  *
  */
 public abstract class TextEscapeUtils {

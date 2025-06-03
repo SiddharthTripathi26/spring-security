@@ -39,7 +39,8 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for {@link XorCsrfTokenRequestAttributeHandler}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public class XorCsrfTokenRequestAttributeHandlerTests {

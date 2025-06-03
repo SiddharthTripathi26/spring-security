@@ -21,7 +21,8 @@ package org.springframework.security.oauth2.jose;
  * specification and used by JSON Web Signature (JWS) to digitally sign or create a MAC of
  * the contents and JSON Web Encryption (JWE) to encrypt the contents.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.5
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7518">JSON Web Algorithms
  * (JWA)</a>

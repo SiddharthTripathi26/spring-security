@@ -40,7 +40,8 @@ import org.springframework.security.oauth2.core.user.OAuth2User;
  * which is associated to an {@link Authentication} object and may be accessed via
  * {@link Authentication#getPrincipal()}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see DefaultOidcUser
  * @see OAuth2User

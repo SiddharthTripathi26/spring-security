@@ -30,7 +30,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link JwtBearerGrantRequest}.
  *
- * @author Hassene Laaribi
+ * Hassene Laaribi
  */
 public class JwtBearerGrantRequestTests {
 

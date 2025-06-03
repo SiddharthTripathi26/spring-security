@@ -24,7 +24,8 @@ import org.springframework.security.access.ConfigAttribute;
  * <p>
  * Consumed by a {@link PostInvocationAuthorizationAdvice}.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerAfterMethodInterceptor}

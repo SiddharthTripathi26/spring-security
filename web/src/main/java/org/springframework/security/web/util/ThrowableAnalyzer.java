@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  *
  * Can be subclassed to customize its behavior.
  *
- * @author Andreas Senft
+ * Andreas Senft
+ *
  * @since 2.0
  */
 public class ThrowableAnalyzer {

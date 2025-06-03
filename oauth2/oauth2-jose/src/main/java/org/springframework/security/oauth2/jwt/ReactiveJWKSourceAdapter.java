@@ -27,7 +27,8 @@ import reactor.core.publisher.Mono;
 /**
  * Adapts a {@link JWKSource} to a {@link ReactiveJWKSource} which must be non-blocking.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 class ReactiveJWKSourceAdapter implements ReactiveJWKSource {

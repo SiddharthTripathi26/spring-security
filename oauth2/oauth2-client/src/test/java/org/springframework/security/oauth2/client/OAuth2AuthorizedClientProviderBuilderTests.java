@@ -51,7 +51,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link OAuth2AuthorizedClientProviderBuilder}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2AuthorizedClientProviderBuilderTests {
 

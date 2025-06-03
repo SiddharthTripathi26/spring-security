@@ -38,8 +38,8 @@ import org.springframework.security.access.prepost.PrePostAnnotationSecurityMeta
 import org.springframework.security.config.core.GrantedAuthorityDefaults;
 
 /**
- * @author Rob Winch
- * @author Tadaya Tsuyukubo
+ * Rob Winch Tadaya Tsuyukubo
+ *
  * @since 5.0
  */
 @Configuration(proxyBeanMethods = false)

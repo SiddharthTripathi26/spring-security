@@ -25,7 +25,7 @@ import org.springframework.util.Assert;
 /**
  * A specification for a release train.
  *
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  * @see SpringReleaseTrain
  */
 public final class SpringReleaseTrainSpec {

@@ -56,7 +56,8 @@ import org.springframework.web.client.UnknownContentTypeException;
  * therefore will vary. Please consult the provider's API documentation for the set of
  * supported user attribute names.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2UserService
  * @see OAuth2UserRequest

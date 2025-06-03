@@ -25,6 +25,7 @@ apply plugin: 'org.springframework.github.milestone'
 apply plugin: 'org.springframework.github.changelog'
 apply plugin: 'org.springframework.github.release'
 apply plugin: 'org.springframework.security.versions.verify-dependencies-versions'
+apply plugin: 'maven-publish'
 
 group = 'org.springframework.security'
 description = 'Spring Security'
@@ -153,22 +154,39 @@ tasks.register('cloneRepository', IncludeRepoTask) {
 s101 {
 	configurationDirectory = project.file("etc/s101")
 }
-subprojects {                     // or allprojects { … }
-	if (!name.endsWith('-bom') && name != 'spring-security-dependencies') {
-		apply plugin: 'java-library'
+/**
+ * Apply java and maven-publish to *every* sub-project that is not a BOM/platform.
+ * The Spring convention plugins already add `java-library`, so we only need to
+ * make sure `maven-publish` is present and the repo is configured exactly once.
+ */
+subprojects {
+
+	if (!plugins.hasPlugin('java-platform')) {
+		apply plugin: 'maven-publish'   // adds the publish tasks
 	}
-	apply plugin: 'maven-publish'
-	publishing {
-		repositories {
-			maven {
-				def target = (findProperty("cluster") ?: "dev") == "prod" ?
-					"maven-shared-prod" : "maven-shared-dev"
-				url = uri("https://artifacts.eng.appianci.net/artifactory/$target")
-				credentials {
-					username = findProperty("appianArtifactsUsername")
-					password = findProperty("appianArtifactsApiKey")
-				}
+
+	plugins.withId('maven-publish') {
+
+		// Most Spring convention plugins create "mavenJava" automatically.
+		// If yours don’t, uncomment the next block.
+		/*
+		publishing.publications.register("mavenJava", MavenPublication) {
+				from components.java      // uses jar, sourcesJar, javadocJar
+		}
+		*/
+
+		publishing.repositories.maven {
+			// use the CI variable if provided, otherwise fall back to dev
+			def repoKey   = System.getenv('REPO_NAME') ?: 'maven-shared-dev'
+			url = uri("https://artifacts.eng.appianci.net/artifactory/$repoKey")
+			credentials {
+				username = project.findProperty("appianArtifactsUsername")
+				password = project.findProperty("appianArtifactsApiKey")
+			}
+			authentication {
+				basic(BasicAuthentication)
 			}
 		}
 	}
 }
+

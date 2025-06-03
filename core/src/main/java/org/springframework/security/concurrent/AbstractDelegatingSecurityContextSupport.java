@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * {@link DelegatingSecurityContextCallable} and {@link Runnable} with
  * {@link DelegatingSecurityContextRunnable}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 abstract class AbstractDelegatingSecurityContextSupport {

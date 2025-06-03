@@ -51,8 +51,8 @@ import org.springframework.util.Assert;
  * roles from a <tt>web.xml</tt> file and returns these from {
  * {@link #getMappableAttributes()}.
  *
- * @author Ruud Senden
- * @author Luke Taylor
+ * Ruud Senden Luke Taylor
+ *
  * @since 2.0
  */
 public class WebXmlMappableAttributesRetriever

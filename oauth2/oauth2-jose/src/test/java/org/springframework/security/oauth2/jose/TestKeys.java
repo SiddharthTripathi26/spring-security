@@ -36,7 +36,8 @@ import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  */
 public final class TestKeys {

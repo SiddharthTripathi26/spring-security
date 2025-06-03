@@ -71,7 +71,8 @@ import org.springframework.web.method.support.ModelAndViewContainer;
  * {@link ClassCastException} will be thrown.
  * </p>
  *
- * @author Dan Zheng
+ * Dan Zheng
+ *
  * @since 5.2
  */
 public final class CurrentSecurityContextArgumentResolver implements HandlerMethodArgumentResolver {

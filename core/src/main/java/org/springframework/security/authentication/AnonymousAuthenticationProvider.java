@@ -31,7 +31,7 @@ import org.springframework.util.Assert;
  * To be successfully validated, the {@link AnonymousAuthenticationToken#getKeyHash()}
  * must match this class' {@link #getKey()}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AnonymousAuthenticationProvider implements AuthenticationProvider, MessageSourceAware {
 

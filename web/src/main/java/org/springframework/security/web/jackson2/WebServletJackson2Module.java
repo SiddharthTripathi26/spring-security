@@ -39,7 +39,8 @@ import org.springframework.security.web.savedrequest.SavedCookie;
  * </pre> <b>Note: use {@link SecurityJackson2Modules#getModules(ClassLoader)} to get list
  * of all security modules.</b>
  *
- * @author Boris Finkelshteyn
+ * Boris Finkelshteyn
+ *
  * @since 5.1
  * @see SecurityJackson2Modules
  */

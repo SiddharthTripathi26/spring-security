@@ -36,7 +36,8 @@ import org.springframework.security.web.csrf.MissingCsrfTokenException;
  * {@link org.springframework.security.web.csrf.XorCsrfTokenRequestAttributeHandler} in
  * the header of any {@link SimpMessageType#CONNECT} message.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public final class XorCsrfChannelInterceptor implements ChannelInterceptor {

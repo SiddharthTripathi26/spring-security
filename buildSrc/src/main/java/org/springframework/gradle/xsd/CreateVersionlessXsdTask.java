@@ -33,7 +33,7 @@ import java.util.regex.Pattern;
 /**
  * Creates the spring-security.xsd automatically
  *
- * @author Rob Winch
+ *  Rob Winch
  */
 @DisableCachingByDefault(because = "not worth it")
 public abstract class CreateVersionlessXsdTask extends DefaultTask {

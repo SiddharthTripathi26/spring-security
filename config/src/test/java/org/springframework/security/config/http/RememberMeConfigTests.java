@@ -54,9 +54,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * @author Luke Taylor
- * @author Rob Winch
- * @author Oliver Becker
+ * Luke Taylor Rob Winch Oliver Becker
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class RememberMeConfigTests {

@@ -38,7 +38,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link HeadersConfigurer}.
  *
- * @author Ankur Pathak
+ * Ankur Pathak
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class HeadersConfigurerEagerHeadersTests {

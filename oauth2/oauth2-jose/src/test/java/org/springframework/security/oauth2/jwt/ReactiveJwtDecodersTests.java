@@ -45,8 +45,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalStateException;
 /**
  * Tests for {@link ReactiveJwtDecoders}
  *
- * @author Josh Cummings
- * @author Rafiullah Hamedy
+ * Josh Cummings Rafiullah Hamedy
  */
 public class ReactiveJwtDecodersTests {
 

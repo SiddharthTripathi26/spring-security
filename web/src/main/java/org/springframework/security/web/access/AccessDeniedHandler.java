@@ -28,7 +28,7 @@ import org.springframework.security.access.AccessDeniedException;
  * Used by {@link ExceptionTranslationFilter} to handle an
  * <code>AccessDeniedException</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AccessDeniedHandler {
 

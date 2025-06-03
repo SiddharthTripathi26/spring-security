@@ -54,7 +54,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * Tests for applications of {@link SecurityReactorContextConfiguration} in resource
  * servers.
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class SecurityReactorContextConfigurationResourceServerTests {

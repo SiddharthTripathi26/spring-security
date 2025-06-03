@@ -35,8 +35,8 @@ import org.springframework.security.core.context.SecurityContextHolderStrategy;
 /**
  * {@link Configuration} for enabling JSR-250 Spring Security Method Security.
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.6
  * @see EnableMethodSecurity
  */

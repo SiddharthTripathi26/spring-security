@@ -24,7 +24,7 @@ import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
 
 /**
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class XmlNode {
 

@@ -34,7 +34,7 @@ import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @ExtendWith(MockitoExtension.class)
 public class LazyCsrfTokenRepositoryTests {

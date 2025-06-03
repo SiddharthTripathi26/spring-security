@@ -36,8 +36,8 @@ import org.springframework.util.Assert;
  * {@link AnnotationMetadataExtractor}. The annotation type will then be obtained from the
  * generic parameter type supplied to this interface
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
+ *
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor#secured}
  */

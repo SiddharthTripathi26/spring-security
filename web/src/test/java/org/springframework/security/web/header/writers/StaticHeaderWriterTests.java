@@ -32,9 +32,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Test for the {@code StaticHeadersWriter}
  *
- * @author Marten Deinum
- * @author Rob Winch
- * @author Ankur Pathak
+ * Marten Deinum Rob Winch Ankur Pathak
+ *
  * @since 3.2
  */
 public class StaticHeaderWriterTests {

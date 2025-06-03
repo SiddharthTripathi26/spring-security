@@ -36,7 +36,8 @@ package org.springframework.security.ldap.ppolicy;
  *    }
  * </pre>
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public enum PasswordPolicyErrorStatus {

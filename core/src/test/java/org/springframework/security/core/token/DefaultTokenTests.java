@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link DefaultToken}.
  *
- * @author Ben Alex
+ * Ben Alex
  *
  */
 public class DefaultTokenTests {

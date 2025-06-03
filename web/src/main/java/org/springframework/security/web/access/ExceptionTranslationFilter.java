@@ -78,8 +78,7 @@ import org.springframework.web.filter.GenericFilterBean;
  * authenticated. The default implementation is {@link HttpSessionRequestCache}.</li>
  * </ul>
  *
- * @author Ben Alex
- * @author colin sampaleanu
+ * Ben Alex colin sampaleanu
  */
 public class ExceptionTranslationFilter extends GenericFilterBean implements MessageSourceAware {
 

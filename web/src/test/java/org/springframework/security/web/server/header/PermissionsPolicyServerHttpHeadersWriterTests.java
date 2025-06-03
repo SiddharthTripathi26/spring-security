@@ -29,7 +29,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link PermissionsPolicyServerHttpHeadersWriter}.
  *
- * @author Christophe Gilles
+ * Christophe Gilles
  */
 public class PermissionsPolicyServerHttpHeadersWriterTests {
 

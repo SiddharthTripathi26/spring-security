@@ -48,7 +48,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
  * In most cases, the framework transparently takes care of managing the security context
  * and authentication objects for you.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface Authentication extends Principal, Serializable {
 

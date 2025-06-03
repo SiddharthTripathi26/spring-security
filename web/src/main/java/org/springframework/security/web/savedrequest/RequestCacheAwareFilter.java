@@ -39,7 +39,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * <tt>doFilter</tt> method. If null is returned by the cache, the original request is
  * used and the filter has no effect.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class RequestCacheAwareFilter extends GenericFilterBean {

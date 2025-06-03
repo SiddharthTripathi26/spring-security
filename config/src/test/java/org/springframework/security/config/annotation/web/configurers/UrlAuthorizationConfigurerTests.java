@@ -53,8 +53,7 @@ import org.springframework.web.servlet.handler.HandlerMappingIntrospector;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
- * @author M.S. Dousti
+ * Rob Winch M.S. Dousti
  *
  */
 public class UrlAuthorizationConfigurerTests {

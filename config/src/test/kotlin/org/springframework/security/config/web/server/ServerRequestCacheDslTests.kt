@@ -40,7 +40,7 @@ import reactor.core.publisher.Mono
 /**
  * Tests for [ServerRequestCacheDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerRequestCacheDslTests {

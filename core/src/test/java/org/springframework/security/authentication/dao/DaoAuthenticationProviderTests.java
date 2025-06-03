@@ -66,8 +66,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link DaoAuthenticationProvider}.
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
  */
 public class DaoAuthenticationProviderTests {
 

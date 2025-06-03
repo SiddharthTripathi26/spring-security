@@ -35,7 +35,8 @@ import org.springframework.web.server.ServerWebExchange;
  * is the {@link OAuth2AuthorizedClient#getPrincipalName() Principal} that originally
  * granted the authorization.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see OAuth2AuthorizedClient
  * @see ClientRegistration

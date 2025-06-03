@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
  * {@code GrantedAuthority} which, in addition to the assigned role, holds the principal
  * that an {@link AuthorityGranter} used as a reason to grant this authority.
  *
- * @author Ray Krueger
+ * Ray Krueger
+ *
  * @see AuthorityGranter
  */
 public final class JaasGrantedAuthority implements GrantedAuthority {

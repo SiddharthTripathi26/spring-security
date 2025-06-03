@@ -30,7 +30,7 @@ import org.springframework.util.Assert;
  * <code>AuthenticationSuccessEvent</code>s being sent to any listeners.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class InteractiveAuthenticationSuccessEvent extends AbstractAuthenticationEvent {
 

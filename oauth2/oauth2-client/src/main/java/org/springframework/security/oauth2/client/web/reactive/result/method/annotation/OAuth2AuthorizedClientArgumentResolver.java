@@ -55,8 +55,8 @@ import org.springframework.web.server.ServerWebExchange;
  * }
  * </pre>
  *
- * @author Rob Winch
- * @author Joe Grandja
+ * Rob Winch Joe Grandja
+ *
  * @since 5.1
  * @see RegisteredOAuth2AuthorizedClient
  */

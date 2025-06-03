@@ -75,11 +75,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * Tests session-related functionality for the &lt;http&gt; namespace element and
  * &lt;session-management&gt;
  *
- * @author Luke Taylor
- * @author Rob Winch
- * @author Josh Cummings
- * @author Onur Kagan Ozcan
- * @author Mazen Aissa
+ * Luke Taylor Rob Winch Josh Cummings Onur Kagan Ozcan Mazen Aissa
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class SessionManagementConfigTests {

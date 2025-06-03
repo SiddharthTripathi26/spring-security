@@ -25,7 +25,8 @@ import org.springframework.security.oauth2.core.endpoint.OAuth2AccessTokenRespon
  * Authorization Code) for an access token credential at the Authorization Server's Token
  * Endpoint.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see AbstractOAuth2AuthorizationGrantRequest
  * @see OAuth2AccessTokenResponse

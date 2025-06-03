@@ -48,7 +48,8 @@ import org.springframework.security.core.userdetails.jdbc.JdbcDaoImpl;
 /**
  * {@link RuntimeHintsRegistrar} for core classes
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 6.0
  */
 class CoreSecurityRuntimeHints implements RuntimeHintsRegistrar {

@@ -29,7 +29,6 @@ import org.springframework.core.log.LogMessage;
  * A simple implementation of {@link RequestRejectedHandler} that sends an error with
  * configurable status code.
  *
- * @author Leonard Brünings
  * @since 5.4
  */
 public class HttpStatusRequestRejectedHandler implements RequestRejectedHandler {

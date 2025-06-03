@@ -50,9 +50,9 @@ import org.springframework.util.Assert;
  * <b>no-referrer</b> is used by default if no {@link ReferrerPolicy} is set.
  * </p>
  *
- * @author Eddú Meléndez
- * @author Kazuki Shimizu
- * @author Ankur Pathak
+ *
+ * Kazuki Shimizu Ankur Pathak
+ *
  * @since 4.2
  */
 public class ReferrerPolicyHeaderWriter implements HeaderWriter {

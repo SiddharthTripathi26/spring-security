@@ -56,9 +56,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link ConcurrentSessionFilter}.
  *
- * @author Ben Alex
- * @author Luke Taylor
- * @author Onur Kagan Ozcan
+ * Ben Alex Luke Taylor Onur Kagan Ozcan
  */
 public class ConcurrentSessionFilterTests {
 

@@ -35,7 +35,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
 /**
  * Generates a default log out page.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class DefaultLogoutPageGeneratingFilter extends OncePerRequestFilter {

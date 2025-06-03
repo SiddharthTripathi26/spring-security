@@ -38,7 +38,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 @ExtendWith(SpringExtension.class)
 @WebAppConfiguration

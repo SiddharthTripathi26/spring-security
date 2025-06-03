@@ -23,7 +23,8 @@ import org.springframework.security.core.GrantedAuthority;
 /**
  * Represents an {@link AuthorizationDecision} based on a collection of authorities
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 5.6
  */
 public class AuthorityAuthorizationDecision extends AuthorizationDecision {

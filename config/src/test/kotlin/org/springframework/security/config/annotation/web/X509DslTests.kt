@@ -45,7 +45,7 @@ import org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get
 /**
  * Tests for [X509Dsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class X509DslTests {

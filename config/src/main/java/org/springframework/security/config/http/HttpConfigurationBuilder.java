@@ -88,8 +88,8 @@ import org.springframework.util.xml.DomUtils;
  * Stateful class which helps HttpSecurityBDP to create the configuration for the
  * &lt;http&gt; element.
  *
- * @author Luke Taylor
- * @author Rob Winch
+ * Luke Taylor Rob Winch
+ *
  * @since 3.0
  */
 class HttpConfigurationBuilder {

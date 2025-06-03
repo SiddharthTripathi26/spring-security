@@ -31,7 +31,7 @@ import org.springframework.gradle.github.RepositoryRef;
 /**
  * Manage GitHub releases.
  *
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class GitHubReleaseApi {
 	private String baseUrl = "https://api.github.com";

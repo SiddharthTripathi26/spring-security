@@ -26,7 +26,8 @@ import org.springframework.messaging.Message;
 /**
  * An {@link Message} authorization context.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.8
  */
 public final class MessageAuthorizationContext<T> {

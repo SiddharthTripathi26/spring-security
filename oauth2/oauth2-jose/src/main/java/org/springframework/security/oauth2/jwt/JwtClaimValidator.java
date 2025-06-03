@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  * Validates a claim in a {@link Jwt} against a provided
  * {@link java.util.function.Predicate}
  *
- * @author Zeeshan Adnan
+ * Zeeshan Adnan
+ *
  * @since 5.3
  */
 public final class JwtClaimValidator<T> implements OAuth2TokenValidator<Jwt> {

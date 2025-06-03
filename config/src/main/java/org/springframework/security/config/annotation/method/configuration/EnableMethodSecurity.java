@@ -33,8 +33,8 @@ import org.springframework.security.access.prepost.PreFilter;
 /**
  * Enables Spring Security Method Security.
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.6
  */
 @Retention(RetentionPolicy.RUNTIME)

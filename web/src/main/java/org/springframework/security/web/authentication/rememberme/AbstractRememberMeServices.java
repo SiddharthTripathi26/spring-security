@@ -54,10 +54,10 @@ import org.springframework.util.StringUtils;
 /**
  * Base class for RememberMeServices implementations.
  *
- * @author Luke Taylor
- * @author Rob Winch
- * @author Eddú Meléndez
- * @author Onur Kagan Ozcan
+ * Luke Taylor Rob Winch
+ *
+ * Onur Kagan Ozcan
+ *
  * @since 2.0
  */
 public abstract class AbstractRememberMeServices

@@ -31,7 +31,8 @@ import org.springframework.test.util.ReflectionTestUtils;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 @SuppressWarnings("unchecked")

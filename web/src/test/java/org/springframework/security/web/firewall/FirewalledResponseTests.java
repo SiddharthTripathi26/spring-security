@@ -26,9 +26,9 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Luke Taylor
- * @author Eddú Meléndez
- * @author Gabriel Lavoie
+ * Luke Taylor
+ *
+ * Gabriel Lavoie
  */
 public class FirewalledResponseTests {
 

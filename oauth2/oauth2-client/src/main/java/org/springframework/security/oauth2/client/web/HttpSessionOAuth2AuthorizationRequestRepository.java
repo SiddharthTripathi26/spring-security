@@ -28,9 +28,8 @@ import org.springframework.util.Assert;
  * An implementation of an {@link AuthorizationRequestRepository} that stores
  * {@link OAuth2AuthorizationRequest} in the {@code HttpSession}.
  *
- * @author Joe Grandja
- * @author Rob Winch
- * @author Craig Andrews
+ * Joe Grandja Rob Winch Craig Andrews
+ *
  * @since 5.0
  * @see AuthorizationRequestRepository
  * @see OAuth2AuthorizationRequest

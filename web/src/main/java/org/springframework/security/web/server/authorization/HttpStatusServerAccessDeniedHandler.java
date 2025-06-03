@@ -32,7 +32,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Sets the provided HTTP Status when access is denied.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class HttpStatusServerAccessDeniedHandler implements ServerAccessDeniedHandler {

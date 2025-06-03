@@ -38,7 +38,8 @@ import static org.mockito.BDDMockito.given;
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Alexey Nesterov
+ * Alexey Nesterov
+ *
  * @since 5.2
  */
 public class ReactivePreAuthenticatedAuthenticationManagerTests {

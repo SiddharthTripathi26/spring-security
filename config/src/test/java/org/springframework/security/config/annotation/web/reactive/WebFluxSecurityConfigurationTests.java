@@ -30,7 +30,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link WebFluxSecurityConfiguration}.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class WebFluxSecurityConfigurationTests {

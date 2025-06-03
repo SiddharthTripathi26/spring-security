@@ -30,7 +30,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalStateException;
 /**
  * The HttpSessionEventPublisher tests
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class HttpSessionEventPublisherTests {
 

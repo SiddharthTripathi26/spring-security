@@ -44,7 +44,7 @@ import org.springframework.util.ReflectionUtils;
  * used. A class loader is created with the customized class path and is used both to load
  * the test class and as the thread context class loader while the test is being run.
  *
- * @author Christoph Dreis
+ * Christoph Dreis
  */
 class ModifiedClassPathExtension implements InvocationInterceptor {
 

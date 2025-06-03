@@ -56,7 +56,8 @@ import org.springframework.util.Assert;
 /**
  * Exports the authentication {@link Configuration}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  *
  */
@@ -231,7 +232,8 @@ public class AuthenticationConfiguration {
 	 * Prevents infinite recursion in the event that initializing the
 	 * AuthenticationManager.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.1.1
 	 */
 	static final class AuthenticationManagerDelegator implements AuthenticationManager {

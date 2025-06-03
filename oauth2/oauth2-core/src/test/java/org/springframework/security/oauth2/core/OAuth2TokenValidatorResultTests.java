@@ -23,7 +23,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for verifying {@link OAuth2TokenValidatorResult}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class OAuth2TokenValidatorResultTests {
 

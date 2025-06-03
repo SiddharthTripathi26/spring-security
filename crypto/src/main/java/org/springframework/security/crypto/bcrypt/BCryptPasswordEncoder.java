@@ -31,7 +31,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
  * in BCrypt) and a SecureRandom instance. The larger the strength parameter the more work
  * will have to be done (exponentially) to hash the passwords. The default value is 10.
  *
- * @author Dave Syer
+ * Dave Syer
  */
 public class BCryptPasswordEncoder implements PasswordEncoder {
 
@@ -150,7 +150,7 @@ public class BCryptPasswordEncoder implements PasswordEncoder {
 	/**
 	 * Stores the default bcrypt version for use in configuration.
 	 *
-	 * @author Lin Feng
+	 * Lin Feng
 	 */
 	public enum BCryptVersion {
 

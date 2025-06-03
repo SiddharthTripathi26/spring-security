@@ -38,8 +38,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests {@link FilterInvocation}.
  *
- * @author Ben Alex
- * @author colin sampaleanu
+ * Ben Alex colin sampaleanu
  */
 public class FilterInvocationTests {
 

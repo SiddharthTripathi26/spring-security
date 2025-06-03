@@ -91,9 +91,8 @@ import org.springframework.web.server.ServerWebExchange;
  * {@link #setAuthorizationFailureHandler(ReactiveOAuth2AuthorizationFailureHandler)}.
  * </p>
  *
- * @author Rob Winch
- * @author Joe Grandja
- * @author Phil Clay
+ * Rob Winch Joe Grandja Phil Clay
+ *
  * @since 5.1
  */
 public final class ServerOAuth2AuthorizedClientExchangeFilterFunction implements ExchangeFilterFunction {

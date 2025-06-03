@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * Extensions Error Registry, for cases where protocol extensions require additional error
  * code(s) above the standard codes.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see OAuth2ErrorCodes
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc6749#section-11.4">Section

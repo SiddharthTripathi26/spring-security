@@ -24,7 +24,7 @@ import org.springframework.ldap.core.DistinguishedName;
  * to store the username, and the base DN is <tt>cn=users</tt> and we are creating a new
  * user called "sam", then the DN will be <tt>uid=sam,cn=users</tt>.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class DefaultLdapUsernameToDnMapper implements LdapUsernameToDnMapper {
 

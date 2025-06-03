@@ -22,7 +22,7 @@ import org.springframework.security.web.server.header.XFrameOptionsServerHttpHea
  * A Kotlin DSL to configure the [ServerHttpSecurity] X-Frame-Options header using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property mode the X-Frame-Options mode to set in the response header.
  */

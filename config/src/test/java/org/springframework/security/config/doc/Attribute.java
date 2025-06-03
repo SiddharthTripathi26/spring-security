@@ -20,8 +20,8 @@ package org.springframework.security.config.doc;
  * Represents a Spring Security XSD Attribute. It is created when parsing the current xsd
  * to compare to the documented appendix.
  *
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
+ *
  * @see SpringSecurityXsdParser
  * @see XsdDocumentedTests
  */

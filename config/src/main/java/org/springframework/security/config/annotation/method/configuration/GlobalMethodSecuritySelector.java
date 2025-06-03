@@ -32,7 +32,8 @@ import org.springframework.util.ClassUtils;
  * Dynamically determines which imports to include using the
  * {@link EnableGlobalMethodSecurity} annotation.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @deprecated Use {@link MethodSecuritySelector} instead
  */

@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
 /**
  * The identifier for {@link OAuth2AuthorizedClient}.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClient
  * @see OAuth2AuthorizedClientService

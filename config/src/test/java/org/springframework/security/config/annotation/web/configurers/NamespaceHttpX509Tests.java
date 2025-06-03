@@ -62,8 +62,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * Tests to verify that all the functionality of &lt;x509&gt; attributes is present in
  * Java config
  *
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  *
  */
 @ExtendWith(SpringTestContextExtension.class)

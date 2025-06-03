@@ -43,7 +43,8 @@ import org.springframework.util.Assert;
  * {@link MethodInvocation} by evaluating an expression from the {@link PostFilter}
  * annotation.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 public final class PostFilterAuthorizationReactiveMethodInterceptor

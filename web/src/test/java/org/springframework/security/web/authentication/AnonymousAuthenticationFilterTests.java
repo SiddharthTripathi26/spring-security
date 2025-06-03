@@ -52,9 +52,9 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests {@link AnonymousAuthenticationFilter}.
  *
- * @author Ben Alex
- * @author Eddú Meléndez
- * @author Evgeniy Cheban
+ * Ben Alex
+ *
+ * Evgeniy Cheban
  */
 public class AnonymousAuthenticationFilterTests {
 

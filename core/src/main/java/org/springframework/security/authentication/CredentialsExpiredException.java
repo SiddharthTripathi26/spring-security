@@ -20,7 +20,7 @@ package org.springframework.security.authentication;
  * Thrown if an authentication request is rejected because the account's credentials have
  * expired. Makes no assertion as to whether or not the credentials were valid.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class CredentialsExpiredException extends AccountStatusException {
 

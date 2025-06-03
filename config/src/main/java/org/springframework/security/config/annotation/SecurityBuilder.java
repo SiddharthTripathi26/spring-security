@@ -19,8 +19,7 @@ package org.springframework.security.config.annotation;
 /**
  * Interface for building an Object
  *
- * @param <O> The type of the Object being built
- * @author Rob Winch
+ * @param <O> The type of the Object being built Rob Winch
  * @since 3.2
  */
 public interface SecurityBuilder<O> {

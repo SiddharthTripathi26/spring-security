@@ -33,7 +33,7 @@ import org.springframework.util.Assert;
  * context is specified which is undefined.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
  */
 public class InMemoryConfiguration extends Configuration {
 

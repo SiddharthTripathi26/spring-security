@@ -25,7 +25,7 @@ import org.springframework.util.Assert;
 /**
  * Represents an anonymous <code>Authentication</code>.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AnonymousAuthenticationToken extends AbstractAuthenticationToken implements Serializable {
 

@@ -27,7 +27,7 @@ import org.springframework.util.StringUtils;
  * Property editor that creates a {@link UserAttribute} from a comma separated list of
  * values.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class UserAttributeEditor extends PropertyEditorSupport {
 

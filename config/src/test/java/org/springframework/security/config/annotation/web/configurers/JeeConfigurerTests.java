@@ -50,8 +50,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 /**
  * Tests for {@link JeeConfigurer}
  *
- * @author Rob Winch
- * @author Eleftheria Stein
+ * Rob Winch Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class JeeConfigurerTests {

@@ -22,7 +22,7 @@ import org.springframework.util.Assert;
 /**
  * Utility methods for displaying ACL information.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public abstract class AclFormattingUtils {
 

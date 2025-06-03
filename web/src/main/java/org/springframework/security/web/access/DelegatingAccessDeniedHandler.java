@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * instances based upon the type of {@link AccessDeniedException} passed into
  * {@link #handle(HttpServletRequest, HttpServletResponse, AccessDeniedException)}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  *
  */

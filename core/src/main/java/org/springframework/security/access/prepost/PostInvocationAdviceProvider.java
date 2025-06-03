@@ -33,8 +33,8 @@ import org.springframework.security.core.Authentication;
  * <tt>PostInvocationAttribute</tt> created from @PostAuthorize and @PostFilter
  * annotations.
  *
- * @author Luke Taylor
- * @author Alexander Furer
+ * Luke Taylor Alexander Furer
+ *
  * @since 3.0
  * @deprecated Use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerAfterMethodInterceptor}

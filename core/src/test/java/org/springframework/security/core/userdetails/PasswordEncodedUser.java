@@ -19,7 +19,8 @@ package org.springframework.security.core.userdetails;
 import java.util.function.Function;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class PasswordEncodedUser {

@@ -31,8 +31,7 @@ import org.springframework.security.oauth2.core.endpoint.OAuth2AuthorizationRequ
  * used by the {@link OAuth2LoginAuthenticationFilter} for resolving the associated
  * Authorization Request when handling the callback of the Authorization Response.
  *
- * @param <T> The type of OAuth 2.0 Authorization Request
- * @author Joe Grandja
+ * @param <T> The type of OAuth 2.0 Authorization Request Joe Grandja
  * @since 5.0
  * @see OAuth2AuthorizationRequest
  * @see HttpSessionOAuth2AuthorizationRequestRepository

@@ -27,7 +27,8 @@ import org.springframework.security.saml2.core.Saml2Error;
 /**
  * This mixin class is used to serialize/deserialize {@link Saml2Error}.
  *
- * @author Ulrich Grave
+ * Ulrich Grave
+ *
  * @since 5.7
  * @see Saml2Error
  * @see Saml2Jackson2Module

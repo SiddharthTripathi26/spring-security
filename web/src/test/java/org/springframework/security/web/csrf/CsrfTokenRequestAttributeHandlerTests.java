@@ -30,7 +30,8 @@ import static org.springframework.security.web.csrf.CsrfTokenAssert.assertThatCs
 /**
  * Tests for {@link CsrfTokenRequestAttributeHandler}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public class CsrfTokenRequestAttributeHandlerTests {

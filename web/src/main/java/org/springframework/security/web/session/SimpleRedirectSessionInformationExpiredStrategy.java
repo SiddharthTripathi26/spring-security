@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * Performs a redirect to a fixed URL when an expired session is detected by the
  * {@code ConcurrentSessionFilter}.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 4.2.0
  */
 public final class SimpleRedirectSessionInformationExpiredStrategy implements SessionInformationExpiredStrategy {

@@ -38,7 +38,8 @@ import org.springframework.web.util.WebUtils;
  * An Implementation of {@code RequestCache} which saves the original request URI in a
  * cookie.
  *
- * @author Zeeshan Adnan
+ * Zeeshan Adnan
+ *
  * @since 5.4
  */
 public class CookieRequestCache implements RequestCache {

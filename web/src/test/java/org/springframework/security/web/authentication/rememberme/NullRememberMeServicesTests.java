@@ -25,7 +25,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests {@link org.springframework.security.web.authentication.NullRememberMeServices}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class NullRememberMeServicesTests {
 

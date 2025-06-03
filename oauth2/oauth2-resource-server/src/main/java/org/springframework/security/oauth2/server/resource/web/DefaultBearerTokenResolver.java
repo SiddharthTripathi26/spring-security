@@ -31,7 +31,8 @@ import org.springframework.util.StringUtils;
 /**
  * The default {@link BearerTokenResolver} implementation based on RFC 6750.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.1
  * @see <a href="https://tools.ietf.org/html/rfc6750#section-2" target="_blank">RFC 6750
  * Section 2: Authenticated Requests</a>

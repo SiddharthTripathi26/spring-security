@@ -26,8 +26,7 @@ import org.springframework.expression.EvaluationContext;
  * This API is intentionally kept package scope as it may evolve over time.
  * </p>
  *
- * @param <I> the invocation to use for post processing
- * @author Rob Winch
+ * @param <I> the invocation to use for post processing Rob Winch
  * @since 4.1
  */
 interface EvaluationContextPostProcessor<I> {

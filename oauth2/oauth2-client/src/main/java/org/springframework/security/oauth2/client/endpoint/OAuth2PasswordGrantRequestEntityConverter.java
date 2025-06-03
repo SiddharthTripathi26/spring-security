@@ -31,7 +31,8 @@ import org.springframework.util.StringUtils;
  * {@link RequestEntity} representation of an OAuth 2.0 Access Token Request for the
  * Resource Owner Password Credentials Grant.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see AbstractOAuth2AuthorizationGrantRequestEntityConverter
  * @see OAuth2PasswordGrantRequest

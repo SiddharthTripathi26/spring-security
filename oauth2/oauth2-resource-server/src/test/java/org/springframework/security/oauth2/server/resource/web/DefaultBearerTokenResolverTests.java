@@ -30,7 +30,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for {@link DefaultBearerTokenResolver}.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
  */
 public class DefaultBearerTokenResolverTests {
 

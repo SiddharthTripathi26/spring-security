@@ -30,7 +30,7 @@ import jakarta.servlet.http.HttpServletRequest
  * A Kotlin DSL to configure [HttpSecurity] OAuth 2.0 resource server support using
  * idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property accessDeniedHandler the [AccessDeniedHandler] to use for requests authenticating
  * with <a href="https://tools.ietf.org/html/rfc6750#section-1.2" target="_blank">Bearer Token</a>s.

@@ -26,7 +26,7 @@ import java.io.Serializable;
  * allow client modification.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AccessControlEntry extends Serializable {
 

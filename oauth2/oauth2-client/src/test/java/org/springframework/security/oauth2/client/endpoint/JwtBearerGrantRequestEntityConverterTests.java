@@ -42,8 +42,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link JwtBearerGrantRequestEntityConverter}.
  *
- * @author Hassene Laaribi
- * @author Joe Grandja
+ * Hassene Laaribi Joe Grandja
  */
 public class JwtBearerGrantRequestEntityConverterTests {
 

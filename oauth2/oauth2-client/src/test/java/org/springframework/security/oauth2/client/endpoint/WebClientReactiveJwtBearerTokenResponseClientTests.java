@@ -56,7 +56,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link WebClientReactiveJwtBearerTokenResponseClient}.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
  */
 public class WebClientReactiveJwtBearerTokenResponseClientTests {
 

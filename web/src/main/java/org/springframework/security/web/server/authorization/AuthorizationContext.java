@@ -22,7 +22,8 @@ import java.util.Map;
 import org.springframework.web.server.ServerWebExchange;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class AuthorizationContext {

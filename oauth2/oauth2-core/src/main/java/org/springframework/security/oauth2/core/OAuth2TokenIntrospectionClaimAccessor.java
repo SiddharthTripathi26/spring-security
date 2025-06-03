@@ -26,7 +26,8 @@ import org.springframework.lang.Nullable;
  * A {@link ClaimAccessor} for the &quot;claims&quot; that may be contained in the
  * Introspection Response.
  *
- * @author David Kovac
+ * David Kovac
+ *
  * @since 5.6
  * @see ClaimAccessor
  * @see OAuth2TokenIntrospectionClaimNames

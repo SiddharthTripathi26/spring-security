@@ -24,7 +24,8 @@ import org.springframework.security.web.server.WebFilterExchange;
 /**
  * Handles log out
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  * @see ServerLogoutSuccessHandler
  */

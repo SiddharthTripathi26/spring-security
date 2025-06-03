@@ -55,10 +55,10 @@ import org.springframework.web.util.UriComponentsBuilder;
  * overridden via it's constructor
  * {@link #DefaultOAuth2AuthorizationRequestResolver(ClientRegistrationRepository, String)}.
  *
- * @author Joe Grandja
- * @author Rob Winch
- * @author Eddú Meléndez
- * @author Mark Heckler
+ * Joe Grandja Rob Winch
+ *
+ * Mark Heckler
+ *
  * @since 5.1
  * @see OAuth2AuthorizationRequestResolver
  * @see OAuth2AuthorizationRequestRedirectFilter

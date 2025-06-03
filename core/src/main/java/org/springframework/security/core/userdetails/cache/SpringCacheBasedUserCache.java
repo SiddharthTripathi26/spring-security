@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
 /**
  * Caches {@link UserDetails} instances in a Spring defined {@link Cache}.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 3.2
  */
 public class SpringCacheBasedUserCache implements UserCache {

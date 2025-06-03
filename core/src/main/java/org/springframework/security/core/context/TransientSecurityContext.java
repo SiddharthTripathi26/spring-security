@@ -24,7 +24,8 @@ import org.springframework.security.core.Transient;
  * never be stored across requests. This is useful in situations where one might run as a
  * different user for part of a request.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.7
  */
 @Transient

@@ -106,8 +106,8 @@ import org.springframework.util.Assert;
  * </pre>
  * </p>
  *
- * @author Tim Ysewyn
- * @author Ankur Pathak
+ * Tim Ysewyn Ankur Pathak
+ *
  * @since 4.1
  * @deprecated see <a href=
  * "https://owasp.org/www-community/controls/Certificate_and_Public_Key_Pinning">Certificate

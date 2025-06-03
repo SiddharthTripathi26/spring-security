@@ -31,7 +31,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Documentation</a>.
  * </p>
  *
- * @author MD Sayem Ahmed
+ * MD Sayem Ahmed
+ *
  * @since 5.2
  */
 public final class ClearSiteDataServerHttpHeadersWriter implements ServerHttpHeadersWriter {

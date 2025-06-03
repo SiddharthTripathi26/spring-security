@@ -135,8 +135,7 @@ import org.springframework.util.Assert;
  * gets configured, create a subclass of this and override the
  * {@link #configureJaas(Resource)} method.
  *
- * @author Ray Krueger
- * @author Rob Winch
+ * Ray Krueger Rob Winch
  */
 public class JaasAuthenticationProvider extends AbstractJaasAuthenticationProvider {
 

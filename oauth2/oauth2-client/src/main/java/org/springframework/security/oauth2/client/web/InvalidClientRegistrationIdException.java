@@ -17,7 +17,8 @@
 package org.springframework.security.oauth2.client.web;
 
 /**
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 class InvalidClientRegistrationIdException extends IllegalArgumentException {

@@ -38,7 +38,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link PasswordManagementConfigurer}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class PasswordManagementConfigurerTests {

@@ -28,7 +28,7 @@ import org.springframework.lang.NonNull;
 /**
  * For internal use only, as this contract is likely to change
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 abstract class AbstractExpressionAttributeRegistry<T extends ExpressionAttribute> {
 

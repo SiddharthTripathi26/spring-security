@@ -34,7 +34,8 @@ import org.springframework.security.core.Authentication;
  * return the result from an invoked {@link MethodInvocation} by evaluating an expression
  * from the {@link PostAuthorize} annotation.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.6
  */
 public final class PostAuthorizeAuthorizationManager implements AuthorizationManager<MethodInvocationResult> {

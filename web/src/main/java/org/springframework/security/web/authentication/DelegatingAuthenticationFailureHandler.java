@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * {@link #onAuthenticationFailure(HttpServletRequest, HttpServletResponse, AuthenticationException)}
  * .
  *
- * @author Kazuki Shimizu
+ * Kazuki Shimizu
+ *
  * @since 4.0
  */
 public class DelegatingAuthenticationFailureHandler implements AuthenticationFailureHandler {

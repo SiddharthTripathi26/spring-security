@@ -24,7 +24,8 @@ import org.springframework.security.core.GrantedAuthority;
  * Interface to be implemented by classes that can map a list of security attributes (such
  * as roles or group names) to a collection of Spring Security {@code GrantedAuthority}s.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public interface Attributes2GrantedAuthoritiesMapper {

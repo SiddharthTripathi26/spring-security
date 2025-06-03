@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * {@link ReactiveAuthenticationManager} instances using the result from the first non
  * empty result.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class DelegatingReactiveAuthenticationManager implements ReactiveAuthenticationManager {

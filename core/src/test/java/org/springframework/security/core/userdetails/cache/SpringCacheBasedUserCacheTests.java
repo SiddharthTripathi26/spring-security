@@ -33,7 +33,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
  * Tests
  * {@link org.springframework.security.core.userdetails.cache.SpringCacheBasedUserCache}.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 3.2
  *
  */

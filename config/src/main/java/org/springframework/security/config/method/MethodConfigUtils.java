@@ -29,9 +29,7 @@ import org.springframework.security.config.BeanIds;
 /**
  * Utility methods used internally by the Spring Security namespace configuration code.
  *
- * @author Luke Taylor
- * @author Ben Alex
- * @author Rob Winch
+ * Luke Taylor Ben Alex Rob Winch
  */
 abstract class MethodConfigUtils {
 

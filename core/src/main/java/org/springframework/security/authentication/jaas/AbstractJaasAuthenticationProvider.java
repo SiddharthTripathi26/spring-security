@@ -113,8 +113,7 @@ import org.springframework.util.ObjectUtils;
  *  &lt;/property&gt;
  * </pre>
  *
- * @author Ray Krueger
- * @author Rob Winch
+ * Ray Krueger Rob Winch
  */
 public abstract class AbstractJaasAuthenticationProvider implements AuthenticationProvider,
 		ApplicationEventPublisherAware, InitializingBean, ApplicationListener<SessionDestroyedEvent> {

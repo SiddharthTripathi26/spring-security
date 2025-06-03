@@ -34,10 +34,8 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Rob Winch
- * @author Michael Simons
- * @author heowc
- * @author Jihoon Cha
+ * Rob Winch Michael Simons heowc Jihoon Cha
+ *
  * @since 5.0
  */
 @ExtendWith(MockitoExtension.class)

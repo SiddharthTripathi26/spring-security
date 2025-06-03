@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Onur Kagan Ozcan
+ * Onur Kagan Ozcan
  */
 public class LogoutSuccessEventPublishingLogoutHandlerTests {
 

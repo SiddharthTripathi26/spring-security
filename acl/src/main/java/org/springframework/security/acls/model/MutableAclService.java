@@ -19,7 +19,7 @@ package org.springframework.security.acls.model;
 /**
  * Provides support for creating and storing <code>Acl</code> instances.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface MutableAclService extends AclService {
 

@@ -44,7 +44,7 @@ import org.springframework.security.web.context.support.SecurityWebApplicationCo
  * jakarta.servlet.http.HttpSessionListener.sessionDestroyed() to
  * {@link HttpSessionDestroyedEvent}.
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class HttpSessionEventPublisher implements HttpSessionListener, HttpSessionIdListener {
 

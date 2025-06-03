@@ -32,8 +32,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalStateException;
 /**
  * Tests for {@link InMemoryClientRegistrationRepository}.
  *
- * @author Rob Winch
- * @author Vedran Pavic
+ * Rob Winch Vedran Pavic
+ *
  * @since 5.0
  */
 public class InMemoryClientRegistrationRepositoryTests {

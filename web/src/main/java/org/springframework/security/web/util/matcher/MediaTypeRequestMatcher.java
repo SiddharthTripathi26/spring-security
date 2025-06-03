@@ -135,8 +135,8 @@ import org.springframework.web.context.request.ServletWebRequest;
  * assert matcher.matches(request) == false // returns false
  * </pre>
  *
- * @author Rob Winch
- * @author Dan Zheng
+ * Rob Winch Dan Zheng
+ *
  * @since 3.2
  */
 

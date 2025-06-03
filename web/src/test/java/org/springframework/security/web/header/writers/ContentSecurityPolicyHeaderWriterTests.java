@@ -26,8 +26,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Joe Grandja
- * @author Ankur Pathak
+ * Joe Grandja Ankur Pathak
  */
 public class ContentSecurityPolicyHeaderWriterTests {
 

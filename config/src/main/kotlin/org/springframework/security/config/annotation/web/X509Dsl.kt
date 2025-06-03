@@ -32,7 +32,7 @@ import jakarta.servlet.http.HttpServletRequest
  * A Kotlin DSL to configure [HttpSecurity] X509 based pre authentication
  * using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  * @property x509AuthenticationFilter the entire [X509AuthenticationFilter]. If
  * this is specified, the properties on [X509Configurer] will not be populated

@@ -56,8 +56,7 @@ import org.springframework.util.Assert;
  * See the appendix of the Spring Security reference manual for more information on the
  * expected schema and how it is used. Information on using PostgreSQL is also included.
  *
- * @author Ben Alex
- * @author Johannes Zlattinger
+ * Ben Alex Johannes Zlattinger
  */
 public class JdbcMutableAclService extends JdbcAclService implements MutableAclService {
 

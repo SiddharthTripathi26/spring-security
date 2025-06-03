@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * the {@link #run()} method is invoked.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class DelegatingSecurityContextRunnable implements Runnable {

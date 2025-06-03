@@ -61,10 +61,9 @@ import org.springframework.web.filter.GenericFilterBean;
  * in <code>web.xml</code>.
  * </p>
  *
- * @author Ben Alex
- * @author Eddú Meléndez
- * @author Marten Deinum
- * @author Onur Kagan Ozcan
+ * Ben Alex
+ *
+ * Marten Deinum Onur Kagan Ozcan
  */
 public class ConcurrentSessionFilter extends GenericFilterBean {
 
@@ -212,7 +211,8 @@ public class ConcurrentSessionFilter extends GenericFilterBean {
 	 * A {@link SessionInformationExpiredStrategy} that writes an error message to the
 	 * response body.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.2
 	 */
 	private static final class ResponseBodySessionInformationExpiredStrategy

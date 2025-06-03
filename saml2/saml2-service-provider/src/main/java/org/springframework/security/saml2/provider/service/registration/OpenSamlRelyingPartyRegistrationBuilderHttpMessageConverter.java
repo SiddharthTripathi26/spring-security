@@ -52,7 +52,8 @@ import org.springframework.security.saml2.core.OpenSamlInitializationService;
  * To further configure the {@link RelyingPartyRegistration} with relying party (SP)
  * information, you may invoke the appropriate methods on the builder.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.4
  */
 public class OpenSamlRelyingPartyRegistrationBuilderHttpMessageConverter

@@ -24,7 +24,8 @@ import java.util.Set;
  * This class implements the MappableAttributesRetriever interface by just returning a
  * list of mappable attributes as previously set using the corresponding setter method.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public class SimpleMappableAttributesRetriever implements MappableAttributesRetriever {

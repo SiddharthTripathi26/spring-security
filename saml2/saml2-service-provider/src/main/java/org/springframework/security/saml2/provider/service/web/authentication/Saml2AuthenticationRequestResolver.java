@@ -24,7 +24,8 @@ import org.springframework.security.saml2.provider.service.authentication.Abstra
  * A strategy for resolving a SAML 2.0 Authentication Request from the
  * {@link HttpServletRequest}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.7
  */
 public interface Saml2AuthenticationRequestResolver {

@@ -24,7 +24,8 @@ import org.springframework.util.Assert;
 /**
  * A JWT Bearer Grant request that holds a {@link Jwt} assertion.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.5
  * @see AbstractOAuth2AuthorizationGrantRequest
  * @see ClientRegistration

@@ -40,9 +40,8 @@ import org.springframework.util.Assert;
  * <p>
  * This filter by default responds to the URL {@code /login}.
  *
- * @author Ben Alex
- * @author Colin Sampaleanu
- * @author Luke Taylor
+ * Ben Alex Colin Sampaleanu Luke Taylor
+ *
  * @since 3.0
  */
 public class UsernamePasswordAuthenticationFilter extends AbstractAuthenticationProcessingFilter {

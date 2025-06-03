@@ -24,7 +24,8 @@ import org.springframework.security.web.header.HeaderWriter;
 import org.springframework.util.Assert;
 
 /**
- * @author Rafiullah Hamedy
+ * Rafiullah Hamedy
+ *
  * @since 5.2
  */
 public final class HeaderWriterLogoutHandler implements LogoutHandler {

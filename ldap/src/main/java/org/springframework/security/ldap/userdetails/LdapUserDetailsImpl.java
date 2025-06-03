@@ -45,7 +45,7 @@ import org.springframework.util.Assert;
  * property and do not consider additional state, so it is not possible two store two
  * instances with the same DN in the same set, or use them as keys in a map.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class LdapUserDetailsImpl implements LdapUserDetails, PasswordPolicyData {
 

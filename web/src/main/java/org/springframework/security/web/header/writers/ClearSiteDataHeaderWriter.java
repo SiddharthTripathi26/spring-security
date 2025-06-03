@@ -40,7 +40,8 @@ import org.springframework.util.Assert;
  * Clearing</a> section the header is only applied if the request is secure.
  * </p>
  *
- * @author Rafiullah Hamedy
+ * Rafiullah Hamedy
+ *
  * @since 5.2
  */
 public final class ClearSiteDataHeaderWriter implements HeaderWriter {

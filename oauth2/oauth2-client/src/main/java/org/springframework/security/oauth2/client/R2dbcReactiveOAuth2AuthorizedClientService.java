@@ -55,7 +55,8 @@ import org.springframework.util.StringUtils;
  * "classpath:org/springframework/security/oauth2/client/oauth2-client-schema.sql" and
  * therefore MUST be defined in the database schema.
  *
- * @author Ovidiu Popa
+ * Ovidiu Popa
+ *
  * @since 5.5
  * @see ReactiveOAuth2AuthorizedClientService
  * @see OAuth2AuthorizedClient

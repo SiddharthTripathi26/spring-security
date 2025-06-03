@@ -22,7 +22,7 @@ import org.springframework.security.core.userdetails.UserDetails;
 /**
  * Does not perform any caching.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class NullUserCache implements UserCache {
 

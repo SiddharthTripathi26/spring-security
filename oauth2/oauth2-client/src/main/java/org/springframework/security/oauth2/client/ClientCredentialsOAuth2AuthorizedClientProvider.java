@@ -35,7 +35,8 @@ import org.springframework.util.Assert;
  * An implementation of an {@link OAuth2AuthorizedClientProvider} for the
  * {@link AuthorizationGrantType#CLIENT_CREDENTIALS client_credentials} grant.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClientProvider
  * @see DefaultClientCredentialsTokenResponseClient

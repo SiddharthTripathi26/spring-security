@@ -51,7 +51,8 @@ import org.springframework.util.StringUtils;
  * An implementation of an {@link ReactiveOAuth2UserService} that supports OpenID Connect
  * 1.0 Provider's.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see ReactiveOAuth2UserService
  * @see OidcUserRequest

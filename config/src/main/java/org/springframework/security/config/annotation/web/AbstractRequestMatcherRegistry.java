@@ -53,9 +53,8 @@ import org.springframework.web.servlet.handler.HandlerMappingIntrospector;
  * A base class for registering {@link RequestMatcher}'s. For example, it might allow for
  * specifying which {@link RequestMatcher} require a certain level of authorization.
  *
- * @param <C> The object that is returned or Chained after creating the RequestMatcher
- * @author Rob Winch
- * @author Ankur Pathak
+ * @param <C> The object that is returned or Chained after creating the RequestMatcher Rob
+ * Winch Ankur Pathak
  * @since 3.2
  */
 public abstract class AbstractRequestMatcherRegistry<C> {
@@ -402,7 +401,8 @@ public abstract class AbstractRequestMatcherRegistry<C> {
 	/**
 	 * Utilities for creating {@link RequestMatcher} instances.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 3.2
 	 */
 	private static final class RequestMatchers {

@@ -20,7 +20,7 @@ package org.springframework.security.core;
  * Abstract superclass for all exceptions related to an {@link Authentication} object
  * being invalid for whatever reason.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public abstract class AuthenticationException extends RuntimeException {
 

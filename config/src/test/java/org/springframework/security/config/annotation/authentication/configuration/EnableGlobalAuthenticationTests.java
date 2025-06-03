@@ -29,7 +29,7 @@ import org.springframework.security.config.test.SpringTestContextExtension;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @ExtendWith(SpringTestContextExtension.class)

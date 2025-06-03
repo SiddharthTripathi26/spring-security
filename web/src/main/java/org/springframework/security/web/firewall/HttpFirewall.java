@@ -27,7 +27,7 @@ import jakarta.servlet.http.HttpServletResponse;
  * before sending any request through the filter chain. It can also provide a response
  * wrapper if the response behaviour should also be restricted.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface HttpFirewall {
 

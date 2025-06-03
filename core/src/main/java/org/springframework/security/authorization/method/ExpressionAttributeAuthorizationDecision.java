@@ -21,7 +21,8 @@ import org.springframework.security.authorization.AuthorizationDecision;
 /**
  * Represents an {@link AuthorizationDecision} based on a {@link ExpressionAttribute}
  *
- * @author Marcus Da Coregio
+ * Marcus Da Coregio
+ *
  * @since 5.6
  * @deprecated Use
  * {@link org.springframework.security.authorization.ExpressionAuthorizationDecision}

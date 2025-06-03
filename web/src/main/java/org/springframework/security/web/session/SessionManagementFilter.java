@@ -46,8 +46,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * session-related activity such as activating session-fixation protection mechanisms or
  * checking for multiple concurrent logins.
  *
- * @author Martin Algesten
- * @author Luke Taylor
+ * Martin Algesten Luke Taylor
+ *
  * @since 2.0
  */
 public class SessionManagementFilter extends GenericFilterBean {

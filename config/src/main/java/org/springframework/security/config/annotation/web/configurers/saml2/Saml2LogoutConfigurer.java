@@ -101,7 +101,8 @@ import org.springframework.security.web.util.matcher.RequestMatcher;
  *
  * Uses {@link CsrfTokenRepository} to add the {@link CsrfLogoutHandler}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see Saml2LogoutConfigurer
  */

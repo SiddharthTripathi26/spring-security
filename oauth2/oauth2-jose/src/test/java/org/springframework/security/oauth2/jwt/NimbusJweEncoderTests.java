@@ -63,7 +63,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for proofing out future support of JWE.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class NimbusJweEncoderTests {
 

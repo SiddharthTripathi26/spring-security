@@ -53,7 +53,7 @@ import reactor.core.publisher.Mono
 /**
  * Tests for [ServerJwtDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerJwtDslTests {

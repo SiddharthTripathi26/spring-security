@@ -36,8 +36,8 @@ import org.springframework.util.ObjectUtils;
  * of metadata that provides a non-null/non-empty response. Provides automatic caching of
  * the retrieved metadata.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
+ *
  * @deprecated Use the {@code use-authorization-manager} attribute for
  * {@code <method-security>} and {@code <intercept-methods>} instead or use
  * annotation-based or {@link AuthorizationManager}-based authorization

@@ -29,7 +29,7 @@ import org.springframework.security.web.session.InvalidSessionStrategy
  * A Kotlin DSL to configure [HttpSecurity] session management using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.3
  */
 @SecurityMarker

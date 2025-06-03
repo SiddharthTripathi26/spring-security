@@ -48,8 +48,7 @@ import org.springframework.security.web.util.matcher.RequestMatcher;
  * {@code <intercept-url>} elements defined as children of the {@code <http>} element are
  * combined to build the instance used by the {@code FilterSecurityInterceptor}.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public class DefaultFilterInvocationSecurityMetadataSource implements FilterInvocationSecurityMetadataSource {
 

@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
  * Indicates a secure object invocation failed because the <code>Authentication</code>
  * could not be obtained from the <code>SecurityContextHolder</code>.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Authentication is now separated from authorization. Consider
  * {@link org.springframework.security.authentication.event.AbstractAuthenticationFailureEvent}
  * instead.

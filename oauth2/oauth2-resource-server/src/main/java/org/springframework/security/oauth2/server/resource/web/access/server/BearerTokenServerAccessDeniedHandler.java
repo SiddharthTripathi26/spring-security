@@ -43,7 +43,8 @@ import org.springframework.web.server.ServerWebExchange;
  * scope error</a>; otherwise, it will simply indicate the scheme (Bearer) and any
  * configured realm.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.1
  *
  */

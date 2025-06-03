@@ -30,7 +30,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @ExtendWith(SpringExtension.class)

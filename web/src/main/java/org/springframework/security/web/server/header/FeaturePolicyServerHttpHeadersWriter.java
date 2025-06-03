@@ -25,7 +25,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Writes the {@code Feature-Policy} response header with configured policy directives.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.1
  */
 public final class FeaturePolicyServerHttpHeadersWriter implements ServerHttpHeadersWriter {

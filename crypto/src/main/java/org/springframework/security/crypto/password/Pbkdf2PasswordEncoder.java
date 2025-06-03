@@ -41,9 +41,8 @@ import org.springframework.security.crypto.util.EncodingUtils;
  * </ul>
  * The algorithm is invoked on the concatenated bytes of the salt, secret and password.
  *
- * @author Rob Worsnop
- * @author Rob Winch
- * @author Loïc Guibert
+ * Rob Worsnop Rob Winch
+ *
  * @since 4.1
  */
 public class Pbkdf2PasswordEncoder implements PasswordEncoder {

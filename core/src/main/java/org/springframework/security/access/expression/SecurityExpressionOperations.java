@@ -21,8 +21,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Standard interface for expression root objects used with expression-based security.
  *
- * @author Andrei Stefan
- * @author Luke Taylor
+ * Andrei Stefan Luke Taylor
+ *
  * @since 3.1.1
  */
 public interface SecurityExpressionOperations {

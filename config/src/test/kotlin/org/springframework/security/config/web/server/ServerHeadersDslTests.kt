@@ -41,7 +41,7 @@ import org.springframework.web.reactive.config.EnableWebFlux
 /**
  * Tests for [ServerHeadersDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerHeadersDslTests {

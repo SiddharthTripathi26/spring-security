@@ -23,7 +23,8 @@ import org.springframework.security.core.SpringSecurityCoreVersion;
 import org.springframework.security.core.userdetails.UserDetails;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 class MutableUser implements MutableUserDetails {

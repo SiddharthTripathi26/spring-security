@@ -42,7 +42,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests {@link BasicLookupStrategy} with Acl Class type id set to UUID.
  *
- * @author Paul Wheeler
+ * Paul Wheeler
  */
 public class BasicLookupStrategyWithAclClassTypeTests extends AbstractBasicLookupStrategyTests {
 

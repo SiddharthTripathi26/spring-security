@@ -21,7 +21,8 @@ package org.springframework.security.oauth2.core;
  * <a target="_blank" href="https://tools.ietf.org/html/rfc7662#section-2.2">Introspection
  * Response</a>.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7662#section-2.2">OAuth
  * 2.0 Token Introspection (RFC7662)</a>

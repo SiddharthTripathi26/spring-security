@@ -24,7 +24,7 @@ import org.springframework.security.core.Authentication;
  * {@link org.springframework.security.authentication.jaas.JaasAuthenticationProvider
  * JaasAuthenticationProvider}.
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public abstract class JaasAuthenticationEvent extends ApplicationEvent {
 

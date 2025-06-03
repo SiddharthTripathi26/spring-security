@@ -32,8 +32,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link BearerTokenAuthenticationEntryPoint}.
  *
- * @author Vedran Pavic
- * @author Josh Cummings
+ * Vedran Pavic Josh Cummings
  */
 public class BearerTokenAuthenticationEntryPointTests {
 

@@ -82,8 +82,8 @@ import org.springframework.util.Assert;
  * class to customize the defaults, but must be sure to specify the
  * {@link EnableGlobalMethodSecurity} annotation on the subclass.
  *
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 3.2
  * @see EnableGlobalMethodSecurity
  * @deprecated Use {@link PrePostMethodSecurityConfiguration},

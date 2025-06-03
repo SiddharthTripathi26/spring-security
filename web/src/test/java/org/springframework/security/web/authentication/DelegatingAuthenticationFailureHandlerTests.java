@@ -40,7 +40,8 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
  * Test class for
  * {@link org.springframework.security.web.authentication.DelegatingAuthenticationFailureHandler}
  *
- * @author Kazuki shimizu
+ * Kazuki shimizu
+ *
  * @since 4.0
  */
 @ExtendWith(MockitoExtension.class)

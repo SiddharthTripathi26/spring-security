@@ -29,7 +29,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link ForwardLogoutSuccessHandler}.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
  */
 public class ForwardLogoutSuccessHandlerTests {
 

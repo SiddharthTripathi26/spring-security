@@ -26,7 +26,8 @@ import org.springframework.web.server.WebFilterChain;
 /**
  * A {@link WebFilter} that replays any matching request in {@link ServerRequestCache}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class ServerRequestCacheWebFilter implements WebFilter {

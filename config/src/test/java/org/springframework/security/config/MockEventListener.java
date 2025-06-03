@@ -23,7 +23,8 @@ import org.springframework.context.ApplicationEvent;
 import org.springframework.context.ApplicationListener;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0.2
  */
 public class MockEventListener<T extends ApplicationEvent> implements ApplicationListener<T> {

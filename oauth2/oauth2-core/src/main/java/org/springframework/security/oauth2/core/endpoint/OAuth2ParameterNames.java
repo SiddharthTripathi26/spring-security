@@ -21,7 +21,8 @@ package org.springframework.security.oauth2.core.endpoint;
  * Registry and used by the authorization endpoint, token endpoint and token revocation
  * endpoint.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc6749#section-11.2">11.2
  * OAuth Parameters Registry</a>

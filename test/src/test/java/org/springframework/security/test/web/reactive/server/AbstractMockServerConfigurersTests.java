@@ -29,8 +29,8 @@ import org.springframework.web.bind.annotation.RestController;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
+ *
  * @since 5.0
  */
 abstract class AbstractMockServerConfigurersTests {

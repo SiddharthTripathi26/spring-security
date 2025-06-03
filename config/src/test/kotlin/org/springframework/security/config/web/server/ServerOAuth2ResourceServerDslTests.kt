@@ -50,7 +50,7 @@ import java.security.spec.RSAPublicKeySpec
 /**
  * Tests for [ServerOAuth2ResourceServerDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerOAuth2ResourceServerDslTests {

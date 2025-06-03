@@ -23,7 +23,7 @@ import org.springframework.gradle.classpath.CheckClasspathForProhibitedDependenc
 import org.springframework.gradle.maven.SpringMavenPlugin;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  */
 class SpringModulePlugin extends AbstractSpringJavaPlugin {
 

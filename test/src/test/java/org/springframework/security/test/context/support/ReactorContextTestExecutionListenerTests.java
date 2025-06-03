@@ -17,7 +17,7 @@
 package org.springframework.security.test.context.support;
 
 /**
- * @author Rob Winch
+ *  Rob Winch
  * @since 5.0
  */
 import java.util.concurrent.ForkJoinPool;

@@ -49,7 +49,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link RememberMeAuthenticationFilter}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class RememberMeAuthenticationFilterTests {
 

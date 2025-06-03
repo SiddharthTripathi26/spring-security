@@ -52,8 +52,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for {@link AbstractRequestMatcherRegistry}.
  *
- * @author Joe Grandja
- * @author Marcus Da Coregio
+ * Joe Grandja Marcus Da Coregio
  */
 public class AbstractRequestMatcherRegistryTests {
 

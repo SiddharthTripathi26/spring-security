@@ -26,7 +26,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Interface for writing headers just before the response is committed.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public interface ServerHttpHeadersWriter {

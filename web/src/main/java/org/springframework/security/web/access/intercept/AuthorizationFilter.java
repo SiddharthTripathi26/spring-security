@@ -45,7 +45,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * An authorization filter that restricts access to the URL using
  * {@link AuthorizationManager}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.5
  */
 public class AuthorizationFilter extends GenericFilterBean {

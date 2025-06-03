@@ -78,8 +78,8 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Rob Winch
- * @author Joe Grandja
+ * Rob Winch Joe Grandja
+ *
  * @since 5.1
  */
 public class NimbusReactiveJwtDecoderTests {

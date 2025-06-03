@@ -21,7 +21,7 @@ import java.util.UUID;
 /**
  * Dummy domain object class with a {@link UUID} for the Id.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public final class TargetObjectWithUUID {
 

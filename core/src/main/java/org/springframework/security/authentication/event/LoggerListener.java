@@ -28,7 +28,7 @@ import org.springframework.util.ClassUtils;
  * <p>
  * All authentication events are logged at the warning level.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class LoggerListener implements ApplicationListener<AbstractAuthenticationEvent> {
 

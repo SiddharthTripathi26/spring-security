@@ -42,7 +42,7 @@ import org.springframework.web.util.TagUtils;
  * Whilst JSPs can access the <code>SecurityContext</code> directly, this tag avoids
  * handling <code>null</code> conditions.
  *
- * @author Thomas Champagne
+ * Thomas Champagne
  */
 public class AuthenticationTag extends TagSupport {
 

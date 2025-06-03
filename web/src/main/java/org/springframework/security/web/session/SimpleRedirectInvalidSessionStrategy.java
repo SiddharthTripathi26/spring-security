@@ -32,7 +32,7 @@ import org.springframework.util.Assert;
  * Performs a redirect to a fixed URL when an invalid requested session is detected by the
  * {@code SessionManagementFilter}.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public final class SimpleRedirectInvalidSessionStrategy implements InvalidSessionStrategy {
 

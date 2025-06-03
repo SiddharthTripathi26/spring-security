@@ -60,7 +60,8 @@ import org.springframework.util.StringUtils;
  * it will delegate to the base class.</li>
  * </ul>
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class SavedRequestAwareAuthenticationSuccessHandler extends SimpleUrlAuthenticationSuccessHandler {

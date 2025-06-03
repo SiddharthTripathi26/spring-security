@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests {@link PortResolverImpl}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class PortResolverImplTests {
 

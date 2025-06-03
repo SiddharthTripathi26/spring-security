@@ -31,7 +31,7 @@ import org.springframework.security.oauth2.core.OAuth2AuthenticatedPrincipal;
 /**
  * Test instances of {@link BearerTokenAuthentication}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public final class TestBearerTokenAuthentications {
 

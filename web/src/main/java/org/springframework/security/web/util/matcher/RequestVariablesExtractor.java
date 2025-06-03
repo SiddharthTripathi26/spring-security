@@ -23,7 +23,8 @@ import jakarta.servlet.http.HttpServletRequest;
 /**
  * An interface for extracting URI variables from the {@link HttpServletRequest}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1.1
  * @deprecated use {@link RequestMatcher.MatchResult} from
  * {@link RequestMatcher#matcher(HttpServletRequest)}

@@ -30,7 +30,7 @@ import org.springframework.util.Assert;
  * Used to create a bean factory from an XML string, rather than a file.
  * </p>
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class InMemoryResource extends AbstractResource {
 

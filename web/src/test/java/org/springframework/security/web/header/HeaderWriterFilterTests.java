@@ -41,8 +41,8 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests for the {@code HeadersFilter}
  *
- * @author Marten Deinum
- * @author Rob Winch
+ * Marten Deinum Rob Winch
+ *
  * @since 3.2
  */
 @ExtendWith(MockitoExtension.class)

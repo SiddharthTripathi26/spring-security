@@ -22,8 +22,7 @@ package org.springframework.security.config;
  * <p>
  * These are intended for internal use.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
  */
 public abstract class BeanIds {
 

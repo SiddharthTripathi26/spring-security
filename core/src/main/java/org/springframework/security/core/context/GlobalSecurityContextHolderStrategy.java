@@ -25,7 +25,7 @@ import org.springframework.util.Assert;
  * This means that all instances in the JVM share the same <code>SecurityContext</code>.
  * This is generally useful with rich clients, such as Swing.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 final class GlobalSecurityContextHolderStrategy implements SecurityContextHolderStrategy {
 

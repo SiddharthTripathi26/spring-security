@@ -31,8 +31,8 @@ import org.springframework.util.Assert;
 /**
  * Delegates to logout handlers based on matched request matchers
  *
- * @author Shazin Sadakath
- * @author Rob Winch
+ * Shazin Sadakath Rob Winch
+ *
  * @since 4.1
  */
 public class DelegatingLogoutSuccessHandler implements LogoutSuccessHandler {

@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
 /**
  * Delegates to a collection of {@link ServerLogoutHandler} implementations.
  *
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 public class DelegatingServerLogoutHandler implements ServerLogoutHandler {

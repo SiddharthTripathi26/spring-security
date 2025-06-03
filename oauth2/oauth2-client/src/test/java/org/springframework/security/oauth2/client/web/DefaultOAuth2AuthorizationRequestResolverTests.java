@@ -46,7 +46,7 @@ import static org.assertj.core.api.Assertions.entry;
 /**
  * Tests for {@link DefaultOAuth2AuthorizationRequestResolver}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class DefaultOAuth2AuthorizationRequestResolverTests {
 

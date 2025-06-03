@@ -52,7 +52,7 @@ import java.util.Base64
 /**
  * Tests for [Saml2Dsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class Saml2DslTests {

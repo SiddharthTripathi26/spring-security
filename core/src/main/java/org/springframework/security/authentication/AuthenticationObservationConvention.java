@@ -29,7 +29,8 @@ import org.springframework.lang.NonNull;
  * An {@link ObservationConvention} for translating authentications into
  * {@link KeyValues}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public final class AuthenticationObservationConvention

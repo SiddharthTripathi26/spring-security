@@ -45,7 +45,8 @@ import org.springframework.util.Assert;
  * disabled_user=does_not_matter,disabled,ROLE_USER
  * </code>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class UserDetailsMapFactoryBean implements FactoryBean<Collection<UserDetails>> {

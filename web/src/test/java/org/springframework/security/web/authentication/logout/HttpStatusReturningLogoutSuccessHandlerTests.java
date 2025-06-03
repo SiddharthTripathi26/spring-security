@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Gunnar Hillert
+ * Gunnar Hillert
  */
 public class HttpStatusReturningLogoutSuccessHandlerTests {
 

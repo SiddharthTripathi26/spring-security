@@ -28,7 +28,8 @@ import java.time.Instant;
  * when the current access token becomes invalid or expires, or to obtain additional
  * access tokens with identical or narrower scope.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AccessToken
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc6749#section-1.5">Section

@@ -36,7 +36,7 @@ import org.springframework.gradle.propdeps.PropDepsPlugin
  * <li>If Groovy plugin is added a new source test folder src/integration-test/groovy is added</li>
  * </ul>
  *
- * @author Rob Winch
+ *  Rob Winch
  */
 public class IntegrationTestPlugin implements Plugin<Project> {
 

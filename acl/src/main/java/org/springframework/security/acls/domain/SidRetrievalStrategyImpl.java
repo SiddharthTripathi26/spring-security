@@ -37,7 +37,7 @@ import org.springframework.util.Assert;
  * The returned array will always contain the {@link PrincipalSid} before any
  * {@link GrantedAuthoritySid} elements.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SidRetrievalStrategyImpl implements SidRetrievalStrategy {
 

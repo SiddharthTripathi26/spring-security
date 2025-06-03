@@ -35,7 +35,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link ClientRegistration}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class ClientRegistrationTests {
 

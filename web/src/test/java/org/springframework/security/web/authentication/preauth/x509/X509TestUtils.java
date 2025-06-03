@@ -23,7 +23,7 @@ import java.security.cert.X509Certificate;
 /**
  * Certificate creation utility for use in X.509 tests.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public final class X509TestUtils {
 

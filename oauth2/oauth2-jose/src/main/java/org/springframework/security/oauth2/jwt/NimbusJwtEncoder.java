@@ -60,7 +60,8 @@ import org.springframework.util.StringUtils;
  * <p>
  * <b>NOTE:</b> This implementation uses the Nimbus JOSE + JWT SDK.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.6
  * @see JwtEncoder
  * @see com.nimbusds.jose.jwk.source.JWKSource

@@ -29,7 +29,8 @@ import jakarta.servlet.http.Cookie;
  * <tt>RequestCache</tt> to build a wrapped request, reproducing the original request
  * data.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public interface SavedRequest extends java.io.Serializable {

@@ -25,7 +25,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests {@link LdapUserDetailsImpl}
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class LdapUserDetailsImplTests {
 

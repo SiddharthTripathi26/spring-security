@@ -32,7 +32,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class Jsr250AnnotationDrivenBeanDefinitionParserTests {
 

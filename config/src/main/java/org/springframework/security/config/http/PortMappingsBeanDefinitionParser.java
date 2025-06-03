@@ -35,7 +35,7 @@ import org.springframework.util.xml.DomUtils;
  * Parses a port-mappings element, producing a single
  * {@link org.springframework.security.web.PortMapperImpl} bean.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 class PortMappingsBeanDefinitionParser implements BeanDefinitionParser {
 

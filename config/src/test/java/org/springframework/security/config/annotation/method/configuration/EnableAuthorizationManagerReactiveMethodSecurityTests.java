@@ -45,7 +45,7 @@ import static org.mockito.Mockito.reset;
  * Tests for {@link EnableReactiveMethodSecurity} with the
  * {@link EnableReactiveMethodSecurity#useAuthorizationManager()} flag set to true.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration

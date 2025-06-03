@@ -65,8 +65,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * @author Rob Winch
- * @author Eleftheria Stein
+ * Rob Winch Eleftheria Stein
+ *
  * @since 5.1
  */
 @ExtendWith(SpringTestContextExtension.class)

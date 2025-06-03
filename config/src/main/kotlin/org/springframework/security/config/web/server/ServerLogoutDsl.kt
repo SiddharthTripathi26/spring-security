@@ -24,7 +24,7 @@ import org.springframework.security.web.server.util.matcher.ServerWebExchangeMat
  * A Kotlin DSL to configure [ServerHttpSecurity] logout support using idiomatic Kotlin
  * code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property logoutHandler a [ServerLogoutHandler] that is invoked when logout occurs.
  * @property logoutUrl the URL that triggers logout to occur.

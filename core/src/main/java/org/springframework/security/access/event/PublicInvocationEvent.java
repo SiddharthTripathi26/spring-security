@@ -29,7 +29,8 @@ import org.springframework.security.authorization.event.AuthorizationGrantedEven
  * Published just before the secure object attempts to proceed.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Only used by now-deprecated classes. Consider
  * {@link AuthorizationGrantedEvent#getSource()} to deduce public invocations.
  */

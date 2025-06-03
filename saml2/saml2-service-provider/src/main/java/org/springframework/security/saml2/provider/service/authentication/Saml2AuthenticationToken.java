@@ -27,8 +27,8 @@ import org.springframework.util.Assert;
  * Represents an incoming SAML 2.0 response containing an assertion that has not been
  * validated. {@link Saml2AuthenticationToken#isAuthenticated()} will always return false.
  *
- * @author Filip Hanik
- * @author Josh Cummings
+ * Filip Hanik Josh Cummings
+ *
  * @since 5.2
  */
 public class Saml2AuthenticationToken extends AbstractAuthenticationToken {

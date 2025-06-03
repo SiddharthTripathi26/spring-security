@@ -26,7 +26,7 @@ import org.springframework.stereotype.Service;
  * An {@link AuthenticationProvider} that has an {@link Autowired} constructor which is
  * necessary to recreate SEC-1885.
  *
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @Service("authProvider")

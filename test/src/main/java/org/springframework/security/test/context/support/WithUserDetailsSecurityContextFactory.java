@@ -37,7 +37,8 @@ import org.springframework.util.StringUtils;
  * A {@link WithUserDetailsSecurityContextFactory} that works with {@link WithUserDetails}
  * .
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  * @see WithUserDetails
  */

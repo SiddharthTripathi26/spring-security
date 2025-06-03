@@ -22,7 +22,8 @@ import java.util.List;
 /**
  * A factory class to create an {@link AuthorizationManager} instances.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 public final class AuthorizationManagers {

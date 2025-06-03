@@ -44,7 +44,8 @@ import org.springframework.util.Assert;
  * <p>
  * All comparisons and prefixes are case sensitive.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @deprecated Use
  * {@link org.springframework.security.authorization.AuthorityAuthorizationManager}
  * instead

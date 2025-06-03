@@ -31,7 +31,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests {@link InsecureChannelProcessor}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class InsecureChannelProcessorTests {
 

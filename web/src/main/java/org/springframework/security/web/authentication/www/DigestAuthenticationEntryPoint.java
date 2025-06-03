@@ -44,7 +44,7 @@ import org.springframework.util.Assert;
  * agents will automatically renegotiate with a new nonce value (i.e. without presenting a
  * new password dialog box to the user).
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class DigestAuthenticationEntryPoint implements AuthenticationEntryPoint, InitializingBean, Ordered {
 

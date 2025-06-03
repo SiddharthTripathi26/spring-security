@@ -37,7 +37,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Additional tests for {@link FilterBasedLdapUserSearch} with spaces in the base dn.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
  */
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration(classes = FilterBasedLdapUserSearchWithSpacesTests.ApacheDsContainerWithSpacesConfig.class)

@@ -80,10 +80,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * not affect cases where the principal returned by {@link #getPreAuthenticatedPrincipal}
  * is null, when the chain will still proceed as normal.
  *
- * @author Luke Taylor
- * @author Ruud Senden
- * @author Rob Winch
- * @author Tadaya Tsuyukubo
+ * Luke Taylor Ruud Senden Rob Winch Tadaya Tsuyukubo
+ *
  * @since 2.0
  */
 public abstract class AbstractPreAuthenticatedProcessingFilter extends GenericFilterBean

@@ -29,7 +29,8 @@ import org.springframework.security.oauth2.core.oidc.IdTokenClaimNames;
  * builders} pre-configured with sensible defaults for the
  * {@link HttpSecurity#oauth2Login()} flow.
  *
- * @author Phillip Webb
+ * Phillip Webb
+ *
  * @since 5.0
  */
 public enum CommonOAuth2Provider {

@@ -76,9 +76,8 @@ import org.springframework.web.client.RestTemplate;
  * A low-level Nimbus implementation of {@link JwtDecoder} which takes a raw Nimbus
  * configuration.
  *
- * @author Josh Cummings
- * @author Joe Grandja
- * @author Mykyta Bezverkhyi
+ * Josh Cummings Joe Grandja Mykyta Bezverkhyi
+ *
  * @since 5.2
  */
 public final class NimbusJwtDecoder implements JwtDecoder {

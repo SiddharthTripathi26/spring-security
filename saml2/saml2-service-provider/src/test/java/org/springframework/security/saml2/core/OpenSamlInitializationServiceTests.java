@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for {@link OpenSamlInitializationService}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class OpenSamlInitializationServiceTests {
 

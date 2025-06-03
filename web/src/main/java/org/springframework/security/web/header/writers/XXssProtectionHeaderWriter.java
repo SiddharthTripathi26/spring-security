@@ -27,9 +27,8 @@ import org.springframework.util.Assert;
  * "https://blogs.msdn.com/b/ieinternals/archive/2011/01/31/controlling-the-internet-explorer-xss-filter-with-the-x-xss-protection-http-header.aspx"
  * >X-XSS-Protection header</a>.
  *
- * @author Rob Winch
- * @author Ankur Pathak
- * @author Daniel Garnier-Moiroux
+ * Rob Winch Ankur Pathak Daniel Garnier-Moiroux
+ *
  * @since 3.2
  */
 public final class XXssProtectionHeaderWriter implements HeaderWriter {
@@ -88,7 +87,8 @@ public final class XXssProtectionHeaderWriter implements HeaderWriter {
 	/**
 	 * The value of the x-xss-protection header. One of: "0", "1", "1 ; mode=block"
 	 *
-	 * @author Daniel Garnier-Moiroux
+	 * Daniel Garnier-Moiroux
+	 *
 	 * @since 5.8
 	 */
 	public enum HeaderValue {

@@ -43,7 +43,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests {@link UsernamePasswordAuthenticationFilter}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class UsernamePasswordAuthenticationFilterTests {
 

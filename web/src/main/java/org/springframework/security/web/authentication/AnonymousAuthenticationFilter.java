@@ -44,9 +44,7 @@ import org.springframework.web.filter.GenericFilterBean;
  * Detects if there is no {@code Authentication} object in the
  * {@code SecurityContextHolder}, and populates it with one if needed.
  *
- * @author Ben Alex
- * @author Luke Taylor
- * @author Evgeniy Cheban
+ * Ben Alex Luke Taylor Evgeniy Cheban
  */
 public class AnonymousAuthenticationFilter extends GenericFilterBean implements InitializingBean {
 

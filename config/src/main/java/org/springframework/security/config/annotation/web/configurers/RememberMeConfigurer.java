@@ -76,8 +76,8 @@ import org.springframework.util.Assert;
  * information from the configuration</li>
  * </ul>
  *
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class RememberMeConfigurer<H extends HttpSecurityBuilder<H>>

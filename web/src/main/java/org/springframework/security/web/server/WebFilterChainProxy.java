@@ -38,7 +38,8 @@ import org.springframework.web.server.handler.DefaultWebFilterChain;
 /**
  * Used to delegate to a List of {@link SecurityWebFilterChain} instances.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class WebFilterChainProxy implements WebFilter {
@@ -116,7 +117,8 @@ public class WebFilterChainProxy implements WebFilter {
 	 * A strategy for decorating the provided filter chain with one that accounts for the
 	 * {@link SecurityFilterChain} for a given request.
 	 *
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 6.0
 	 */
 	public interface WebFilterChainDecorator {
@@ -146,7 +148,8 @@ public class WebFilterChainProxy implements WebFilter {
 	/**
 	 * A {@link WebFilterChainDecorator} that uses the {@link DefaultWebFilterChain}
 	 *
-	 * @author Josh Cummings
+	 * Josh Cummings
+	 *
 	 * @since 6.0
 	 */
 	public static class DefaultWebFilterChainDecorator implements WebFilterChainDecorator {

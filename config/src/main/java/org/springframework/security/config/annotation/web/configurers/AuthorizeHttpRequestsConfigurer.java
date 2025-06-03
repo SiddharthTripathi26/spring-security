@@ -42,8 +42,8 @@ import org.springframework.util.Assert;
 /**
  * Adds a URL based authorization using {@link AuthorizationManager}.
  *
- * @param <H> the type of {@link HttpSecurityBuilder} that is being configured.
- * @author Evgeniy Cheban
+ * @param <H> the type of {@link HttpSecurityBuilder} that is being configured. Evgeniy
+ * Cheban
  * @since 5.5
  */
 public final class AuthorizeHttpRequestsConfigurer<H extends HttpSecurityBuilder<H>>
@@ -118,7 +118,7 @@ public final class AuthorizeHttpRequestsConfigurer<H extends HttpSecurityBuilder
 	/**
 	 * Registry for mapping a {@link RequestMatcher} to an {@link AuthorizationManager}.
 	 *
-	 * @author Evgeniy Cheban
+	 * Evgeniy Cheban
 	 */
 	public final class AuthorizationManagerRequestMatcherRegistry
 			extends AbstractRequestMatcherRegistry<AuthorizedUrl> {
@@ -207,7 +207,7 @@ public final class AuthorizeHttpRequestsConfigurer<H extends HttpSecurityBuilder
 	 * An object that allows configuring the {@link AuthorizationManager} for
 	 * {@link RequestMatcher}s.
 	 *
-	 * @author Evgeniy Cheban
+	 * Evgeniy Cheban
 	 */
 	public class AuthorizedUrl {
 

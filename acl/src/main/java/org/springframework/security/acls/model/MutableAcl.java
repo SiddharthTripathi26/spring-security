@@ -24,7 +24,7 @@ import java.io.Serializable;
  * A mutable ACL must ensure that appropriate security checks are performed before
  * allowing access to its methods.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface MutableAcl extends Acl {
 

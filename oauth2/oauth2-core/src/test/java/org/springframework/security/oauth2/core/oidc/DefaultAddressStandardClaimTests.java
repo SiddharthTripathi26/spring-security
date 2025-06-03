@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link DefaultAddressStandardClaim}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class DefaultAddressStandardClaimTests {
 

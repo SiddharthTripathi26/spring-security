@@ -43,9 +43,8 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests {@link LdapAuthenticationProvider}.
  *
- * @author Luke Taylor
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Luke Taylor Rob Winch
+ *
  */
 public class LdapAuthenticationProviderTests {
 

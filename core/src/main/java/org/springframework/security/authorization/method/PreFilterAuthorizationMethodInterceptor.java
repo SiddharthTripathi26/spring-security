@@ -40,8 +40,8 @@ import org.springframework.util.StringUtils;
  * A {@link MethodInterceptor} which filters a method argument by evaluating an expression
  * from the {@link PreFilter} annotation.
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
+ *
  * @since 5.6
  */
 public final class PreFilterAuthorizationMethodInterceptor

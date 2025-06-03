@@ -25,7 +25,7 @@ import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.util.Assert;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class InetOrgPersonContextMapper implements UserDetailsContextMapper {
 

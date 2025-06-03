@@ -40,7 +40,8 @@ import org.springframework.util.Assert;
  * obtained by calling {@link HttpServletRequest#isUserInRole(String)}) into
  * {@code GrantedAuthority}s and stores these in the authentication details object.
  *
- * @author Ruud Senden
+ * Ruud Senden
+ *
  * @since 2.0
  */
 public class J2eeBasedPreAuthenticatedWebAuthenticationDetailsSource implements

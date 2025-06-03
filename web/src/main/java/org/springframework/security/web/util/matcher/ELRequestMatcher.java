@@ -36,7 +36,8 @@ import org.springframework.security.web.authentication.DelegatingAuthenticationE
  * See {@link DelegatingAuthenticationEntryPoint} for an example configuration.
  * </p>
  *
- * @author Mike Wiesner
+ * Mike Wiesner
+ *
  * @since 3.0.2
  */
 public class ELRequestMatcher implements RequestMatcher {

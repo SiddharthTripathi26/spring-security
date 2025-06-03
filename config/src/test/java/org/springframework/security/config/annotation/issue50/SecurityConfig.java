@@ -36,7 +36,7 @@ import org.springframework.security.web.util.matcher.AntPathRequestMatcher;
 import org.springframework.util.Assert;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 @Configuration

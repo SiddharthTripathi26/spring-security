@@ -42,9 +42,10 @@ import org.springframework.web.util.UrlPathHelper;
  * to differentiate mappings.
  * </p>
  *
- * @author Rob Winch
- * @author Eddú Meléndez
- * @author Evgeniy Cheban
+ * Rob Winch
+ *
+ * Evgeniy Cheban
+ *
  * @since 4.1.1
  */
 public class MvcRequestMatcher implements RequestMatcher, RequestVariablesExtractor {
@@ -194,7 +195,8 @@ public class MvcRequestMatcher implements RequestMatcher, RequestVariablesExtrac
 	/**
 	 * A builder for {@link MvcRequestMatcher}
 	 *
-	 * @author Marcus Da Coregio
+	 * Marcus Da Coregio
+	 *
 	 * @since 5.8
 	 */
 	public static final class Builder {

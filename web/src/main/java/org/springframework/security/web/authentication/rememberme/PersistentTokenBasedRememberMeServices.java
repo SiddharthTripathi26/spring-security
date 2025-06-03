@@ -55,7 +55,8 @@ import org.springframework.util.Assert;
  * database.
  * </p>
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class PersistentTokenBasedRememberMeServices extends AbstractRememberMeServices {

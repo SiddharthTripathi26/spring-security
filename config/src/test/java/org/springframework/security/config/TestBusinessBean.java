@@ -17,7 +17,7 @@
 package org.springframework.security.config;
 
 /**
- * @author luke
+ * luke
  */
 public interface TestBusinessBean {
 

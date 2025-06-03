@@ -39,7 +39,8 @@ import org.springframework.test.web.reactive.server.WebTestClient;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.3
  */
 @ExtendWith(MockitoExtension.class)

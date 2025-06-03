@@ -24,7 +24,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Handles {@link ServerExchangeRejectedException} thrown by
  * {@link ServerWebExchangeFirewall}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 6.4
  */
 public interface ServerExchangeRejectedHandler {

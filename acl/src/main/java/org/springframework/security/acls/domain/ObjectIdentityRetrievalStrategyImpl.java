@@ -27,7 +27,7 @@ import org.springframework.security.acls.model.ObjectIdentityRetrievalStrategy;
  * <tt>ObjectIdentityGenerator</tt> that uses the constructors of
  * {@link ObjectIdentityImpl} to create the {@link ObjectIdentity}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class ObjectIdentityRetrievalStrategyImpl implements ObjectIdentityRetrievalStrategy, ObjectIdentityGenerator {
 

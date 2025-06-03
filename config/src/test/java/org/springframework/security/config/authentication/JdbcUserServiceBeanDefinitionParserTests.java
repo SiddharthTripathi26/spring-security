@@ -36,9 +36,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Ben Alex
- * @author Luke Taylor
- * @author Eddú Meléndez
+ * Ben Alex Luke Taylor
+ *
  */
 public class JdbcUserServiceBeanDefinitionParserTests {
 

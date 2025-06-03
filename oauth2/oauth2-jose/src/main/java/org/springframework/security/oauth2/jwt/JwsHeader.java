@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
  * of a JSON Web Token, that describe the cryptographic operations used to digitally sign
  * or create a MAC of the contents of the JWS Protected Header and JWS Payload.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.6
  * @see <a target="_blank" href="https://tools.ietf.org/html/rfc7515#section-4">JWS JOSE
  * Header</a>

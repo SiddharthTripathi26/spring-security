@@ -35,7 +35,8 @@ import org.springframework.util.Assert;
  * post processing of {@link Aware} methods, {@link InitializingBean#afterPropertiesSet()}
  * , and {@link DisposableBean#destroy()}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 final class AutowireBeanFactoryObjectPostProcessor

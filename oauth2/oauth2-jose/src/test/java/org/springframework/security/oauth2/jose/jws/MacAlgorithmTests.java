@@ -23,7 +23,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link MacAlgorithm}
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  */
 public class MacAlgorithmTests {

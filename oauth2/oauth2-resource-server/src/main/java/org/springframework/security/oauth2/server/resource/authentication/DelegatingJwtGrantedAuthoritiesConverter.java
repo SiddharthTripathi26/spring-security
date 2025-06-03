@@ -30,8 +30,8 @@ import org.springframework.util.Assert;
  * A {@link Jwt} to {@link GrantedAuthority} {@link Converter} that is a composite of
  * converters.
  *
- * @author Laszlo Stahorszki
- * @author Josh Cummings
+ * Laszlo Stahorszki Josh Cummings
+ *
  * @since 5.5
  * @see org.springframework.security.oauth2.server.resource.authentication.JwtGrantedAuthoritiesConverter
  */

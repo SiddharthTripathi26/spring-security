@@ -44,7 +44,7 @@ import reactor.core.publisher.Mono
 /**
  * Tests for [ServerLogoutDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerLogoutDslTests {

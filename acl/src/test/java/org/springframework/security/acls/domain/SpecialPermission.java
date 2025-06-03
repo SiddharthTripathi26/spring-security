@@ -21,7 +21,7 @@ import org.springframework.security.acls.model.Permission;
 /**
  * A test permission.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class SpecialPermission extends BasePermission {
 

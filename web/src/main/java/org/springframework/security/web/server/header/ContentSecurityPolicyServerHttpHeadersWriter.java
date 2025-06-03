@@ -26,7 +26,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Writes the {@code Contet-Security-Policy} response header with configured policy
  * directives.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.1
  */
 public final class ContentSecurityPolicyServerHttpHeadersWriter implements ServerHttpHeadersWriter {

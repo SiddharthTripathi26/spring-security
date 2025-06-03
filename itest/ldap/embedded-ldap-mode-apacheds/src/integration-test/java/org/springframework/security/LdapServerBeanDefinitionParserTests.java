@@ -27,7 +27,7 @@ import org.springframework.security.ldap.server.ApacheDSContainer;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Eddú Meléndez
+ *
  */
 public class LdapServerBeanDefinitionParserTests {
 

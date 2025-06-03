@@ -33,8 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for verifying {@link DelegatingJwtGrantedAuthoritiesConverter}
  *
- * @author Laszlo Stahorszki
- * @author Josh Cummings
+ * Laszlo Stahorszki Josh Cummings
  */
 public class DelegatingJwtGrantedAuthoritiesConverterTests {
 

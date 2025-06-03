@@ -53,8 +53,7 @@ import org.springframework.web.accept.HeaderContentNegotiationStrategy;
  *
  * @param T refers to "this" for returning the current configurer
  * @param F refers to the {@link AbstractAuthenticationProcessingFilter} that is being
- * built
- * @author Rob Winch
+ * built Rob Winch
  * @since 3.2
  * @see FormLoginConfigurer
  */

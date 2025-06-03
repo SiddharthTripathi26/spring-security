@@ -24,7 +24,7 @@ import org.springframework.security.web.server.header.XXssProtectionServerHttpHe
  *
  * @property headerValue the value of the X-XSS-Protection header. OWASP recommends [HeaderValue.DISABLED].
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  */
 @ServerSecurityMarker

@@ -33,7 +33,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link ServerWebExchangeDelegatingReactiveAuthenticationManagerResolver}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class ServerWebExchangeDelegatingReactiveAuthenticationManagerResolverTests {
 

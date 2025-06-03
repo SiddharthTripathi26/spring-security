@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * anonymous). The default {@code OAuth2AuthorizedClientRepository} is
  * {@link HttpSessionOAuth2AuthorizedClientRepository}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AuthorizedClientRepository
  * @see OAuth2AuthorizedClient

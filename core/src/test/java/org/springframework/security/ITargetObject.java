@@ -19,7 +19,7 @@ package org.springframework.security;
 /**
  * Represents the interface of a secured object.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface ITargetObject {
 

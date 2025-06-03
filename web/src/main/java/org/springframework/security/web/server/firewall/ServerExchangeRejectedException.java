@@ -19,7 +19,8 @@ package org.springframework.security.web.server.firewall;
 /**
  * Thrown when a {@link org.springframework.web.server.ServerWebExchange} is rejected.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 6.4
  */
 public class ServerExchangeRejectedException extends RuntimeException {

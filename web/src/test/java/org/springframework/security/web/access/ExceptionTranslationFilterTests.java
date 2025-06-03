@@ -60,7 +60,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link ExceptionTranslationFilter}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class ExceptionTranslationFilterTests {
 

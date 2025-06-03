@@ -28,7 +28,7 @@ import org.springframework.security.web.access.ExceptionTranslationFilter;
 /**
  * Used by {@link ExceptionTranslationFilter} to commence an authentication scheme.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AuthenticationEntryPoint {
 

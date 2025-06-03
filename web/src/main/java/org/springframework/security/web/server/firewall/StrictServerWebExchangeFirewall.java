@@ -79,7 +79,8 @@ import org.springframework.web.server.ServerWebExchangeDecorator;
  * {@link #setAllowedParameterValues(Predicate)}</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 6.4
  */
 public class StrictServerWebExchangeFirewall implements ServerWebExchangeFirewall {

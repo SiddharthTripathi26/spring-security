@@ -55,10 +55,7 @@ import org.springframework.web.util.UriComponentsBuilder;
  * <p>
  * This class is based on code in Apache Tomcat.
  *
- * @author Craig McClanahan
- * @author Andrey Grebnev
- * @author Ben Alex
- * @author Luke Taylor
+ * Craig McClanahan Andrey Grebnev Ben Alex Luke Taylor
  */
 public class DefaultSavedRequest implements SavedRequest {
 

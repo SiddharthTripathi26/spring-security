@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * An event for when a {@link SessionInformation} is expired.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.2
  */
 public final class SessionInformationExpiredEvent extends ApplicationEvent {

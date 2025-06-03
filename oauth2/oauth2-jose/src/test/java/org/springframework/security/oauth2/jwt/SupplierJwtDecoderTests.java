@@ -30,7 +30,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link SupplierJwtDecoder}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class SupplierJwtDecoderTests {
 

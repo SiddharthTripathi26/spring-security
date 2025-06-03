@@ -37,8 +37,8 @@ import org.springframework.test.web.servlet.ResultMatcher;
 /**
  * Security related {@link MockMvc} {@link ResultMatcher}s.
  *
- * @author Rob Winch
- * @author Eddú Meléndez
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class SecurityMockMvcResultMatchers {
@@ -76,7 +76,8 @@ public final class SecurityMockMvcResultMatchers {
 	 * A {@link MockMvc} {@link ResultMatcher} that verifies a specific user is associated
 	 * to the {@link MvcResult}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	public static final class AuthenticatedMatcher extends AuthenticationMatcher<AuthenticatedMatcher> {
@@ -226,7 +227,8 @@ public final class SecurityMockMvcResultMatchers {
 	 * A {@link MockMvc} {@link ResultMatcher} that verifies no {@link Authentication} is
 	 * associated with the {@link MvcResult}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	private static final class UnAuthenticatedMatcher extends AuthenticationMatcher<UnAuthenticatedMatcher> {

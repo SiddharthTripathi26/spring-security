@@ -31,7 +31,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Simeon Macke
+ * Simeon Macke
  */
 @ExtendWith(MockitoExtension.class)
 public class Argon2PasswordEncoderTests {

@@ -28,8 +28,7 @@ import org.springframework.security.oauth2.core.user.OAuth2User;
  * {@link AuthenticatedPrincipal} in the form of an {@link OAuth2User}.
  *
  * @param <R> The type of OAuth 2.0 User Request
- * @param <U> The type of OAuth 2.0 User
- * @author Joe Grandja
+ * @param <U> The type of OAuth 2.0 User Joe Grandja
  * @since 5.0
  * @see OAuth2UserRequest
  * @see OAuth2User

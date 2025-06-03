@@ -36,7 +36,8 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.BDDMockito.given;
 
 /**
- * @author David Kovac
+ * David Kovac
+ *
  * @since 5.4
  */
 @ExtendWith(MockitoExtension.class)

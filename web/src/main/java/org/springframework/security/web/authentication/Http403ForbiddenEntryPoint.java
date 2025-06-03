@@ -39,8 +39,8 @@ import org.springframework.security.web.AuthenticationEntryPoint;
  * The <code>commence</code> method will always return an
  * <code>HttpServletResponse.SC_FORBIDDEN</code> (403 error).
  *
- * @author Luke Taylor
- * @author Ruud Senden
+ * Luke Taylor Ruud Senden
+ *
  * @since 2.0
  * @see org.springframework.security.web.access.ExceptionTranslationFilter
  */

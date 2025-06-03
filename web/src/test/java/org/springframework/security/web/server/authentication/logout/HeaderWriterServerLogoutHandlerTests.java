@@ -29,7 +29,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author MD Sayem Ahmed
+ * MD Sayem Ahmed
+ *
  * @since 5.2
  */
 public class HeaderWriterServerLogoutHandlerTests {

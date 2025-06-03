@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * Delegates to a collection of {@link ServerAuthenticationSuccessHandler}
  * implementations.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class DelegatingServerAuthenticationSuccessHandler implements ServerAuthenticationSuccessHandler {

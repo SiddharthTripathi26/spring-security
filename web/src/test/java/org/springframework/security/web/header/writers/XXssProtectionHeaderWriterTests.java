@@ -26,9 +26,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Rob Winch
- * @author Ankur Pathak
- * @author Daniel Garnier-Moiroux
+ * Rob Winch Ankur Pathak Daniel Garnier-Moiroux
  *
  */
 public class XXssProtectionHeaderWriterTests {

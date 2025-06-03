@@ -51,7 +51,8 @@ import org.springframework.util.Assert;
  * </li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public class CompositeSessionAuthenticationStrategy implements SessionAuthenticationStrategy {

@@ -35,7 +35,8 @@ import org.springframework.security.web.savedrequest.SavedCookie;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Jitendra Singh
+ * Jitendra Singh
+ *
  * @since 4.2
  */
 public class DefaultSavedRequestMixinTests extends AbstractMixinTests {

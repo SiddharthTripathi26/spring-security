@@ -22,7 +22,7 @@ import java.time.Duration
  * A Kotlin DSL to configure the [ServerHttpSecurity] HTTP Strict Transport Security
  * header using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property maxAge he value for the max-age directive of the Strict-Transport-Security
  * header.

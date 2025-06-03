@@ -27,7 +27,8 @@ import org.springframework.util.Assert;
  * Delegates to the provided {@link HeaderWriter} when
  * {@link RequestMatcher#matches(HttpServletRequest)} returns true.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class DelegatingRequestMatcherHeaderWriter implements HeaderWriter {

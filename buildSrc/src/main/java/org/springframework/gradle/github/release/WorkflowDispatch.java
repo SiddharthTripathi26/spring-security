@@ -19,7 +19,7 @@ package org.springframework.gradle.github.release;
 import java.util.Map;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class WorkflowDispatch {
 	private String ref;

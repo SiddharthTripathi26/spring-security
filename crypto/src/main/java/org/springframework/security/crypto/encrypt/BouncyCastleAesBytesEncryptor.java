@@ -27,7 +27,7 @@ import org.springframework.security.crypto.keygen.KeyGenerators;
 /**
  * Base class for AES-256 encryption using Bouncy Castle.
  *
- * @author William Tran
+ * William Tran
  *
  */
 abstract class BouncyCastleAesBytesEncryptor implements BytesEncryptor {

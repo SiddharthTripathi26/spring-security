@@ -116,10 +116,8 @@ import java.util.Map;
  * {@link IllegalArgumentException}. This behavior can be customized using
  * {@link #setDefaultPasswordEncoderForMatches(PasswordEncoder)}.
  *
- * @author Rob Winch
- * @author Michael Simons
- * @author heowc
- * @author Jihoon Cha
+ * Rob Winch Michael Simons heowc Jihoon Cha
+ *
  * @since 5.0
  * @see org.springframework.security.crypto.factory.PasswordEncoderFactories
  */

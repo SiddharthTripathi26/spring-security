@@ -30,7 +30,8 @@ import org.springframework.security.oauth2.core.oidc.OidcIdToken;
 /**
  * This mixin class is used to serialize/deserialize {@link OidcIdToken}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.3
  * @see OidcIdToken
  * @see OAuth2ClientJackson2Module

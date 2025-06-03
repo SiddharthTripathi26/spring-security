@@ -95,7 +95,7 @@ import org.springframework.util.StringUtils;
  * <p>
  * All comparisons and prefixes are case sensitive.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class AclEntryVoter extends AbstractAclVoter {
 

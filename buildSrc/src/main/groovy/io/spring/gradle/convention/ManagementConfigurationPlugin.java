@@ -32,7 +32,7 @@ import org.springframework.gradle.propdeps.PropDepsPlugin;
  * Creates a Management configuration that is appropriate for adding a platform to that is not exposed externally. If
  * the JavaPlugin is applied, the compileClasspath, runtimeClasspath, testCompileClasspath, and testRuntimeClasspath
  * will extend from it.
- * @author Rob Winch
+ *  Rob Winch
  */
 public class ManagementConfigurationPlugin implements Plugin<Project> {
 

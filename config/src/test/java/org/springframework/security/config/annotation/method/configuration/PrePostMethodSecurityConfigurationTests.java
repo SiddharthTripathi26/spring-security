@@ -78,8 +78,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link PrePostMethodSecurityConfiguration}.
  *
- * @author Evgeniy Cheban
- * @author Josh Cummings
+ * Evgeniy Cheban Josh Cummings
  */
 @ExtendWith({ SpringExtension.class, SpringTestContextExtension.class })
 @ContextConfiguration(classes = SecurityContextChangedListenerConfig.class)

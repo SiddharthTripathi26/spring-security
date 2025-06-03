@@ -36,7 +36,8 @@ import org.springframework.security.core.GrantedAuthority;
  * {@link org.springframework.security.core.userdetails.User} for a reference
  * implementation (which you might like to extend or use in your code).
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @see UserDetailsService
  * @see UserCache
  */

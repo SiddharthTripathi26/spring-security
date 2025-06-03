@@ -22,7 +22,7 @@ import org.springframework.web.cors.reactive.CorsConfigurationSource
  * A Kotlin DSL to configure [ServerHttpSecurity] CORS headers using idiomatic
  * Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  * @property configurationSource the [CorsConfigurationSource] to use.
  */

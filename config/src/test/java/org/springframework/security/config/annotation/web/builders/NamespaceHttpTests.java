@@ -84,8 +84,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * Tests to verify that all the functionality of &lt;http&gt; attributes are present in
  * Java Config.
  *
- * @author Rob Winch
- * @author Joe Grandja
+ * Rob Winch Joe Grandja
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class NamespaceHttpTests {

@@ -28,7 +28,8 @@ import org.springframework.security.core.Authentication;
  * Typical use would be to make sure a session exists or to change the session Id to guard
  * against session-fixation attacks.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since
  */
 public interface SessionAuthenticationStrategy {

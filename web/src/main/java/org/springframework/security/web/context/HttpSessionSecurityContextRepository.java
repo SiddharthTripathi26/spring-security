@@ -80,7 +80,8 @@ import org.springframework.web.util.WebUtils;
  * {@code SecurityContextHolder} are designed to have no persistence of the
  * {@code SecurityContext} between web requests.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class HttpSessionSecurityContextRepository implements SecurityContextRepository {

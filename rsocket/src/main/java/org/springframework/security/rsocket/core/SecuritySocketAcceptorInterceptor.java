@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
  * {@link SocketAcceptorInterceptor}. This allows security to be applied lazily to an
  * application.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class SecuritySocketAcceptorInterceptor implements SocketAcceptorInterceptor {

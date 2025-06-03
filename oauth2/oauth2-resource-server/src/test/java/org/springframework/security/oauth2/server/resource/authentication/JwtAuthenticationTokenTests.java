@@ -33,7 +33,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link JwtAuthenticationToken}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(MockitoExtension.class)
 public class JwtAuthenticationTokenTests {

@@ -26,8 +26,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link Jwt.Builder}.
  *
- * @author Jérôme Wacongne &lt;ch4mp&#64;c4-soft.com&gt;
- * @author Josh Cummings
+ * &lt;ch4mp&#64;c4-soft.com&gt; Josh Cummings
  */
 public class JwtBuilderTests {
 

@@ -19,7 +19,8 @@ package org.springframework.security.web.server.csrf;
 import java.io.Serializable;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public interface CsrfToken extends Serializable {

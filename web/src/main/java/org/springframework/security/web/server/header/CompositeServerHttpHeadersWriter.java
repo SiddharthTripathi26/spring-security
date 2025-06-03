@@ -27,7 +27,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Combines multiple {@link ServerHttpHeadersWriter} instances into a single instance.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class CompositeServerHttpHeadersWriter implements ServerHttpHeadersWriter {

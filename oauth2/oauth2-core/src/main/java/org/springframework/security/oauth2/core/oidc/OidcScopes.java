@@ -26,7 +26,8 @@ import org.springframework.security.oauth2.core.OAuth2AccessToken;
  * (resources) will be available when they are used to access OAuth 2.0 Protected
  * Endpoints, such as the UserInfo Endpoint.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see StandardClaimNames
  * @see <a target="_blank" href=

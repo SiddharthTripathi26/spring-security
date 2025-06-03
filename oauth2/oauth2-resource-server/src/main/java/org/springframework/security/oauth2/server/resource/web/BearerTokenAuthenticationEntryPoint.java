@@ -39,7 +39,8 @@ import org.springframework.util.StringUtils;
  * Uses information provided by {@link BearerTokenError} to set HTTP response status code
  * and populate {@code WWW-Authenticate} HTTP header.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.1
  * @see BearerTokenError
  * @see <a href="https://tools.ietf.org/html/rfc6750#section-3" target="_blank">RFC 6750

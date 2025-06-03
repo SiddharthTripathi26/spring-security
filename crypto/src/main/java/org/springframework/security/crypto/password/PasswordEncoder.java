@@ -21,7 +21,7 @@ package org.springframework.security.crypto.password;
  *
  * The preferred implementation is {@code BCryptPasswordEncoder}.
  *
- * @author Keith Donald
+ * Keith Donald
  */
 public interface PasswordEncoder {
 

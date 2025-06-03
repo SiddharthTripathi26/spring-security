@@ -33,7 +33,8 @@ import org.springframework.util.PathMatcher;
  * {@link SimpMessageType}.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class SimpDestinationMessageMatcher implements MessageMatcher<Object> {

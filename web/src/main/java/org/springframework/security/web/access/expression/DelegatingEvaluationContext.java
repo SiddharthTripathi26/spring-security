@@ -32,7 +32,8 @@ import org.springframework.expression.TypedValue;
 /**
  * An instance of {@link EvaluationContext} that delegates to another implementation.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1
  */
 class DelegatingEvaluationContext implements EvaluationContext {

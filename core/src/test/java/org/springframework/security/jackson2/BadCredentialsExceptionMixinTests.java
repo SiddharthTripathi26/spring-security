@@ -28,7 +28,8 @@ import org.springframework.security.authentication.BadCredentialsException;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Yannick Lombardi
+ * Yannick Lombardi
+ *
  * @since 5.0
  */
 public class BadCredentialsExceptionMixinTests extends AbstractMixinTests {

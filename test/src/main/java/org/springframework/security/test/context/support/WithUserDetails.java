@@ -45,8 +45,7 @@ import org.springframework.test.web.servlet.MockMvc;
  * the username of {@link #value()}.
  * </ul>
  *
- * @see WithMockUser
- * @author Rob Winch
+ * @see WithMockUser Rob Winch
  * @since 4.0
  */
 @Target({ ElementType.METHOD, ElementType.TYPE })

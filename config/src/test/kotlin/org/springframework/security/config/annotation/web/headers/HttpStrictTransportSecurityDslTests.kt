@@ -36,7 +36,7 @@ import org.springframework.test.web.servlet.get
 /**
  * Tests for [HttpStrictTransportSecurityDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class HttpStrictTransportSecurityDslTests {

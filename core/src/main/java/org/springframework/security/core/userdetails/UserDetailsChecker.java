@@ -27,7 +27,8 @@ package org.springframework.security.core.userdetails;
  * data associated with the user. It should not involved in making any authentication
  * decisions based on a submitted authentication request.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  * @see org.springframework.security.authentication.AccountStatusUserDetailsChecker
  * @see org.springframework.security.authentication.AccountStatusException

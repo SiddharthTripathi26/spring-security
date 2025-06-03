@@ -34,8 +34,8 @@ import org.springframework.security.access.method.MethodSecurityMetadataSource;
  * <p>
  * Refer to {@link AbstractSecurityInterceptor} for details on the workflow.
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
+ *
  * @deprecated Please use
  * {@link org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor}
  * and

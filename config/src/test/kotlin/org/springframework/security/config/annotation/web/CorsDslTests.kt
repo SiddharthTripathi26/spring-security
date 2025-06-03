@@ -40,7 +40,7 @@ import org.springframework.web.servlet.config.annotation.EnableWebMvc
 /**
  * Tests for [CorsDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class CorsDslTests {

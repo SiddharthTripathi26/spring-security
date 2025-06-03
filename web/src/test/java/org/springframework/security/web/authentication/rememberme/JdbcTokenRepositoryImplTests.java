@@ -47,7 +47,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 @ExtendWith(MockitoExtension.class)
 public class JdbcTokenRepositoryImplTests {

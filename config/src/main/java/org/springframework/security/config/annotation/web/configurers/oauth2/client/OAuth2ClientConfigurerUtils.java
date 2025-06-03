@@ -33,7 +33,8 @@ import org.springframework.util.StringUtils;
 /**
  * Utility methods for the OAuth 2.0 Client {@link AbstractHttpConfigurer}'s.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  */
 final class OAuth2ClientConfigurerUtils {

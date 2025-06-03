@@ -37,7 +37,8 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link StrictServerWebExchangeFirewall}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 6.4
  */
 class StrictServerWebExchangeFirewallTests {

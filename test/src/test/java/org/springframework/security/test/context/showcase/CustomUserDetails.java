@@ -23,7 +23,7 @@ import org.springframework.security.core.authority.AuthorityUtils;
 import org.springframework.security.core.userdetails.UserDetails;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  */
 public class CustomUserDetails implements UserDetails {
 

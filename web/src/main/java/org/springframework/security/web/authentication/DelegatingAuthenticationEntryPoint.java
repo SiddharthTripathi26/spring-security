@@ -57,7 +57,8 @@ import org.springframework.util.Assert;
  * This example uses the {@link RequestMatcherEditor} which creates a
  * {@link ELRequestMatcher} instances for the map keys.
  *
- * @author Mike Wiesner
+ * Mike Wiesner
+ *
  * @since 3.0.2
  */
 public class DelegatingAuthenticationEntryPoint implements AuthenticationEntryPoint, InitializingBean {

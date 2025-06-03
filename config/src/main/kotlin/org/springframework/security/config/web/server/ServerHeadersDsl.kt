@@ -26,7 +26,7 @@ import org.springframework.security.web.server.header.XXssProtectionServerHttpHe
 /**
  * A Kotlin DSL to configure [ServerHttpSecurity] headers using idiomatic Kotlin code.
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  * @since 5.4
  */
 @ServerSecurityMarker

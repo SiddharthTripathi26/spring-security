@@ -34,8 +34,8 @@ import org.springframework.web.util.pattern.PathPatternParser;
 /**
  * Matches if the {@link PathPattern} matches the path within the application.
  *
- * @author Rob Winch
- * @author Mathieu Ouellet
+ * Rob Winch Mathieu Ouellet
+ *
  * @since 5.0
  */
 public final class PathPatternParserServerWebExchangeMatcher implements ServerWebExchangeMatcher {

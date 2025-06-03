@@ -26,7 +26,8 @@ import org.springframework.security.oauth2.core.ClaimAccessor;
  * A {@link ClaimAccessor} for the &quot;claims&quot; that may be contained in the JSON
  * object JWT Claims Set of a JSON Web Token (JWT).
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  * @see ClaimAccessor
  * @see JwtClaimNames

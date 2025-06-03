@@ -32,7 +32,8 @@ import org.springframework.util.Assert;
  * Forward Authentication Failure Handler
  * </p>
  *
- * @author Shazin Sadakath
+ * Shazin Sadakath
+ *
  * @since 4.1
  */
 public class ForwardAuthenticationFailureHandler implements AuthenticationFailureHandler {

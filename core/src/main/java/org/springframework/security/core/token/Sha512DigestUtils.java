@@ -28,7 +28,8 @@ import org.springframework.security.crypto.codec.Hex;
  * Based on Commons Codec, which does not presently provide SHA512 support.
  * </p>
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0.1
  *
  */

@@ -30,7 +30,8 @@ import org.springframework.security.config.annotation.web.configuration.EnableWe
  * class is not intended to be imported manually rather it is imported automatically when
  * using {@link EnableWebSecurity} or {@link EnableGlobalMethodSecurity}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see EnableWebSecurity
  * @see EnableGlobalMethodSecurity

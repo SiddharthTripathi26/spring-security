@@ -41,7 +41,7 @@ import static org.assertj.core.api.Assertions.assertThatExceptionOfType;
 /**
  * Tests for {@link FilterInvocationSecurityMetadataSourceParser}.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class FilterSecurityMetadataSourceBeanDefinitionParserTests {
 

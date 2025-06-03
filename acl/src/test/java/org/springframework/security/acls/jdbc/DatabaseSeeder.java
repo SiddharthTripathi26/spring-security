@@ -28,7 +28,7 @@ import org.springframework.util.FileCopyUtils;
 /**
  * Seeds the database for {@link JdbcMutableAclServiceTests}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class DatabaseSeeder {
 

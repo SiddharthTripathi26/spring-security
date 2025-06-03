@@ -19,7 +19,7 @@ package org.springframework.security.web.authentication.rememberme;
 import java.util.Date;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class PersistentRememberMeToken {
 

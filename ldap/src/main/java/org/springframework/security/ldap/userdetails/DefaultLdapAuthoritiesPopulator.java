@@ -99,8 +99,7 @@ import org.springframework.util.CollectionUtils;
  * property to true will enable a search of the entire subtree under
  * <tt>groupSearchBase</tt>.
  *
- * @author Luke Taylor
- * @author Filip Hanik
+ * Luke Taylor Filip Hanik
  */
 public class DefaultLdapAuthoritiesPopulator implements LdapAuthoritiesPopulator {
 

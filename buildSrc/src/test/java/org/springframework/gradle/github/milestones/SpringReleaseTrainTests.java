@@ -29,7 +29,7 @@ import org.springframework.gradle.github.milestones.SpringReleaseTrainSpec.Train
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Steve Riesenberg
+ *  Steve Riesenberg
  */
 public class SpringReleaseTrainTests {
 	@ParameterizedTest

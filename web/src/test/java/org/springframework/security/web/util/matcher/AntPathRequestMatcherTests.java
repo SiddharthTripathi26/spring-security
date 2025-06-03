@@ -33,9 +33,7 @@ import static org.mockito.BDDMockito.given;
 import static org.springframework.security.web.util.matcher.AntPathRequestMatcher.antMatcher;
 
 /**
- * @author Luke Taylor
- * @author Rob Winch
- * @author Evgeniy Cheban
+ * Luke Taylor Rob Winch Evgeniy Cheban
  */
 @ExtendWith(MockitoExtension.class)
 public class AntPathRequestMatcherTests {

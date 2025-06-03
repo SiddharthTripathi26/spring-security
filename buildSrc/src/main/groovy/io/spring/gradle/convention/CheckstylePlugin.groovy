@@ -24,7 +24,7 @@ import org.gradle.api.plugins.JavaPlugin
 /**
  * Adds and configures Checkstyle plugin.
  *
- * @author Vedran Pavic
+ *  Vedran Pavic
  */
 class CheckstylePlugin implements Plugin<Project> {
 

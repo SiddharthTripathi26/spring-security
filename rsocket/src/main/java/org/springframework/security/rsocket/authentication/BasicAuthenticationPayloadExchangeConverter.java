@@ -34,7 +34,8 @@ import org.springframework.util.MimeTypeUtils;
  * {@link UsernamePasswordAuthenticationToken} by extracting
  * {@link UsernamePasswordMetadata#BASIC_AUTHENTICATION_MIME_TYPE} from the metadata.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class BasicAuthenticationPayloadExchangeConverter implements PayloadExchangeAuthenticationConverter {

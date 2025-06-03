@@ -23,7 +23,8 @@ package org.springframework.security.web.header.writers;
  * <li>X-Content-Type-Options: nosniff</li>
  * </ul>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class XContentTypeOptionsHeaderWriter extends StaticHeadersWriter {

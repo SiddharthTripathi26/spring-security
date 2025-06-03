@@ -22,7 +22,8 @@ import jakarta.servlet.http.HttpServletResponse;
 /**
  * Internal interface for creating a {@link HttpServletRequest}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see HttpServlet3RequestFactory
  */

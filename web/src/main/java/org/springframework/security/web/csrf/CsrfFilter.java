@@ -56,8 +56,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * a cookie which can be modified by a client application.
  * </p>
  *
- * @author Rob Winch
- * @author Steve Riesenberg
+ * Rob Winch Steve Riesenberg
+ *
  * @since 3.2
  */
 public final class CsrfFilter extends OncePerRequestFilter {

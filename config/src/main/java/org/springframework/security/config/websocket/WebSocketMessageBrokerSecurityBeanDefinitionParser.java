@@ -108,7 +108,8 @@ import org.springframework.util.xml.DomUtils;
  * Security using the standard Spring Messaging XML namespace support.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public final class WebSocketMessageBrokerSecurityBeanDefinitionParser implements BeanDefinitionParser {

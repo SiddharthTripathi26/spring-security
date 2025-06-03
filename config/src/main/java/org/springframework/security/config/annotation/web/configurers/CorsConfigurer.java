@@ -34,8 +34,7 @@ import org.springframework.web.servlet.handler.HandlerMappingIntrospector;
  * Otherwise, if Spring MVC is on the classpath a {@link HandlerMappingIntrospector} is
  * used.
  *
- * @param <H> the builder to return.
- * @author Rob Winch
+ * @param <H> the builder to return. Rob Winch
  * @since 4.1.1
  */
 public class CorsConfigurer<H extends HttpSecurityBuilder<H>> extends AbstractHttpConfigurer<CorsConfigurer<H>, H> {

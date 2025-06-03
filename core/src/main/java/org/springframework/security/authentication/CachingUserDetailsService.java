@@ -23,7 +23,8 @@ import org.springframework.security.core.userdetails.cache.NullUserCache;
 import org.springframework.util.Assert;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 2.0
  */
 public class CachingUserDetailsService implements UserDetailsService {

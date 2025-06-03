@@ -35,7 +35,7 @@ import org.springframework.security.web.authentication.preauth.PreAuthenticatedG
  * authorities based on the WebSphere groups for the current WebSphere user, mapped using
  * the configured Attributes2GrantedAuthoritiesMapper.
  *
- * @author Ruud Senden
+ * Ruud Senden
  */
 public class WebSpherePreAuthenticatedWebAuthenticationDetailsSource implements
 		AuthenticationDetailsSource<HttpServletRequest, PreAuthenticatedGrantedAuthoritiesWebAuthenticationDetails> {

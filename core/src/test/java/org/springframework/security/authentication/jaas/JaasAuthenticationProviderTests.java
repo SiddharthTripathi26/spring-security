@@ -55,7 +55,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for the JaasAuthenticationProvider
  *
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class JaasAuthenticationProviderTests {
 

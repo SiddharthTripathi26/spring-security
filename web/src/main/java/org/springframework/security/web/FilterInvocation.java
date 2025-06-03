@@ -51,10 +51,7 @@ import org.springframework.util.StringUtils;
  * Required so that security system classes can obtain access to the filter environment,
  * as well as the request and response.
  *
- * @author Ben Alex
- * @author colin sampaleanu
- * @author Luke Taylor
- * @author Rob Winch
+ * Ben Alex colin sampaleanu Luke Taylor Rob Winch
  */
 public class FilterInvocation {
 

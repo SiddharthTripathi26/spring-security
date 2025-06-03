@@ -46,7 +46,7 @@ import static org.mockito.Mockito.verify;
  * Tests
  * {@link org.springframework.security.web.access.DefaultWebInvocationPrivilegeEvaluator}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class DefaultWebInvocationPrivilegeEvaluatorTests {
 

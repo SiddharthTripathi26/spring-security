@@ -34,7 +34,8 @@ import org.springframework.security.core.context.SecurityContextHolder;
  * {@link DelegatingSecurityContextRunnable} and each {@link Callable} in a
  * {@link DelegatingSecurityContextCallable}.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public class DelegatingSecurityContextExecutorService extends DelegatingSecurityContextExecutor

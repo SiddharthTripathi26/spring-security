@@ -97,7 +97,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link HttpSecurityConfiguration}.
  *
- * @author Eleftheria Stein
+ * Eleftheria Stein
  */
 @ExtendWith({ MockitoExtension.class, SpringTestContextExtension.class })
 public class HttpSecurityConfigurationTests {

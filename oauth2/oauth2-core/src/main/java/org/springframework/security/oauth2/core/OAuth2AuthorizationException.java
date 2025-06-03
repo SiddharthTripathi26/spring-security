@@ -21,7 +21,8 @@ import org.springframework.util.Assert;
 /**
  * Base exception for OAuth 2.0 Authorization errors.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  */
 public class OAuth2AuthorizationException extends RuntimeException {

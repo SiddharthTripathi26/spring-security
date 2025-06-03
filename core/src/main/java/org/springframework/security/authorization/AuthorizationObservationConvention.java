@@ -26,7 +26,8 @@ import org.springframework.security.authorization.method.MethodInvocationResult;
 /**
  * An {@link ObservationConvention} for translating authorizations into {@link KeyValues}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 6.0
  */
 public final class AuthorizationObservationConvention

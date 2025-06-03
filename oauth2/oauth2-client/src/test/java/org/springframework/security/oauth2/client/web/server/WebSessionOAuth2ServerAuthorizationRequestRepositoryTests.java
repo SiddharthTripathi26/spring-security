@@ -32,7 +32,8 @@ import org.springframework.web.server.WebSession;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class WebSessionOAuth2ServerAuthorizationRequestRepositoryTests {

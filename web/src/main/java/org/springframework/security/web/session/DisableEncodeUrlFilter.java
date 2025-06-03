@@ -31,7 +31,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * session id in URLs which is not considered URL because the session id can be leaked in
  * things like HTTP access logs.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.7
  */
 public class DisableEncodeUrlFilter extends OncePerRequestFilter {
@@ -47,7 +48,8 @@ public class DisableEncodeUrlFilter extends OncePerRequestFilter {
 	 * session id in URLs which is not considered URL because the session id can be leaked
 	 * in things like HTTP access logs.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 5.7
 	 */
 	private static final class DisableEncodeUrlResponseWrapper extends HttpServletResponseWrapper {

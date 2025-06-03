@@ -40,8 +40,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * Tests to verify that all the functionality of &lt;http-firewall&gt; attributes is
  * present
  *
- * @author Rob Winch
- * @author Josh Cummings
+ * Rob Winch Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class NamespaceHttpFirewallTests {

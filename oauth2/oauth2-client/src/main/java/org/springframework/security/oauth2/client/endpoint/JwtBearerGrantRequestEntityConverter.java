@@ -30,7 +30,8 @@ import org.springframework.util.StringUtils;
  * that converts the provided {@link JwtBearerGrantRequest} to a {@link RequestEntity}
  * representation of an OAuth 2.0 Access Token Request for the JWT Bearer Grant.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.5
  * @see AbstractOAuth2AuthorizationGrantRequestEntityConverter
  * @see JwtBearerGrantRequest

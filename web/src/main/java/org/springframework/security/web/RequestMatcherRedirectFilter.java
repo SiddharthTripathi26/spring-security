@@ -30,7 +30,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
 /**
  * Filter that redirects requests that match {@link RequestMatcher} to the specified URL.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.6
  */
 public final class RequestMatcherRedirectFilter extends OncePerRequestFilter {

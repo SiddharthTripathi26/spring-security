@@ -31,7 +31,7 @@ import org.springframework.util.Assert;
 import org.springframework.util.StringUtils;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class FilterChainBeanDefinitionParser implements BeanDefinitionParser {
 

@@ -48,7 +48,7 @@ import org.springframework.security.web.authentication.WebAuthenticationDetailsS
 /**
  * Tests for [FormLoginDsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class FormLoginDslTests {

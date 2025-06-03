@@ -28,7 +28,8 @@ import org.springframework.web.server.ServerWebExchange;
 /**
  * Prompts a user for HTTP Basic authentication.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class HttpBasicServerAuthenticationEntryPoint implements ServerAuthenticationEntryPoint {

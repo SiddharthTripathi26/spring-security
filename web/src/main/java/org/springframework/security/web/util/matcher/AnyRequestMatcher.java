@@ -21,7 +21,8 @@ import jakarta.servlet.http.HttpServletRequest;
 /**
  * Matches any supplied request.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public final class AnyRequestMatcher implements RequestMatcher {

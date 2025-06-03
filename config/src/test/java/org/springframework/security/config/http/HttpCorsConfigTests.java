@@ -44,9 +44,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * @author Rob Winch
- * @author Tim Ysewyn
- * @author Josh Cummings
+ * Rob Winch Tim Ysewyn Josh Cummings
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class HttpCorsConfigTests {

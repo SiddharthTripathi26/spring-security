@@ -74,8 +74,7 @@ import org.springframework.security.web.SecurityFilterChain;
  * }
  * </pre>
  *
- * @see WebSecurityConfigurer
- * @author Rob Winch
+ * @see WebSecurityConfigurer Rob Winch
  * @since 3.2
  */
 @Retention(RetentionPolicy.RUNTIME)

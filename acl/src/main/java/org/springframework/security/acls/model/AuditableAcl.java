@@ -19,7 +19,7 @@ package org.springframework.security.acls.model;
 /**
  * A mutable ACL that provides audit capabilities.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public interface AuditableAcl extends MutableAcl {
 

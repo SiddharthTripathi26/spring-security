@@ -36,7 +36,8 @@ import org.springframework.util.Assert;
  * the same {@link org.springframework.security.acls.model.PermissionGrantingStrategy} and
  * {@link org.springframework.security.acls.domain.AclAuthorizationStrategy} instances.
  *
- * @author Marten Deinum
+ * Marten Deinum
+ *
  * @since 3.2
  */
 public class SpringCacheBasedAclCache implements AclCache {

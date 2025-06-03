@@ -27,7 +27,7 @@ import org.springframework.security.core.Authentication;
  * authenticated.
  *
  * @param <T> The type of object authorization is being performed against. This does not
- * @author Rob Winch
+ * Rob Winch
  * @since 5.0 matter since the authorization decision does not use the object.
  */
 public class AuthenticatedReactiveAuthorizationManager<T> implements ReactiveAuthorizationManager<T> {

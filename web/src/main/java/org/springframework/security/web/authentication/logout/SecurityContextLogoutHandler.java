@@ -41,8 +41,7 @@ import org.springframework.util.Assert;
  * Will also remove the {@link Authentication} from the current {@link SecurityContext} if
  * {@link #clearAuthentication} is set to true (default).
  *
- * @author Ben Alex
- * @author Rob Winch
+ * Ben Alex Rob Winch
  */
 public class SecurityContextLogoutHandler implements LogoutHandler {
 

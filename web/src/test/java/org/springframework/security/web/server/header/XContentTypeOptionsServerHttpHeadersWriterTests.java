@@ -28,7 +28,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link XContentTypeOptionsServerHttpHeadersWriter}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public class XContentTypeOptionsServerHttpHeadersWriterTests {

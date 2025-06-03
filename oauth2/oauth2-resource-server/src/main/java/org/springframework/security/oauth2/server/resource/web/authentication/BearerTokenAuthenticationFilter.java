@@ -55,10 +55,8 @@ import org.springframework.web.filter.OncePerRequestFilter;
  * This filter should be wired with an {@link AuthenticationManager} that can authenticate
  * a {@link BearerTokenAuthenticationToken}.
  *
- * @author Josh Cummings
- * @author Vedran Pavic
- * @author Joe Grandja
- * @author Jeongjin Kim
+ * Josh Cummings Vedran Pavic Joe Grandja Jeongjin Kim
+ *
  * @since 5.1
  * @see <a href="https://tools.ietf.org/html/rfc6750" target="_blank">The OAuth 2.0
  * Authorization Framework: Bearer Token Usage</a>

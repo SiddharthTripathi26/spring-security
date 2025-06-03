@@ -35,8 +35,7 @@ import org.springframework.util.Assert;
 /**
  * Maps a @{code List} of {@link PayloadExchangeMatcher} instances to
  *
- * @{code ReactiveAuthorizationManager} instances.
- * @author Rob Winch
+ * @{code ReactiveAuthorizationManager} instances. Rob Winch
  * @since 5.2
  */
 public final class PayloadExchangeMatcherReactiveAuthorizationManager

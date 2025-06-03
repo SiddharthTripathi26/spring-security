@@ -31,7 +31,8 @@ import org.springframework.web.server.WebFilterChain;
  * Web filter that redirects requests that match {@link ServerWebExchangeMatcher} to the
  * specified URL.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.6
  */
 public final class ExchangeMatcherRedirectWebFilter implements WebFilter {

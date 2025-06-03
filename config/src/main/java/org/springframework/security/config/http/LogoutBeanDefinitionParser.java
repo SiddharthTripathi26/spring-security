@@ -33,9 +33,7 @@ import org.springframework.security.web.authentication.logout.SecurityContextLog
 import org.springframework.util.StringUtils;
 
 /**
- * @author Luke Taylor
- * @author Ben Alex
- * @author Onur Kagan Ozcan
+ * Luke Taylor Ben Alex Onur Kagan Ozcan
  */
 class LogoutBeanDefinitionParser implements BeanDefinitionParser {
 

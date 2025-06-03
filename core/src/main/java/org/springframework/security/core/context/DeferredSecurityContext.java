@@ -22,7 +22,8 @@ import java.util.function.Supplier;
  * An interface that allows delayed access to a {@link SecurityContext} that may be
  * generated.
  *
- * @author Steve Riesenberg
+ * Steve Riesenberg
+ *
  * @since 5.8
  */
 public interface DeferredSecurityContext extends Supplier<SecurityContext> {

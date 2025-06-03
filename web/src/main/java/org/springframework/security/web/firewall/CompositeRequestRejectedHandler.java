@@ -30,7 +30,6 @@ import org.springframework.util.Assert;
  * A {@link RequestRejectedHandler} that delegates to several other
  * {@link RequestRejectedHandler}s.
  *
- * @author Adam Ostrožlík
  * @since 5.7
  */
 public final class CompositeRequestRejectedHandler implements RequestRejectedHandler {

@@ -38,8 +38,8 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Luke Taylor
- * @author Eddú Meléndez
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class HttpSessionRequestCacheTests {

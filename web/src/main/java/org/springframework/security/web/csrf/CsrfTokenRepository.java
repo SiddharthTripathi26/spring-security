@@ -25,8 +25,8 @@ import jakarta.servlet.http.HttpSession;
  * associated to the {@link HttpServletRequest}. For example, it may be stored in
  * {@link HttpSession}.
  *
- * @author Rob Winch
- * @author Steve Riesenberg
+ * Rob Winch Steve Riesenberg
+ *
  * @since 3.2
  * @see HttpSessionCsrfTokenRepository
  */

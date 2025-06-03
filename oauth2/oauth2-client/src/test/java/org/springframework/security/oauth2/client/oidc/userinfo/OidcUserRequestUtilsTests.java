@@ -32,7 +32,8 @@ import org.springframework.security.oauth2.core.oidc.TestOidcIdTokens;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  */
 public class OidcUserRequestUtilsTests {

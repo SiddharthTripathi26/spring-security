@@ -41,7 +41,8 @@ import org.springframework.security.config.core.GrantedAuthorityDefaults;
 /**
  * Configuration for a {@link ReactiveAuthenticationManager} based Method Security.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
+ *
  * @since 5.8
  */
 @Configuration(proxyBeanMethods = false)

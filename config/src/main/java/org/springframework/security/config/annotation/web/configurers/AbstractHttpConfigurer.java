@@ -30,7 +30,7 @@ import org.springframework.security.web.DefaultSecurityFilterChain;
  * Adds a convenient base class for {@link SecurityConfigurer} instances that operate on
  * {@link HttpSecurity}.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 public abstract class AbstractHttpConfigurer<T extends AbstractHttpConfigurer<T, B>, B extends HttpSecurityBuilder<B>>
 		extends SecurityConfigurerAdapter<DefaultSecurityFilterChain, B> {

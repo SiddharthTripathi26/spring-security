@@ -22,7 +22,7 @@ import org.springframework.security.access.prepost.PreAuthorize;
 /**
  * Allows testing mixing of different annotation types
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface MultiAnnotationService {
 

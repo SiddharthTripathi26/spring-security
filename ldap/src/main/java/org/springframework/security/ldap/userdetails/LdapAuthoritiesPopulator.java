@@ -28,7 +28,7 @@ import org.springframework.security.core.GrantedAuthority;
  * create the final user details object.
  * </p>
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public interface LdapAuthoritiesPopulator {
 

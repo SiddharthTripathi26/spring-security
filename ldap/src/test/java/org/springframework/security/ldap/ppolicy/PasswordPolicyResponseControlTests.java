@@ -23,7 +23,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for <tt>PasswordPolicyResponse</tt>.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class PasswordPolicyResponseControlTests {
 

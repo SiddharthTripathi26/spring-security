@@ -26,7 +26,7 @@ import jakarta.servlet.http.HttpServletRequestWrapper;
  * to be reset by the {@code FilterChainProxy} when the request leaves the security filter
  * chain.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public abstract class FirewalledRequest extends HttpServletRequestWrapper {
 

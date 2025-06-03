@@ -26,7 +26,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests for {@link PathPatternParserServerWebExchangeMatcher}
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
  */
 class PathPatternParserServerWebExchangeMatcherTests {
 

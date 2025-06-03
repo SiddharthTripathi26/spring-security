@@ -76,8 +76,8 @@ import org.springframework.util.Assert;
  * <li>{@link InvalidSessionStrategy}</li>
  * </ul>
  *
- * @author Rob Winch
- * @author Michael Vitz
+ * Rob Winch Michael Vitz
+ *
  * @since 3.2
  */
 public final class CsrfConfigurer<H extends HttpSecurityBuilder<H>>
@@ -355,7 +355,8 @@ public final class CsrfConfigurer<H extends HttpSecurityBuilder<H>>
 	 * the {@link HttpServletRequest} matches the
 	 * {@link CsrfConfigurer#requireCsrfProtectionMatcher(RequestMatcher)}.
 	 *
-	 * @author Rob Winch
+	 * Rob Winch
+	 *
 	 * @since 4.0
 	 */
 	private class IgnoreCsrfProtectionRegistry extends AbstractRequestMatcherRegistry<IgnoreCsrfProtectionRegistry> {

@@ -44,7 +44,6 @@ import org.springframework.util.Assert;
  * <code>String</code> representation of the username, or the {@link UserDetails} that was
  * returned from the authentication repository.
  *
- * @author Eddú Meléndez
  * @since 5.2
  */
 public abstract class AbstractUserDetailsReactiveAuthenticationManager

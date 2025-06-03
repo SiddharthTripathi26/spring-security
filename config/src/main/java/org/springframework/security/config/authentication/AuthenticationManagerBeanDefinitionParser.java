@@ -47,7 +47,7 @@ import org.springframework.util.StringUtils;
  * the configuration of an alias, allowing users to reference it in their beans and
  * clearly see where the name is coming from.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class AuthenticationManagerBeanDefinitionParser implements BeanDefinitionParser {
 

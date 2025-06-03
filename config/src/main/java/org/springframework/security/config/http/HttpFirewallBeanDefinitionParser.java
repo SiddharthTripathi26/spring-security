@@ -29,7 +29,7 @@ import org.springframework.util.StringUtils;
  * Injects the supplied {@code HttpFirewall} bean reference into the
  * {@code FilterChainProxy}.
  *
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class HttpFirewallBeanDefinitionParser implements BeanDefinitionParser {
 

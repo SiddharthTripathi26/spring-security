@@ -25,7 +25,8 @@ import reactor.core.scheduler.Schedulers;
 /**
  * A {@link ReactiveJwtDecoder} that lazily initializes another {@link ReactiveJwtDecoder}
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public final class SupplierReactiveJwtDecoder implements ReactiveJwtDecoder {

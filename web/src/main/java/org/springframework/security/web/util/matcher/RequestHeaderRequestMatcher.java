@@ -47,7 +47,8 @@ import org.springframework.util.Assert;
  * header "X-Requested-With" contains the values "Other" and "XMLHttpRequest", then it
  * will not match.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  */
 public final class RequestHeaderRequestMatcher implements RequestMatcher {

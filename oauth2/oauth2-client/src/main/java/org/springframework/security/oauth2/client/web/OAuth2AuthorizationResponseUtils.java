@@ -27,7 +27,8 @@ import org.springframework.util.StringUtils;
 /**
  * Utility methods for an OAuth 2.0 Authorization Response.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see OAuth2AuthorizationResponse
  */

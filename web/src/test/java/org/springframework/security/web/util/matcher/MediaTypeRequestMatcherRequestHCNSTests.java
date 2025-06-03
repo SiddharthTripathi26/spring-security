@@ -31,7 +31,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Verify how integrates with {@link HeaderContentNegotiationStrategy}.
  *
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class MediaTypeRequestMatcherRequestHCNSTests {

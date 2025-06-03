@@ -58,7 +58,7 @@ import reactor.core.publisher.Mono
 /**
  * Tests for [ServerX509Dsl]
  *
- * @author Eleftheria Stein
+ *  Eleftheria Stein
  */
 @ExtendWith(SpringTestContextExtension::class)
 class ServerX509DslTests {

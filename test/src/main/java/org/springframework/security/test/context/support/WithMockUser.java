@@ -46,8 +46,7 @@ import org.springframework.test.web.servlet.MockMvc;
  * specified by {@link #password()}.
  * </ul>
  *
- * @see WithUserDetails
- * @author Rob Winch
+ * @see WithUserDetails Rob Winch
  * @since 4.0
  */
 @Target({ ElementType.METHOD, ElementType.TYPE })

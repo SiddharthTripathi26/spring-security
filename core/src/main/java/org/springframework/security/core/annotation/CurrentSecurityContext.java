@@ -26,7 +26,8 @@ import java.lang.annotation.Target;
  * Annotation that is used to resolve the
  * {@link org.springframework.security.core.context.SecurityContext} as a method argument.
  *
- * @author Dan Zheng
+ * Dan Zheng
+ *
  * @since 5.2
  *
  * <p>

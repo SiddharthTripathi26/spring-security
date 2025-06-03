@@ -25,7 +25,8 @@ import org.springframework.security.oauth2.core.OAuth2AuthenticationException;
  * <a href="https://tools.ietf.org/html/rfc6750#section-1.2" target="_blank">Bearer
  * Token</a>s from the {@link HttpServletRequest}.
  *
- * @author Vedran Pavic
+ * Vedran Pavic
+ *
  * @since 5.1
  * @see <a href="https://tools.ietf.org/html/rfc6750#section-2" target="_blank">RFC 6750
  * Section 2: Authenticated Requests</a>

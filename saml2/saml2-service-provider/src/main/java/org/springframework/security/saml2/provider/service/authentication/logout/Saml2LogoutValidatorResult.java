@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
 /**
  * A result emitted from a SAML 2.0 Logout validation attempt
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  */
 public final class Saml2LogoutValidatorResult {

@@ -34,8 +34,7 @@ import org.springframework.security.provisioning.UserDetailsManager;
  * with a {@link UserDetailsManager}.
  *
  * @param <B> the type of the {@link SecurityBuilder} that is being configured
- * @param <C> the type of {@link UserDetailsManagerConfigurer}
- * @author Rob Winch
+ * @param <C> the type of {@link UserDetailsManagerConfigurer} Rob Winch
  * @since 3.2
  */
 public class UserDetailsManagerConfigurer<B extends ProviderManagerBuilder<B>, C extends UserDetailsManagerConfigurer<B, C>>

@@ -40,7 +40,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link AuthenticationManagerBeanRegistrationAotProcessor}
  *
- * @author Marcus da Coregio
+ * Marcus da Coregio
  */
 class AuthenticationManagerBeanRegistrationAotProcessorTests {
 

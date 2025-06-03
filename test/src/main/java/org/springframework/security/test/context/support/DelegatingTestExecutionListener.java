@@ -22,7 +22,8 @@ import org.springframework.test.context.support.AbstractTestExecutionListener;
 import org.springframework.util.Assert;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 class DelegatingTestExecutionListener extends AbstractTestExecutionListener {

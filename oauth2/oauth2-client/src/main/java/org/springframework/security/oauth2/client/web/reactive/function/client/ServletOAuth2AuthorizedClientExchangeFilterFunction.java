@@ -115,9 +115,8 @@ import org.springframework.web.reactive.function.client.WebClientResponseExcepti
  * will <em>NOT</em> be configured automatically. It is recommended that you configure one
  * via {@link #setAuthorizationFailureHandler(OAuth2AuthorizationFailureHandler)}.
  *
- * @author Rob Winch
- * @author Joe Grandja
- * @author Roman Matiushchenko
+ * Rob Winch Joe Grandja Roman Matiushchenko
+ *
  * @since 5.1
  * @see OAuth2AuthorizedClientManager
  * @see DefaultOAuth2AuthorizedClientManager

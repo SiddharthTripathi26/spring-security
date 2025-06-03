@@ -28,8 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 import static org.mockito.Mockito.mock;
 
 /**
- * @author Luke Taylor
- * @author Onur Kagan Ozcan
+ * Luke Taylor Onur Kagan Ozcan
  */
 public class CookieClearingLogoutHandlerTests {
 

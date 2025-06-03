@@ -22,7 +22,8 @@ import org.junit.jupiter.api.BeforeEach;
 import org.springframework.security.jackson2.SecurityJackson2Modules;
 
 /**
- * @author Jitenra Singh
+ * Jitenra Singh
+ *
  * @since 4.2
  */
 public abstract class AbstractMixinTests {

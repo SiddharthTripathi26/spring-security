@@ -25,7 +25,7 @@ import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class TestingAuthenticationTokenTests {
 

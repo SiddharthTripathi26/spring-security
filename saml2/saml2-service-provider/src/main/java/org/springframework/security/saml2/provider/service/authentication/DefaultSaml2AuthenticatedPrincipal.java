@@ -26,7 +26,8 @@ import org.springframework.util.Assert;
 /**
  * Default implementation of a {@link Saml2AuthenticatedPrincipal}.
  *
- * @author Clement Stoquart
+ * Clement Stoquart
+ *
  * @since 5.4
  */
 public class DefaultSaml2AuthenticatedPrincipal implements Saml2AuthenticatedPrincipal, Serializable {

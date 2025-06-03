@@ -21,7 +21,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 /**
- * @author Ray Krueger
+ * Ray Krueger
  */
 public class TestAuthorityGranter implements AuthorityGranter {
 

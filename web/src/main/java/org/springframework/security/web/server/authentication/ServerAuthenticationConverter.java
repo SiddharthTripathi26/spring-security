@@ -28,7 +28,8 @@ import org.springframework.web.server.ServerWebExchange;
  * the result is {@link Mono#empty()}, then it signals that no authentication attempt
  * should be made.
  *
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 @FunctionalInterface

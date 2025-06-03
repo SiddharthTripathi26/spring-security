@@ -20,9 +20,7 @@ package org.springframework.security.config.http;
  * Stores the default order numbers of all Spring Security filters for use in
  * configuration.
  *
- * @author Luke Taylor
- * @author Rob Winch
- * @author Evgeniy Cheban
+ * Luke Taylor Rob Winch Evgeniy Cheban
  */
 
 enum SecurityFilters {

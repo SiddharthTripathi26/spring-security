@@ -34,7 +34,8 @@ import org.springframework.util.Assert;
  * If {@link ReactiveSecurityContextHolder} is empty populates an
  * {@code AnonymousAuthenticationToken}
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public class AnonymousPayloadInterceptor implements PayloadInterceptor, Ordered {

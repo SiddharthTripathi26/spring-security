@@ -64,7 +64,7 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 /**
  * Tests {@link BearerTokenAuthenticationFilterTests}
  *
- * @author Josh Cummings
+ * Josh Cummings
  */
 @ExtendWith(MockitoExtension.class)
 public class BearerTokenAuthenticationFilterTests {

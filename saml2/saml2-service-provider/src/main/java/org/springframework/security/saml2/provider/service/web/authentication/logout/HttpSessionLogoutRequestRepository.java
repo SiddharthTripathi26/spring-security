@@ -31,7 +31,8 @@ import org.springframework.util.Assert;
  * An implementation of an {@link Saml2LogoutRequestRepository} that stores
  * {@link Saml2LogoutRequest} in the {@code HttpSession}.
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.6
  * @see Saml2LogoutRequestRepository
  * @see Saml2LogoutRequest

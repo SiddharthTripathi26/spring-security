@@ -25,7 +25,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /**
- * @author Rob Winch
+ * Rob Winch
  *
  */
 public class RequestHeaderRequestMatcherTests {

@@ -31,7 +31,8 @@ import org.springframework.test.web.reactive.server.FluxExchangeResult;
 import org.springframework.util.Assert;
 
 /**
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 final class MockWebResponseBuilder {

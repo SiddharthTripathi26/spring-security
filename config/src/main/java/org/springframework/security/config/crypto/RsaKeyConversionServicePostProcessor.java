@@ -44,7 +44,8 @@ import org.springframework.util.StringUtils;
  * Adds {@link RsaKeyConverters} to the configured {@link ConversionService} or
  * {@link PropertyEditor}s
  *
- * @author Josh Cummings
+ * Josh Cummings
+ *
  * @since 5.2
  */
 public class RsaKeyConversionServicePostProcessor implements BeanFactoryPostProcessor {

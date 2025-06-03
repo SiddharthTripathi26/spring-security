@@ -23,7 +23,7 @@ import org.springframework.util.Assert;
 /**
  * Abstract application event which indicates authentication failure for some reason.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public abstract class AbstractAuthenticationFailureEvent extends AbstractAuthenticationEvent {
 

@@ -27,7 +27,8 @@ import org.springframework.web.server.ServerWebExchange;
  * the {@link OAuth2AuthorizationRequestRedirectWebFilter} for resolving Authorization
  * Requests.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.1
  * @see OAuth2AuthorizationRequest
  * @see OAuth2AuthorizationRequestRedirectWebFilter

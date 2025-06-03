@@ -28,7 +28,7 @@ import static org.assertj.core.api.Assertions.assertThatNoException;
 /**
  * Tests for {@link AclFormattingUtils}.
  *
- * @author Andrei Stefan
+ * Andrei Stefan
  */
 public class AclFormattingUtilsTests {
 

@@ -40,7 +40,8 @@ import org.springframework.util.Assert;
  * addition to the standard authorization grants, an implementation of an extension grant
  * may be supplied via {@link #provider(OAuth2AuthorizedClientProvider)}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.2
  * @see OAuth2AuthorizedClientProvider
  * @see AuthorizationCodeOAuth2AuthorizedClientProvider

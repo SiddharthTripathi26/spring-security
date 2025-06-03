@@ -23,7 +23,7 @@ import org.springframework.security.crypto.codec.Utf8;
 /**
  * Utility for constant time comparison to prevent against timing attacks.
  *
- * @author Rob Winch
+ * Rob Winch
  */
 final class PasswordEncoderUtils {
 

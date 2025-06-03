@@ -30,7 +30,8 @@ import static org.mockito.Mockito.verify;
  * allows customization of how {@link DelegatingSecurityContextAsyncTaskExecutor} and its
  * mocks are created.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 3.2
  * @see CurrentDelegatingSecurityContextAsyncTaskExecutorTests
  * @see ExplicitDelegatingSecurityContextAsyncTaskExecutorTests

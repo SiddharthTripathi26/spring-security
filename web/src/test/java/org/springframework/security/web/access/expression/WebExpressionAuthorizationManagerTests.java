@@ -34,7 +34,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link WebExpressionAuthorizationManager}.
  *
- * @author Evgeniy Cheban
+ * Evgeniy Cheban
  */
 class WebExpressionAuthorizationManagerTests {
 

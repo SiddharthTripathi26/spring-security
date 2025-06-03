@@ -30,8 +30,7 @@ import org.springframework.security.config.annotation.authentication.configurati
  * configuration integrate with Spring MVC.
  *
  * @deprecated Use EnableWebSecurity instead which will automatically add the Spring MVC
- * related Security items.
- * @author Rob Winch
+ * related Security items. Rob Winch
  * @since 3.2
  */
 @Retention(RetentionPolicy.RUNTIME)

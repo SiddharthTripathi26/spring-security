@@ -21,7 +21,8 @@ import org.springframework.security.acls.model.Permission;
 /**
  * Provides an abstract superclass for {@link Permission} implementations.
  *
- * @author Ben Alex
+ * Ben Alex
+ *
  * @since 2.0.3
  */
 public abstract class AbstractPermission implements Permission {

@@ -53,7 +53,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link DefaultRefreshTokenTokenResponseClient}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class DefaultRefreshTokenTokenResponseClientTests {
 

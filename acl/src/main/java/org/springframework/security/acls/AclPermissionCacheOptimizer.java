@@ -37,7 +37,8 @@ import org.springframework.security.core.Authentication;
 /**
  * Batch loads ACLs for collections of objects to allow optimised filtering.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.1
  */
 public class AclPermissionCacheOptimizer implements PermissionCacheOptimizer {

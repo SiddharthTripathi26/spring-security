@@ -25,7 +25,8 @@ import org.springframework.util.Assert;
  * A {@link CsrfTokenRepository} that delays saving new {@link CsrfToken} until the
  * attributes of the {@link CsrfToken} that were generated are accessed.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.1
  * @deprecated Use
  * {@link CsrfTokenRepository#loadDeferredToken(HttpServletRequest, HttpServletResponse)}

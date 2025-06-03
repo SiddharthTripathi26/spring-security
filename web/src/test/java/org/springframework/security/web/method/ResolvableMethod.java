@@ -122,7 +122,8 @@ import org.springframework.web.bind.annotation.ValueConstants;
  * ResolvableMethod.on(TestController.class).mockCall((o) -> o.handle(null)).method();
  * </pre>
  *
- * @author Rossen Stoyanchev
+ * Rossen Stoyanchev
+ *
  * @since 5.0
  */
 public final class ResolvableMethod {

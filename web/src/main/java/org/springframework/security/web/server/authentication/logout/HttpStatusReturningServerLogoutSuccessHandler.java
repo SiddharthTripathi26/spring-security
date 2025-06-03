@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
  * status code of {@code 200}. This is useful in REST-type scenarios where a redirect upon
  * a successful logout is not desired.
  *
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 public class HttpStatusReturningServerLogoutSuccessHandler implements ServerLogoutSuccessHandler {

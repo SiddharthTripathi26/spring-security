@@ -35,8 +35,8 @@ import org.springframework.util.StringUtils;
  * module as well as the {@code spring-webflux} module are present on the classpath</li>
  * </ul>
  *
- * @author Joe Grandja
- * @author Josh Cummings
+ * Joe Grandja Josh Cummings
+ *
  * @since 5.1
  * @see OAuth2ClientConfiguration
  * @see SecurityReactorContextConfiguration

@@ -30,8 +30,8 @@ import org.springframework.security.authorization.AuthorizationManager;
  * Abstract implementation of <tt>MethodSecurityMetadataSource</tt> which resolves the
  * secured object type to a MethodInvocation.
  *
- * @author Ben Alex
- * @author Luke Taylor
+ * Ben Alex Luke Taylor
+ *
  * @deprecated Use the {@code use-authorization-manager} attribute for
  * {@code <method-security>} and {@code <intercept-methods>} instead or use
  * annotation-based or {@link AuthorizationManager}-based authorization

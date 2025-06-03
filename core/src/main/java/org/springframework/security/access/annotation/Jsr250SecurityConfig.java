@@ -25,7 +25,8 @@ import org.springframework.security.authorization.method.AuthorizationManagerBef
 /**
  * Security config applicable as a JSR 250 annotation attribute.
  *
- * @author Ryan Heaton
+ * Ryan Heaton
+ *
  * @since 2.0
  * @deprecated Use {@link AuthorizationManagerBeforeMethodInterceptor#jsr250()} instead
  */

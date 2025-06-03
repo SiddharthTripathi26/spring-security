@@ -25,7 +25,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests {@link NullRunAsManager}.
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class NullRunAsManagerTests {
 

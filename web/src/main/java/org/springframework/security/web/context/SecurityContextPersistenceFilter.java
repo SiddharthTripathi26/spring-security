@@ -57,7 +57,8 @@ import org.springframework.web.filter.GenericFilterBean;
  * always available before the filter chain executes (the default is <code>false</code>,
  * as this is resource intensive and not recommended).
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use {@link SecurityContextHolderFilter}
  */

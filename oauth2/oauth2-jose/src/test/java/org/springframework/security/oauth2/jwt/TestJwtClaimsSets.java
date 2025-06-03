@@ -21,7 +21,7 @@ import java.time.temporal.ChronoUnit;
 import java.util.Collections;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
  */
 public final class TestJwtClaimsSets {
 

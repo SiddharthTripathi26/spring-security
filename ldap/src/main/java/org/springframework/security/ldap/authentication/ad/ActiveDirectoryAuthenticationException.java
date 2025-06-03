@@ -38,7 +38,7 @@ import org.springframework.security.core.AuthenticationException;
  * javax.naming.AuthenticationException: [LDAP: error code 49 - 80090308: LdapErr: DSID-0C090334, comment: AcceptSecurityContext error, data 775, vece ]
  * </pre>
  *
- * @author Rob Winch
+ * Rob Winch
  */
 @SuppressWarnings("serial")
 public final class ActiveDirectoryAuthenticationException extends AuthenticationException {

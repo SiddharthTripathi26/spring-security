@@ -21,7 +21,8 @@ import org.springframework.messaging.Message;
 /**
  * API for determining if a {@link Message} should be matched on.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 public interface MessageMatcher<T> {

@@ -48,8 +48,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link JwtBearerOAuth2AuthorizedClientProvider}.
  *
- * @author Hassene Laaribi
- * @author Joe Grandja
+ * Hassene Laaribi Joe Grandja
  */
 public class JwtBearerOAuth2AuthorizedClientProviderTests {
 

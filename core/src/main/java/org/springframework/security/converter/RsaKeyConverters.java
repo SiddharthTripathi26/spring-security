@@ -41,8 +41,8 @@ import org.springframework.util.Assert;
 /**
  * Used for creating {@link java.security.Key} converter instances
  *
- * @author Josh Cummings
- * @author Shazin Sadakath
+ * Josh Cummings Shazin Sadakath
+ *
  * @since 5.2
  */
 public final class RsaKeyConverters {

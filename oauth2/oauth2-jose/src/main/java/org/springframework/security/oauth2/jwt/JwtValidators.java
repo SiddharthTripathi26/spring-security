@@ -26,8 +26,8 @@ import org.springframework.security.oauth2.core.OAuth2TokenValidator;
 /**
  * Provides factory methods for creating {@code OAuth2TokenValidator<Jwt>}
  *
- * @author Josh Cummings
- * @author Rob Winch
+ * Josh Cummings Rob Winch
+ *
  * @since 5.1
  */
 public final class JwtValidators {

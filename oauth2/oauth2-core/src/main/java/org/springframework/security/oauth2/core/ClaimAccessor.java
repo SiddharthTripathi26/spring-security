@@ -28,7 +28,8 @@ import org.springframework.util.Assert;
 /**
  * An &quot;accessor&quot; for a set of claims that may be used for assertions.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.0
  */
 public interface ClaimAccessor {

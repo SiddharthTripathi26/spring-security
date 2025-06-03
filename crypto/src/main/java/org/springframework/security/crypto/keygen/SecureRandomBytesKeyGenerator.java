@@ -24,7 +24,7 @@ import java.security.SecureRandom;
  * No specific provider is used for the {@code SecureRandom}, so the platform default will
  * be used.
  *
- * @author Keith Donald
+ * Keith Donald
  */
 final class SecureRandomBytesKeyGenerator implements BytesKeyGenerator {
 

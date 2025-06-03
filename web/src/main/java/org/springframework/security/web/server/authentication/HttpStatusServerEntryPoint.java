@@ -29,7 +29,8 @@ import org.springframework.web.server.ServerWebExchange;
  * response. Useful for JavaScript clients which cannot use Basic authentication since the
  * browser intercepts the response.
  *
- * @author Eric Deandrea
+ * Eric Deandrea
+ *
  * @since 5.1
  */
 public class HttpStatusServerEntryPoint implements ServerAuthenticationEntryPoint {

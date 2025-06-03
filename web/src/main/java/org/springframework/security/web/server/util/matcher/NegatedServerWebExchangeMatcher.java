@@ -28,8 +28,8 @@ import org.springframework.web.server.ServerWebExchange;
  * Negates the provided matcher. If the provided matcher returns true, then the result
  * will be false. If the provided matcher returns false, then the result will be true.
  *
- * @author Tao Qian
- * @author Mathieu Ouellet
+ * Tao Qian Mathieu Ouellet
+ *
  * @since 5.1
  */
 public class NegatedServerWebExchangeMatcher implements ServerWebExchangeMatcher {

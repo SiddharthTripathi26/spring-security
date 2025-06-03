@@ -42,7 +42,7 @@ import static org.mockito.Mockito.verify;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestBuilders.formLogin;
 
 /**
- * @author Joe Grandja
+ * Joe Grandja
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class SessionManagementConfigurerSessionAuthenticationStrategyTests {

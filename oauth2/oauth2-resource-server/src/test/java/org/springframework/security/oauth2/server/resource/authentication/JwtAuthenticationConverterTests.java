@@ -34,9 +34,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Tests for {@link JwtAuthenticationConverter}
  *
- * @author Josh Cummings
- * @author Evgeniy Cheban
- * @author Olivier Antoine
+ * Josh Cummings Evgeniy Cheban Olivier Antoine
  */
 public class JwtAuthenticationConverterTests {
 

@@ -24,7 +24,7 @@ import org.springframework.security.crypto.codec.Utf8;
  * UTF-8 encoded before being passed to the encryptor. Encrypted strings are returned
  * hex-encoded.
  *
- * @author Keith Donald
+ * Keith Donald
  */
 final class HexEncodingTextEncryptor implements TextEncryptor {
 

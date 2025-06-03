@@ -17,7 +17,7 @@
 package org.springframework.security.web.firewall;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
  */
 public class RequestRejectedException extends RuntimeException {
 

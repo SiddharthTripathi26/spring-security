@@ -31,7 +31,7 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 
 /**
- * @author Josh Cummings
+ * Josh Cummings
  */
 public class RequestMatcherDelegatingAccessDeniedHandlerTests {
 

@@ -65,8 +65,7 @@ import org.springframework.web.servlet.config.annotation.EnableWebMvc;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Rob Winch
- * @author Konstantin Volivach
+ * Rob Winch Konstantin Volivach
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class DefaultFiltersTests {

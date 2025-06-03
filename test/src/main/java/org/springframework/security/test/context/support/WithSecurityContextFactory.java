@@ -25,8 +25,7 @@ import org.springframework.security.test.context.TestSecurityContextHolder;
  * An API that works with WithUserTestExcecutionListener for creating a
  * {@link SecurityContext} that is populated in the {@link TestSecurityContextHolder}.
  *
- * @param <A>
- * @author Rob Winch
+ * @param <A> Rob Winch
  * @since 4.0
  * @see WithSecurityContext
  * @see WithMockUser

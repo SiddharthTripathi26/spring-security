@@ -66,7 +66,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Tests for {@link OAuth2ClientConfiguration}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 @ExtendWith(SpringTestContextExtension.class)
 public class OAuth2ClientConfigurationTests {

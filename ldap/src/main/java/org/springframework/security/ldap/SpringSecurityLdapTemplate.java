@@ -53,9 +53,8 @@ import org.springframework.util.ObjectUtils;
  * Extension of Spring LDAP's LdapTemplate class which adds extra functionality required
  * by Spring Security.
  *
- * @author Ben Alex
- * @author Luke Taylor
- * @author Filip Hanik
+ * Ben Alex Luke Taylor Filip Hanik
+ *
  * @since 2.0
  */
 public class SpringSecurityLdapTemplate extends LdapTemplate {

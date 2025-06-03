@@ -87,7 +87,8 @@ import org.springframework.web.server.WebFilterChain;
  * http.addFilterAfter(filter, SecurityWebFiltersOrder.AUTHORIZATION);
  * </pre>
  *
- * @author Artur Otrzonsek
+ * Artur Otrzonsek
+ *
  * @since 5.4
  * @see SwitchUserGrantedAuthority
  */

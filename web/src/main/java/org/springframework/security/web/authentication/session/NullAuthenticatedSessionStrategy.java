@@ -22,7 +22,8 @@ import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.security.core.Authentication;
 
 /**
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public final class NullAuthenticatedSessionStrategy implements SessionAuthenticationStrategy {

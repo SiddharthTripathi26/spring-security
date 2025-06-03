@@ -29,7 +29,8 @@ import org.springframework.security.crypto.scrypt.SCryptPasswordEncoder;
 /**
  * Used for creating {@link PasswordEncoder} instances
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.0
  */
 public final class PasswordEncoderFactories {

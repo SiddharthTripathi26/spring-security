@@ -27,7 +27,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 /**
  * Test cases for {@link ThrowableAnalyzer}.
  *
- * @author Andreas Senft
+ * Andreas Senft
  */
 @SuppressWarnings("unchecked")
 public class ThrowableAnalyzerTests {

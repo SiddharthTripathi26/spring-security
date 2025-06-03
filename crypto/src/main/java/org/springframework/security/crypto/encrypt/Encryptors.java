@@ -23,7 +23,7 @@ import org.springframework.security.crypto.keygen.KeyGenerators;
  * Factory for commonly used encryptors. Defines the public API for constructing
  * {@link BytesEncryptor} and {@link TextEncryptor} implementations.
  *
- * @author Keith Donald
+ * Keith Donald
  */
 public final class Encryptors {
 

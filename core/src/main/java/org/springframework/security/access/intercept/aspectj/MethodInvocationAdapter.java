@@ -30,7 +30,8 @@ import org.springframework.util.Assert;
  * Decorates a JoinPoint to allow it to be used with method-security infrastructure
  * classes which support {@code MethodInvocation} instances.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0.3
  * @deprecated This class will be removed from the public API. See
  * `JoinPointMethodInvocation` in `spring-security-aspects` for its replacement

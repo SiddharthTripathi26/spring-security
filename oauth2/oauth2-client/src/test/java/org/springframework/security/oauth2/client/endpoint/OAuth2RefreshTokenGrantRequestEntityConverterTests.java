@@ -46,7 +46,7 @@ import static org.mockito.Mockito.mock;
 /**
  * Tests for {@link OAuth2RefreshTokenGrantRequestEntityConverter}.
  *
- * @author Joe Grandja
+ * Joe Grandja
  */
 public class OAuth2RefreshTokenGrantRequestEntityConverterTests {
 

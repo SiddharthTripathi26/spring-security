@@ -67,8 +67,7 @@ import static org.mockito.Mockito.verify;
 /**
  * Tests for {@link JdbcOAuth2AuthorizedClientService}.
  *
- * @author Joe Grandja
- * @author Stav Shamir
+ * Joe Grandja Stav Shamir
  */
 public class JdbcOAuth2AuthorizedClientServiceTests {
 

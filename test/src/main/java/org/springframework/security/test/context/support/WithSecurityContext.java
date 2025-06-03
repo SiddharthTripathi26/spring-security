@@ -47,7 +47,8 @@ import org.springframework.test.context.TestContext;
  * {@link WithSecurityContextFactory} implementation.
  * </p>
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 4.0
  */
 @Target({ ElementType.ANNOTATION_TYPE })

@@ -26,8 +26,8 @@ import org.springframework.util.ClassUtils;
 /**
  * Utility methods for {@link HttpMessageConverter}'s.
  *
- * @author Joe Grandja
- * @author luamas
+ * Joe Grandja luamas
+ *
  * @since 5.1
  */
 final class HttpMessageConverters {

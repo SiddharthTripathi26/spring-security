@@ -25,7 +25,8 @@ import jakarta.servlet.http.HttpServletResponse;
  * method to swap the request for a wrapped version, as well as returning the
  * <tt>SecurityContext</tt> value.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  * @deprecated Use
  * {@link SecurityContextRepository#loadDeferredContext(HttpServletRequest)}

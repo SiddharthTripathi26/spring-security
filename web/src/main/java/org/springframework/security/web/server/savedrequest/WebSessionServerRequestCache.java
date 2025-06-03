@@ -45,8 +45,8 @@ import org.springframework.web.util.UriComponentsBuilder;
  *
  * The current implementation only saves the URL that was requested.
  *
- * @author Rob Winch
- * @author Mathieu Ouellet
+ * Rob Winch Mathieu Ouellet
+ *
  * @since 5.0
  */
 public class WebSessionServerRequestCache implements ServerRequestCache {

@@ -23,7 +23,8 @@ import org.springframework.util.MimeType;
 /**
  * Contract for a Payload interaction.
  *
- * @author Rob Winch
+ * Rob Winch
+ *
  * @since 5.2
  */
 public interface PayloadExchange {

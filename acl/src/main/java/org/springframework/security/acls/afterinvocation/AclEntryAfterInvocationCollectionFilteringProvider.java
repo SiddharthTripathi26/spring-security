@@ -60,8 +60,7 @@ import org.springframework.security.core.Authentication;
  * <p>
  * All comparisons and prefixes are case sensitive.
  *
- * @author Ben Alex
- * @author Paulo Neves
+ * Ben Alex Paulo Neves
  */
 public class AclEntryAfterInvocationCollectionFilteringProvider extends AbstractAclProvider {
 

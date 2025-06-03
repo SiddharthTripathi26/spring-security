@@ -34,8 +34,8 @@ import org.springframework.util.Assert;
  * evaluating security expressions from the implementation of the underlying expression
  * objects.
  *
- * @author Luke Taylor
- * @author Evgeniy Cheban
+ * Luke Taylor Evgeniy Cheban
+ *
  * @since 3.1
  */
 public abstract class AbstractSecurityExpressionHandler<T>

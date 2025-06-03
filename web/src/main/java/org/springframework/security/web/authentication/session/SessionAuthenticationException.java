@@ -23,7 +23,8 @@ import org.springframework.security.core.AuthenticationException;
  * object is not valid for the current session, typically because the same user has
  * exceeded the number of sessions they are allowed to have concurrently.
  *
- * @author Luke Taylor
+ * Luke Taylor
+ *
  * @since 3.0
  */
 public class SessionAuthenticationException extends AuthenticationException {

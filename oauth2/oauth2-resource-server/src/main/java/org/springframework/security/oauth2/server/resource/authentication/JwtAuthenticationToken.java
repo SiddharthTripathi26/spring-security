@@ -28,7 +28,8 @@ import org.springframework.security.oauth2.jwt.Jwt;
  * An implementation of an {@link AbstractOAuth2TokenAuthenticationToken} representing a
  * {@link Jwt} {@code Authentication}.
  *
- * @author Joe Grandja
+ * Joe Grandja
+ *
  * @since 5.1
  * @see AbstractOAuth2TokenAuthenticationToken
  * @see Jwt

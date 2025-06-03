@@ -43,7 +43,7 @@ import org.springframework.util.Assert;
  * The attribute "ANY_CHANNEL" if applied to a particular URL, the iteration through the
  * channel processors will be skipped (see SEC-494, SEC-335).
  *
- * @author Ben Alex
+ * Ben Alex
  */
 public class ChannelDecisionManagerImpl implements ChannelDecisionManager, InitializingBean {
 

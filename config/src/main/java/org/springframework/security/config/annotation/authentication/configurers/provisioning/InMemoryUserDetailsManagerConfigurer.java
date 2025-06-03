@@ -27,8 +27,8 @@ import org.springframework.security.provisioning.InMemoryUserDetailsManager;
  * to have in memory authentication. It also allows easily adding users to the in memory
  * authentication.
  *
- * @param <B> the type of the {@link ProviderManagerBuilder} that is being configured
- * @author Rob Winch
+ * @param <B> the type of the {@link ProviderManagerBuilder} that is being configured Rob
+ * Winch
  * @since 3.2
  */
 public class InMemoryUserDetailsManagerConfigurer<B extends ProviderManagerBuilder<B>>
